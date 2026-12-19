@@ -1,0 +1,74 @@
+/*
+ * Opt-in global styles for the component registry.
+ * This file does not reset margins, padding, headings, or lists.
+ * Import after Tailwind CSS:
+ *
+ *   @import 'tailwindcss';
+ *   @import '../registry/styles/globals.css';
+ */
+@import './tokens.css';
+@import './themes.css';
+
+@layer base {
+	html {
+		-webkit-text-size-adjust: 100%;
+		text-size-adjust: 100%;
+		text-rendering: optimizeLegibility;
+	}
+
+	body {
+		background-color: var(--ui-background);
+		color: var(--ui-foreground);
+		font-family: var(--ui-font-sans);
+		font-size: var(--ui-text-base);
+		line-height: var(--ui-text-base-leading);
+		-webkit-font-smoothing: antialiased;
+		-moz-osx-font-smoothing: grayscale;
+	}
+
+	code,
+	kbd,
+	samp,
+	pre {
+		font-family: var(--ui-font-mono);
+	}
+
+	hr {
+		border-color: var(--ui-border);
+	}
+
+	::selection {
+		background-color: var(--ui-accent);
+		color: var(--ui-accent-foreground);
+	}
+
+	:focus-visible {
+		outline: var(--ui-focus-ring-width) solid var(--ui-ring);
+		outline-offset: var(--ui-focus-ring-offset);
+	}
+
+	:where(button, input, select, textarea, optgroup, option, fieldset):disabled,
+	:where(
+		button,
+		input,
+		select,
+		textarea,
+		[role='button'],
+		[role='tab'],
+		[role='menuitem']
+	)[aria-disabled='true'] {
+		cursor: not-allowed;
+		opacity: var(--ui-disabled-opacity);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		*,
+		*::before,
+		*::after {
+			animation-duration: 0.01ms !important;
+			animation-iteration-count: 1 !important;
+			transition-duration: 0.01ms !important;
+			scroll-behavior: auto !important;
+		}
+	}
+}
