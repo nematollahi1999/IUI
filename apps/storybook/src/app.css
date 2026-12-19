@@ -1,0 +1,7 @@
+@import '@ui-sdk/core/layer.css';
+@import 'tailwindcss';
+@import '../../../registry/styles/globals.css';
+
+/* Scan canonical registry source for utility classes. */
+@source '../../../registry';
+@source '.';
