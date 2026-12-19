@@ -1,0 +1,23 @@
+# Dependencies and lockfile
+node_modules
+pnpm-lock.yaml
+
+# Local temporary fixtures
+.tmp
+
+# Generated output
+dist
+build
+.output
+.svelte-kit
+storybook-static
+coverage
+test-results
+playwright-report
+blob-report
+
+# Static assets
+apps/docs/static
+
+# Input specification (preserved unchanged)
+Docs/svelte-source-first-ui-library-workflow.md
