@@ -1263,3 +1263,72 @@ kbd[data-slot],
 	}
 }
 }
+
+/* IUI: quiet styles for parts the default theme leaves bare, so a design has something to build on. */
+@layer iui {
+:is(
+	[data-slot="select-clear"],
+	[data-slot="combobox-clear"],
+	[data-slot="autocomplete-clear"],
+	[data-slot="autocomplete-trigger"],
+	[data-slot="carousel-play-toggle"],
+	[data-slot="image-cropper-flip"],
+	[data-slot="image-cropper-rotate"],
+	[data-slot="pagination-first"],
+	[data-slot="pagination-last"],
+	[data-slot="scroll-area-scroll-to-end"]
+) {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: calc(var(--ui-spacing) * 8);
+	height: calc(var(--ui-spacing) * 8);
+	padding-inline: calc(var(--ui-spacing) * 2);
+	border: 1px solid var(--ui-input);
+	border-radius: var(--ui-radius);
+	background: var(--ui-background);
+	color: var(--ui-foreground);
+	font: inherit;
+	font-size: var(--ui-font-size);
+	cursor: pointer;
+
+	&:hover:not([data-disabled]) {
+		background: var(--ui-muted);
+	}
+
+	&[data-disabled] {
+		opacity: 0.5;
+		cursor: not-allowed;
+	}
+}
+
+:is([data-slot="calendar-month-select"], [data-slot="calendar-year-select"]) {
+	height: calc(var(--ui-spacing) * 7);
+	padding-inline: var(--ui-spacing);
+	border: 1px solid var(--ui-input);
+	border-radius: var(--ui-radius);
+	background: var(--ui-background);
+	color: var(--ui-foreground);
+	font: inherit;
+	font-size: var(--ui-font-size);
+}
+
+:is(
+	[data-slot="select-status"],
+	[data-slot="combobox-status"],
+	[data-slot="autocomplete-status"],
+	[data-slot="command-status"],
+	[data-slot="trigger-menu-status"]
+):not(:empty) {
+	padding: var(--ui-spacing) calc(var(--ui-spacing) * 2);
+	color: var(--ui-muted-foreground);
+	font-size: calc(var(--ui-font-size) - 0.0625rem);
+}
+
+[data-slot="trigger-menu-hint"] {
+	padding: var(--ui-spacing) calc(var(--ui-spacing) * 2);
+	color: var(--ui-muted-foreground);
+	font-family: var(--ui-font-mono);
+	font-size: calc(var(--ui-font-size) - 0.125rem);
+}
+}
