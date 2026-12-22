@@ -10,3 +10,13 @@
     display: flex;
   }
 }
+
+/* IUI: the default theme has no layout for a checkbox group. */
+@layer iui {
+[data-slot="checkbox-group"] {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: calc(var(--ui-spacing) * 2);
+}
+}
