@@ -1,0 +1,78 @@
+/* Adapted from the default theme of @ui-sdk/core (Apache-2.0). See NOTICE. */
+@layer iui {
+[data-slot="tabs"] {
+    display: flex;
+    flex-direction: column;
+
+    &[data-orientation="vertical"] {
+      flex-direction: row;
+    }
+  }
+
+[data-slot="tabs-list"] {
+    display: flex;
+    border-bottom: 1px solid var(--ui-border);
+
+    &[data-orientation="vertical"] {
+      flex-direction: column;
+      border-bottom: 0;
+      border-inline-end: 1px solid var(--ui-border);
+    }
+  }
+
+[data-slot="tabs-tab"] {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--ui-spacing) * 1.5);
+    height: calc(var(--ui-spacing) * 8);
+    margin-bottom: -1px;
+    padding-inline: calc(var(--ui-spacing) * 3);
+    border: 0;
+    border-bottom: 2px solid transparent;
+    border-radius: 0;
+    background: none;
+    color: var(--ui-muted-foreground);
+    font: inherit;
+    font-size: var(--ui-font-size);
+    font-weight: 500;
+    cursor: pointer;
+
+    &:hover:not([data-disabled]) {
+      color: var(--ui-foreground);
+    }
+
+    &[data-selected] {
+      border-color: var(--ui-foreground);
+      color: var(--ui-foreground);
+    }
+
+    &[data-disabled] {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    &[data-orientation="vertical"] {
+      margin-bottom: 0;
+      margin-inline-end: -1px;
+      border-bottom: 0;
+      border-inline-end: 2px solid transparent;
+
+      &[data-selected] {
+        border-color: var(--ui-foreground);
+      }
+    }
+  }
+
+[data-slot="tabs-panel"] {
+    font-size: var(--ui-font-size);
+
+    &:not([hidden]) {
+      padding-block-start: calc(var(--ui-spacing) * 3);
+    }
+
+    &[data-orientation="vertical"]:not([hidden]) {
+      padding-block-start: 0;
+      padding-inline-start: calc(var(--ui-spacing) * 3);
+    }
+  }
+}
