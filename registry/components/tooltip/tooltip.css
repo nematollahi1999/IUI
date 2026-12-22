@@ -1,0 +1,13 @@
+/* Adapted from the default theme of @ui-sdk/core (Apache-2.0). See NOTICE. */
+@layer iui {
+[data-slot="tooltip-content"] {
+    margin: 0;
+    padding: calc(var(--ui-spacing) * 1) calc(var(--ui-spacing) * 2);
+    border: 0;
+    border-radius: var(--ui-radius);
+    overflow: visible;
+    background: var(--ui-foreground);
+    color: var(--ui-background);
+    font-size: calc(var(--ui-font-size) - 0.125rem);
+  }
+}
