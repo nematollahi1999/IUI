@@ -1,0 +1,14 @@
+/* Adapted from the default theme of @ui-sdk/core (Apache-2.0). See NOTICE. */
+@layer iui {
+[data-slot="listbox"] {
+    display: flex;
+    flex-direction: column;
+    width: 16rem;
+    max-width: 100%;
+    padding: var(--ui-spacing);
+    border: 1px solid var(--ui-input);
+    border-radius: calc(var(--ui-radius) * 1.5);
+    background: var(--ui-background);
+    font-size: var(--ui-font-size);
+  }
+}
