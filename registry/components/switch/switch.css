@@ -1,0 +1,38 @@
+/* Adapted from the default theme of @ui-sdk/core (Apache-2.0). See NOTICE. */
+@layer iui {
+[data-slot="switch"] {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    width: 2rem;
+    height: 1.125rem;
+    padding: 2px;
+    border: 1px solid var(--ui-input);
+    border-radius: calc(var(--ui-radius) * 999);
+    background: var(--ui-muted);
+    font: inherit;
+    cursor: pointer;
+
+    &[data-checked] {
+      border-color: var(--ui-primary);
+      background: var(--ui-primary);
+    }
+
+    &[data-disabled] {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+  }
+
+[data-slot="switch-thumb"] {
+    width: 0.75rem;
+    height: 0.75rem;
+    border-radius: calc(var(--ui-radius) * 999);
+    background: var(--ui-muted-foreground);
+
+    &[data-checked] {
+      margin-inline-start: auto;
+      background: var(--ui-primary-foreground);
+    }
+  }
+}
