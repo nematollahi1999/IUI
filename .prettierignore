@@ -19,5 +19,11 @@ blob-report
 # Static assets
 apps/docs/static
 
-# Input specification (preserved unchanged)
-Docs/svelte-source-first-ui-library-workflow.md
+
+# Kept as written by the project owner
+docs/original-spec.md
+
+# Generated from upstream; reformat when restyling
+registry/**/*.css
+apps/docs/src/ui.css
+packages/cli/registry

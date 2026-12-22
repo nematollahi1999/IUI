@@ -34,3 +34,8 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
+
+# Copied into the CLI package by prepack
+packages/cli/registry/
+packages/cli/NOTICE
+packages/cli/LICENSE-APACHE-ui-sdk

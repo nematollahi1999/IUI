@@ -1,5 +1,5 @@
 {
-	"name": "ui-registry-workspace",
+	"name": "iui",
 	"version": "0.0.0",
 	"private": true,
 	"type": "module",
@@ -10,26 +10,24 @@
 	"scripts": {
 		"dev": "pnpm --filter docs dev",
 		"storybook": "pnpm --filter storybook dev",
-		"build": "pnpm -r build",
+		"build": "pnpm --filter docs build",
 		"build:storybook": "pnpm --filter storybook build",
-		"check": "pnpm validate:registry && pnpm -r check",
+		"sync": "node scripts/status.js && prettier --write STATUS.md",
+		"check": "node scripts/status.js --check && pnpm -r check",
 		"lint": "prettier --check . && pnpm -r lint",
 		"format": "prettier --write .",
-		"test": "pnpm test:unit && pnpm test:e2e",
 		"test:unit": "pnpm -r test:unit",
 		"test:e2e": "pnpm --filter docs test:e2e",
-		"validate:registry": "node scripts/validate-registry.ts",
-		"build:registry": "node scripts/build-registry.ts"
+		"test": "pnpm test:unit && pnpm test:e2e"
 	},
 	"devDependencies": {
 		"@types/node": "^24.0.0",
-		"@ui-sdk/core": "0.1.0-beta.25",
-		"@ui-sdk/svelte": "0.1.0-beta.25",
+		"@ui-sdk/core": "0.1.0-beta.26",
+		"@ui-sdk/svelte": "0.1.0-beta.26",
 		"prettier": "^3.10.1",
 		"prettier-plugin-svelte": "^4.1.1",
 		"prettier-plugin-tailwindcss": "^0.8.1",
 		"svelte": "^5.61.1",
-		"tailwind-variants": "^4.1.0",
 		"typescript": "^6.0.3"
 	}
 }
