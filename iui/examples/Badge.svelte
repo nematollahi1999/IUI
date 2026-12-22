@@ -1,0 +1,21 @@
+<script lang="ts">
+  import { Badge } from "$lib/components/ui/badge"
+  import { Icon } from "$lib/components/ui/icon"
+</script>
+
+<div class="d-row">
+  <Badge>Draft</Badge>
+  <Badge variant="outline">v1.4.0</Badge>
+  <Badge variant="neutral">Pro</Badge>
+  <Badge variant="success">Online</Badge>
+  <Badge variant="danger">Failed</Badge>
+  <Badge variant="info">Beta</Badge>
+  <Badge variant="warning">Expiring</Badge>
+</div>
+<div class="d-row" style="margin-top:12px">
+  <Badge><Icon name="spinner" />Queued</Badge>
+  <Badge variant="success"><Icon name="check" />Deployed</Badge>
+  <Badge variant="danger"><Icon name="x" />Rejected</Badge>
+  <Badge variant="info">Syncing<Icon name="spinner" /></Badge>
+  <Badge variant="neutral" iconOnly aria-label="Loading"><Icon name="spinner" /></Badge>
+</div>

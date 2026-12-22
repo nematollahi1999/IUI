@@ -1,0 +1,6 @@
+<script lang="ts">
+  import { Menubar } from "$lib/components/ui/menubar"
+  import { Menu, MenuCheckboxItem, MenuContent, MenuItem, MenuRadioGroup, MenuRadioItem, MenuSeparator, MenuSub, MenuSubContent, MenuSubTrigger, MenuTrigger } from "$lib/components/ui/menu"
+</script>
+
+<Menubar><Menu><MenuTrigger>File</MenuTrigger><MenuContent><MenuItem value="new">New server</MenuItem><MenuSub><MenuSubTrigger>Export</MenuSubTrigger><MenuSubContent><MenuItem value="csv">CSV</MenuItem><MenuItem value="json">JSON</MenuItem></MenuSubContent></MenuSub></MenuContent></Menu><Menu defaultOpen><MenuTrigger>View</MenuTrigger><MenuContent><MenuCheckboxItem value="grid" defaultChecked>Show grid</MenuCheckboxItem><MenuCheckboxItem value="ruler">Show ruler</MenuCheckboxItem><MenuSeparator /><MenuRadioGroup defaultValue="system">{#each ["light", "dark", "system"] as t (t)}<MenuRadioItem value={t}>{t[0].toUpperCase() + t.slice(1)}</MenuRadioItem>{/each}</MenuRadioGroup></MenuContent></Menu><Menu><MenuTrigger>Help</MenuTrigger><MenuContent><MenuItem value="docs">Documentation</MenuItem></MenuContent></Menu></Menubar>
