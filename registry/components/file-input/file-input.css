@@ -1,0 +1,104 @@
+/* Adapted from the default theme of @ui-sdk/core (Apache-2.0). See NOTICE. */
+@layer iui {
+[data-slot="file-input"] {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--ui-spacing) * 3);
+    width: 100%;
+    max-width: 24rem;
+  }
+
+[data-slot="file-input-dropzone"] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: calc(var(--ui-spacing) * 1);
+    padding: calc(var(--ui-spacing) * 8) calc(var(--ui-spacing) * 6);
+    border: 1px dashed var(--ui-input);
+    border-radius: var(--ui-radius);
+    color: var(--ui-muted-foreground);
+    font-size: var(--ui-font-size);
+    text-align: center;
+
+    & > p {
+      margin: 0;
+    }
+
+    & > p:first-of-type {
+      color: var(--ui-foreground);
+      font-weight: 500;
+    }
+
+    & > svg {
+      width: 1.5rem;
+      height: 1.5rem;
+      margin-bottom: calc(var(--ui-spacing) * 2);
+    }
+
+    & > :has(> [data-slot="file-input-trigger"]),
+    & > [data-slot="file-input-trigger"],
+    & > ui-file-input-trigger > [data-slot="file-input-trigger"] {
+      margin-top: calc(var(--ui-spacing) * 3);
+    }
+
+    &[data-dragging] {
+      border-style: solid;
+      border-color: var(--ui-foreground);
+      background: var(--ui-muted);
+    }
+
+    &[data-drag-reject] {
+      border-color: var(--ui-destructive);
+      color: var(--ui-destructive);
+    }
+
+    &[data-disabled] {
+      opacity: 0.5;
+    }
+  }
+
+[data-slot="file-input-list"] {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--ui-border);
+    border-radius: var(--ui-radius);
+    font-size: var(--ui-font-size);
+    list-style: none;
+
+    &:not(:has([data-slot="file-input-item"])) {
+      display: none;
+    }
+  }
+
+[data-slot="file-input-item"] {
+    display: flex;
+    align-items: center;
+    gap: calc(var(--ui-spacing) * 2);
+    min-height: calc(var(--ui-spacing) * 9);
+    padding-inline: calc(var(--ui-spacing) * 3) calc(var(--ui-spacing) * 1);
+
+    & + & {
+      border-top: 1px solid var(--ui-border);
+    }
+
+    & > :first-of-type:not(svg, [data-slot]) {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    & > :not(:first-of-type):not([data-slot], svg) {
+      color: var(--ui-muted-foreground);
+      font-size: calc(var(--ui-font-size) - 0.0625rem);
+      font-variant-numeric: tabular-nums;
+    }
+
+    & > svg {
+      color: var(--ui-muted-foreground);
+    }
+  }
+}
