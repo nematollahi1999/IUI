@@ -79,7 +79,7 @@ Plan: [ROADMAP.md](ROADMAP.md).
 | toolbar           | own file    |
 | tooltip           | own file    |
 | tree              | own file    |
-| trigger-menu      | shared only |
+| trigger-menu      | own file    |
 | waterfall         | own file    |
 
 <!-- /table -->
