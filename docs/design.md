@@ -1,0 +1,94 @@
+# IUI design system
+
+The source of truth for the look. Tokens are in `registry/base/tokens.css`, rules in
+`registry/base/components.css`.
+
+IUI is an open source Svelte 5 component library for dashboards, built on [UI SDK](https://ui-sdk.dev). UI SDK supplies behavior and accessibility; IUI supplies the look. You copy the files into your project and own them.
+
+## The idea: lit from above
+
+Everything has an **edge that runs light to dark**. Controls also have a **fill that runs dark to light**. That pair is the family resemblance. Keep it on anything new.
+
+- **2px edge (`border-edge`) only on things you click**: buttons, Select, Toggle, Checkbox, Radio, Switch, slider thumbs, selected days.
+- **1px edge (`border-line`) on the rest**: text fields, cards, popups, tables, badges.
+- Edge: `linear-gradient(<edge-top>, <edge-bottom>) border-box`
+- Fill: `linear-gradient(<fill-top>, <fill-bottom>) padding-box`
+- Hover: both fill stops mix 6% toward the family's `state` color. The edge stays.
+- Pressed or open: the same mix at 12%. Gradients never flip.
+- Disabled: fill and edge mix 38% into `color-bg-subtle`, text drops to 62%.
+- Loading: full color, with the spinner before the label.
+- Keyboard focus: a 2px ring in the button's own color, 2px away. Clicking never shows it. Fields and Select keep their gray and move to a stronger tone: `color-edge-focus-*`, with a soft halo.
+- No shadows.
+
+## Big areas
+
+Dialogs, dropdowns, drawers, toasts, cards and tables are lit at a slant (155deg).
+
+- Fill: `color-area-top` to `color-area-bottom`, across the whole area.
+- Edge: 1px, `color-area-edge-top` to `color-area-edge-bottom`. It is slightly transparent, so the page shows through.
+- For a box inside an area, use `iui-inset`. Never put one area inside another.
+
+## Seven recipes
+
+New components pick one recipe and set four variables: `--iui-f1`, `--iui-f2`, `--iui-b1`, `--iui-b2`.
+
+| Recipe  | Tokens                                     | Used by                                                 |
+| ------- | ------------------------------------------ | ------------------------------------------------------- |
+| Action  | `color-<family>-*`                         | Button and every trigger                                |
+| Field   | `color-bg-surface`, `color-edge-control-*` | Input, Select, DateInput, Checkbox when off             |
+| Area    | `color-area-*`                             | Card, Menu, Dialog, Table                               |
+| Row     | `color-bg-subtle` on highlight             | Menu, Select, Tree, Listbox items                       |
+| Checked | `color-primary-*`                          | Checkbox, Radio, Switch, Slider, Progress, Calendar day |
+| Raised  | `color-raised-*`                           | Selected segment, pressed Toggle, current page          |
+| Well    | `color-bg-well-*`                          | Track behind Slider, Progress, Segmented Control        |
+
+## Color
+
+- Brand green `color-brand` is `#2BAA89`. White text on it is only 2.9:1, so filled controls use `color-primary-fill-*`, the deeper green from the checkbox sketch, with the brand green in the edge.
+- One `primary` action per view. `neutral` is the everyday button: ink in light, white in dark.
+- Red, amber and blue mean danger, warning and info. Always add a word or an icon.
+- Put `color-text-muted` on hints, `color-text-default` on everything else.
+- Set `data-theme="dark"` on any element to theme what is inside it.
+
+## Type
+
+- Switzer for Latin, Vazirmatn for Persian and Arabic. The browser picks per letter.
+- Default is `text-body`, 14px. Weights: 400 for text and buttons, 500 for labels and selected items, 600 for titles.
+- Persian text uses `text-persian` with `lang="fa"`, and no letter spacing.
+- Numbers in tables use `font-variant-numeric: tabular-nums`.
+
+## Space, size and shape
+
+- 4px base. `space-2` between controls, `space-4` between cards, `space-5` inside them, `space-6` inside dialogs.
+- Buttons are 28, 32 or 36px tall. Fields are 36px. Put a field and a button side by side in `iui-field-row` and the button matches the field.
+- `data-density="compact"` moves buttons to 28px and fields to 30px.
+- Corners step down as they nest: `radius-dialog` 14, `radius-surface` 12, `radius-popup` 10, `radius-field` 8, `radius-row` 6, `radius-sm` 5. Buttons stay rounder at `radius-control` 10.
+
+## Motion
+
+`duration-fast` for hover and press, `duration-popup` for things that open. Popups fade and scale from 97%. With Reduce Motion on, nothing animates.
+
+## Right to left
+
+Set `dir="rtl"` on the page or any container. Use logical properties (`padding-inline`, `inset-inline-start`). Arrows and chevrons that point along the text need `mirror` on `<Icon>`.
+
+## Words
+
+- Sentence case, no full stop on labels and buttons.
+- Buttons start with a verb and name the thing: "Add server", "Terminate".
+- Errors say how to fix it. Confirmations say what is lost.
+- No emoji.
+
+## Icons
+
+Use the custom SVG set only: 20px grid, 1.75 round stroke, 16px inside controls. To add one, paste its paths into `registry/components/icon/icons.ts`.
+
+## Accessibility
+
+- WCAG 2.2 AA. Text is 4.5:1 or better on the grounds each token names, in both themes.
+- The edge of a field carries the 3:1 boundary: its bottom stop in light, its top stop in dark.
+- Every icon-only button has `aria-label` and a Tooltip.
+
+## Beyond UI SDK
+
+Badge and Spinner come from the original sketches. Card and Table were added because dashboards need them. IUI has no logo yet, so its name is set in plain Switzer.

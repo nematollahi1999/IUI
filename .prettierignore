@@ -23,6 +23,9 @@ apps/docs/static
 # Kept as written by the project owner
 docs/original-spec.md
 
+# The design drop, as delivered
+iui/
+
 # Generated from upstream; reformat when restyling
 registry/**/*.css
 apps/docs/src/ui.css
