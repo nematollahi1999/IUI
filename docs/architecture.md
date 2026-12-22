@@ -25,12 +25,12 @@ Every UI SDK part has a `data-slot` attribute and state attributes such as
 itself, for example a `Select` given `items`. The look is described in
 [design.md](design.md).
 
-| File             | Contents                                                  |
-| ---------------- | --------------------------------------------------------- |
-| `layers.css`     | `theme, base, ui-defaults, iui, components, utilities`    |
-| `tokens.css`     | Colors, sizes, radii, fonts                               |
-| `components.css` | The design: seven recipes, then one section per component |
-| `extras.css`     | Parts the design does not cover yet                       |
+| File             | Contents                                                       |
+| ---------------- | -------------------------------------------------------------- |
+| `layers.css`     | `ui-sdk, theme, base, ui-defaults, iui, components, utilities` |
+| `tokens.css`     | Colors, sizes, radii, fonts                                    |
+| `components.css` | The design: seven recipes, then one section per component      |
+| `extras.css`     | Parts the design does not cover yet                            |
 
 UI SDK's `web.css` is imported into `ui-defaults`. In its own `ui-sdk` layer it
 would lose to Tailwind's reset, since that layer is always declared first.
