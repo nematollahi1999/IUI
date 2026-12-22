@@ -32,7 +32,8 @@ Still open:
 
 ## 5. Release
 
-- [ ] Owner: license, package name, npm scope, domain.
+- [x] License: MIT.
+- [ ] Owner: package name, npm scope, domain.
 - [ ] Publish the CLI.
 - [ ] Try making the registry installable with the `shadcn-svelte` CLI.
 - [ ] Changelog, release workflow, issue and PR templates.

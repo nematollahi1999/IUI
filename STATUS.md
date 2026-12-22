@@ -35,7 +35,7 @@ demo or wrapper; `pnpm check` fails if one is missing. Not published.
   component has a story.
 - No keyboard or form tests for most components. No screen reader, Firefox or
   WebKit testing.
-- No license; the CLI cannot be published yet.
+- The CLI is not published: it has no final package name yet.
 
 ## Components
 
