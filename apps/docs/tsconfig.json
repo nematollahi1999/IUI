@@ -7,5 +7,12 @@
 			"#registry/*": ["../../registry/*"]
 		}
 	},
-	"include": ["src", "../../registry", "vite.config.ts", "eslint.config.js", "playwright.config.ts"]
+	"include": [
+		"src",
+		"tests",
+		"../../registry",
+		"vite.config.ts",
+		"eslint.config.js",
+		"playwright.config.ts"
+	]
 }

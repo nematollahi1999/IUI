@@ -1,6 +1,10 @@
 @import '@ui-sdk/core/layer.css';
+@import '../../../registry/base/layers.css';
 @import 'tailwindcss';
-@import '../../../registry/styles/globals.css';
+@import './ui.css';
 
-/* Scan canonical registry source for utility classes. */
-@source '../../../registry';
+body {
+	background: var(--ui-background);
+	color: var(--ui-foreground);
+	font-family: var(--ui-font-sans);
+}
