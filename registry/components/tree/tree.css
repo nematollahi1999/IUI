@@ -94,3 +94,36 @@
     }
   }
 }
+
+/* IUI: the default theme has no checkbox styles for a checkable tree. */
+@layer iui {
+[data-slot="tree-checkbox"] {
+	display: inline-flex;
+	flex-shrink: 0;
+	align-items: center;
+	justify-content: center;
+	width: 1rem;
+	height: 1rem;
+	border: 1px solid var(--ui-input);
+	border-radius: calc(var(--ui-radius) / 2);
+	background: var(--ui-background);
+	color: var(--ui-primary-foreground);
+
+	&:is([data-checked], [data-indeterminate]) {
+		border-color: var(--ui-primary);
+		background: var(--ui-primary);
+	}
+
+	&:is([data-checked], [data-indeterminate])::before {
+		content: "";
+		width: 0.75rem;
+		height: 0.75rem;
+		background: currentColor;
+		mask: var(--ui-icon-check) center / contain no-repeat;
+	}
+
+	&[data-indeterminate]::before {
+		mask-image: var(--ui-icon-minus);
+	}
+}
+}
