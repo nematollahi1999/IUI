@@ -1,0 +1,9 @@
+/* Adapted from the default theme of @ui-sdk/core (Apache-2.0). See NOTICE. */
+@layer iui {
+[data-slot="collapsible-trigger"] {
+    display: inline-flex;
+    justify-content: flex-start;
+    width: auto;
+    min-height: calc(var(--ui-spacing) * 8);
+  }
+}
