@@ -110,3 +110,20 @@
     }
   }
 }
+
+/* IUI: the default theme draws no handle. */
+@layer iui {
+[data-slot="drawer-handle"] {
+	display: block;
+	flex-shrink: 0;
+	align-self: center;
+	width: 2.5rem;
+	height: 0.25rem;
+	margin-block-end: calc(var(--ui-spacing) * 2);
+	padding: 0;
+	border: 0;
+	border-radius: 9999px;
+	background: var(--ui-input);
+	cursor: grab;
+}
+}
