@@ -1,0 +1,113 @@
+/* Adapted from the default theme of @ui-sdk/core (Apache-2.0). See NOTICE. */
+@layer iui {
+[data-slot="toast-region"] {
+    position: fixed;
+    inset: auto;
+    z-index: 60;
+    width: 22rem;
+    max-width: calc(100vw - 2rem);
+    margin: 1rem;
+    padding: 0;
+    overflow: visible;
+    border: 0;
+    background: transparent;
+
+    &[data-side="bottom"] {
+      bottom: 0;
+    }
+
+    &[data-side="top"] {
+      top: 0;
+    }
+
+    &[data-align="end"] {
+      inset-inline-end: 0;
+    }
+
+    &[data-align="start"] {
+      inset-inline-start: 0;
+    }
+
+    &[data-align="center"] {
+      left: 50%;
+      margin-inline: 0;
+      translate: -50%;
+    }
+  }
+
+[data-slot="toast-list"] {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--ui-spacing) * 2);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    [data-side="bottom"] > & {
+      flex-direction: column-reverse;
+    }
+  }
+
+[data-slot="toast"] {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: calc(var(--ui-spacing) * 1) calc(var(--ui-spacing) * 3);
+    padding: calc(var(--ui-spacing) * 4);
+    border: 1px solid var(--ui-border);
+    border-radius: calc(var(--ui-radius) * 1.5);
+    background: var(--ui-background);
+    box-shadow: var(--ui-shadow);
+    color: var(--ui-foreground);
+    font-size: var(--ui-font-size);
+
+    &[data-type="error"] {
+      border-color: color-mix(
+        in oklab,
+        var(--ui-destructive) 30%,
+        var(--ui-background)
+      );
+    }
+  }
+
+[data-slot="toast-title"] {
+    flex: 1 1 60%;
+    margin: 0;
+    font-size: var(--ui-font-size);
+    font-weight: 600;
+  }
+
+[data-slot="toast-description"] {
+    flex: 1 1 100%;
+    order: 1;
+    margin: 0;
+    color: var(--ui-muted-foreground);
+    font-size: calc(var(--ui-font-size) - 0.0625rem);
+  }
+
+[data-slot="toast-action"] {
+    height: calc(var(--ui-spacing) * 7);
+    padding-inline: calc(var(--ui-spacing) * 2.5);
+  }
+
+[data-slot="toast-progress"] {
+    position: absolute;
+    inset-block-end: 0;
+    inset-inline-start: 0;
+    width: 100%;
+    height: 2px;
+    background: var(--ui-muted-foreground);
+    animation: ui-toast-progress var(--toast-duration) linear forwards;
+
+    &[data-paused] {
+      animation-play-state: paused;
+    }
+  }
+
+@keyframes ui-toast-progress {
+    to {
+      width: 0;
+    }
+  }
+}
