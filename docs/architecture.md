@@ -33,6 +33,12 @@ The registry ships inside the CLI package, so no server is needed. `add` copies
 a component and what it depends on, regenerates `ui.css`, and installs the
 exact UI SDK version. It never replaces an edited file without `--overwrite`.
 
+## Demos and stories
+
+`apps/docs/src/demos/<name>.svelte` is the basic demo. Variants live in
+`demos/<name>/`, and `pnpm sync` writes one story for each. `pnpm check` fails
+when a part that UI SDK exports appears in none of them.
+
 ## UI SDK upgrades
 
 1. Change the version in `registry/registry.json` and `package.json`.

@@ -14,7 +14,9 @@ from `docs/decisions/`, the decisions win.
   attributes. Use the `--ui-*` tokens and logical properties.
 - Check APIs against the installed `.d.ts` files. Never guess them.
 - One UI SDK version: `registry/registry.json`, matched by `package.json`.
-- Every component has a folder, and a demo in `apps/docs/src/demos/`.
+- Every component has a folder, and a demo in `apps/docs/src/demos/`. Variants
+  go in `apps/docs/src/demos/<name>/`; each becomes a story. Every exported part
+  must appear in one of them.
 - Work in small steps, run the checks, and report real results.
 - Passing tests do not prove a component looks right. Look at it.
 

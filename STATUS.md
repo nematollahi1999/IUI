@@ -2,7 +2,9 @@
 
 Plan: [ROADMAP.md](ROADMAP.md).
 
-56 of 56 UI SDK components (`0.1.0-beta.26`). Not published.
+56 of 56 UI SDK components (`0.1.0-beta.26`), and all 383 exported parts appear
+in at least one Storybook story. `pnpm check` fails if one is missing. Not
+published.
 
 ## What is checked
 
@@ -14,7 +16,14 @@ Plan: [ROADMAP.md](ROADMAP.md).
 ## Known gaps
 
 - The look is UI SDK's default theme, not an IUI design.
-- Demos are adapted from UI SDK's documentation: one basic example each.
+- A menu, popover or select that has an arrow and no inner list does not scroll
+  when its content is taller than the screen.
+- The part check reads the demo source. It does not prove that a part renders or
+  behaves correctly.
+- The docs site and browser tests cover only each component's basic demo, not
+  its variant stories.
+- Most demos are adapted from UI SDK's documentation. Not every option of every
+  component has a story.
 - No keyboard or form tests for most components. No screen reader, Firefox or
   WebKit testing.
 - No license; the CLI cannot be published yet.
