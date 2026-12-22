@@ -1,0 +1,1026 @@
+{
+  "color": {
+    "brand": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1686,
+          0.6667,
+          0.5373
+        ],
+        "alpha": 1,
+        "hex": "#2baa89"
+      },
+      "$description": "Brand green. Marks, rating stars, focus-free accents and the top edge of primary controls. Never put small white text on it (2.9:1)."
+    },
+    "ink": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0745,
+          0.0784,
+          0.0824
+        ],
+        "alpha": 1,
+        "hex": "#131415"
+      },
+      "$description": "Brand ink. The dark theme canvas."
+    },
+    "ink-raised": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1176,
+          0.1216,
+          0.1294
+        ],
+        "alpha": 1,
+        "hex": "#1e1f21"
+      },
+      "$description": "Brand ink, one step up. The dark theme surface."
+    },
+    "red": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8667,
+          0.2549,
+          0.2549
+        ],
+        "alpha": 1,
+        "hex": "#dd4141"
+      },
+      "$description": "Brand red. Source of the danger family."
+    },
+    "blue": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1255,
+          0.5098,
+          0.8431
+        ],
+        "alpha": 1,
+        "hex": "#2082d7"
+      },
+      "$description": "Brand blue. Source of the info family."
+    },
+    "amber": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          0.7216,
+          0
+        ],
+        "alpha": 1,
+        "hex": "#ffb800"
+      },
+      "$description": "Brand amber. Source of the warning family. Pair with ink text only."
+    },
+    "bg-canvas": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9686,
+          0.9725,
+          0.9804
+        ],
+        "alpha": 1,
+        "hex": "#f7f8fa"
+      },
+      "$description": "Page background, behind every surface."
+    },
+    "bg-surface": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "alpha": 1,
+        "hex": "#ffffff"
+      },
+      "$description": "Inputs, outline buttons and unchecked controls."
+    },
+    "bg-subtle": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9333,
+          0.9412,
+          0.9529
+        ],
+        "alpha": 1,
+        "hex": "#eef0f3"
+      },
+      "$description": "Hovered or highlighted rows, table headers, ghost button hover."
+    },
+    "bg-well-top": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8745,
+          0.8863,
+          0.9059
+        ],
+        "alpha": 1,
+        "hex": "#dfe2e7"
+      },
+      "$description": "Top of a recessed track: switch off, slider, progress, segmented control."
+    },
+    "bg-well-bottom": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9216,
+          0.9294,
+          0.9412
+        ],
+        "alpha": 1,
+        "hex": "#ebedf0"
+      },
+      "$description": "Bottom of a recessed track."
+    },
+    "bg-overlay": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0745,
+          0.0784,
+          0.0824
+        ],
+        "alpha": 0.502,
+        "hex": "#131415"
+      },
+      "$description": "Scrim behind dialogs and drawers."
+    },
+    "text-default": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0745,
+          0.0784,
+          0.0824
+        ],
+        "alpha": 1,
+        "hex": "#131415"
+      },
+      "$description": "Main text on canvas, surface and subtle."
+    },
+    "text-muted": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.3569,
+          0.3765,
+          0.4078
+        ],
+        "alpha": 1,
+        "hex": "#5b6068"
+      },
+      "$description": "Secondary text, placeholders and hints on canvas, surface, subtle and wells."
+    },
+    "text-brand": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0902,
+          0.4392,
+          0.3529
+        ],
+        "alpha": 1,
+        "hex": "#17705a"
+      },
+      "$description": "Green text and icons on canvas and surface."
+    },
+    "text-danger": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7255,
+          0.1725,
+          0.1725
+        ],
+        "alpha": 1,
+        "hex": "#b92c2c"
+      },
+      "$description": "Error text and destructive menu items on canvas and surface."
+    },
+    "text-info": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0863,
+          0.4039,
+          0.6824
+        ],
+        "alpha": 1,
+        "hex": "#1667ae"
+      },
+      "$description": "Info text and icons on canvas and surface."
+    },
+    "text-warning": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.4784,
+          0.3373,
+          0
+        ],
+        "alpha": 1,
+        "hex": "#7a5600"
+      },
+      "$description": "Warning text and icons on canvas and surface."
+    },
+    "edge-surface-bottom": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8039,
+          0.8157,
+          0.8392
+        ],
+        "alpha": 1,
+        "hex": "#cdd0d6"
+      },
+      "$description": "Divider lines inside areas and between page regions."
+    },
+    "area-top": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "alpha": 1,
+        "hex": "#ffffff"
+      },
+      "$description": "Top left of the gradient on big areas: dialogs, dropdowns, drawers, toasts, cards, tables."
+    },
+    "area-bottom": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.949,
+          0.9569,
+          0.9686
+        ],
+        "alpha": 1,
+        "hex": "#f2f4f7"
+      },
+      "$description": "Bottom right of the area gradient."
+    },
+    "area-edge-top": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0745,
+          0.0784,
+          0.0824
+        ],
+        "alpha": 0.09,
+        "hex": "#131415"
+      },
+      "$description": "Top left of the 1px area edge. Slightly transparent."
+    },
+    "area-edge-bottom": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0745,
+          0.0784,
+          0.0824
+        ],
+        "alpha": 0.22,
+        "hex": "#131415"
+      },
+      "$description": "Bottom right of the 1px area edge. Slightly transparent."
+    },
+    "area-inset": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0745,
+          0.0784,
+          0.0824
+        ],
+        "alpha": 0.039,
+        "hex": "#131415"
+      },
+      "$description": "Fill of a box inside an area."
+    },
+    "edge-control-top": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7765,
+          0.7922,
+          0.8157
+        ],
+        "alpha": 1,
+        "hex": "#c6cad0"
+      },
+      "$description": "Top stop of the edge on text fields (1px), selects and unchecked controls (2px)."
+    },
+    "edge-control-bottom": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.502,
+          0.5216,
+          0.549
+        ],
+        "alpha": 1,
+        "hex": "#80858c"
+      },
+      "$description": "Bottom stop of the edge on text fields, selects and unchecked controls. In light it carries the 3:1 boundary; in dark the top stop does."
+    },
+    "edge-focus-top": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.4824,
+          0.502,
+          0.5333
+        ],
+        "alpha": 1,
+        "hex": "#7b8088"
+      },
+      "$description": "Top stop of a focused or open field edge. A stronger tone of the same gray; at 26% it is also the halo."
+    },
+    "edge-focus-bottom": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2902,
+          0.3059,
+          0.3333
+        ],
+        "alpha": 1,
+        "hex": "#4a4e55"
+      },
+      "$description": "Bottom stop of a focused or open field edge."
+    },
+    "ring": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.3569,
+          0.3765,
+          0.4078
+        ],
+        "alpha": 1,
+        "hex": "#5b6068"
+      },
+      "$description": "Keyboard focus on checkboxes, tabs and rows. Neutral gray. Buttons use their own family color. 3:1 or better on canvas and surface in both themes."
+    },
+    "raised-top": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9451,
+          0.949,
+          0.9608
+        ],
+        "alpha": 1,
+        "hex": "#f1f2f5"
+      },
+      "$description": "Top of a raised pill: selected segment, pressed toggle, current page."
+    },
+    "raised-bottom": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "alpha": 1,
+        "hex": "#ffffff"
+      },
+      "$description": "Bottom of a raised pill."
+    },
+    "raised-edge-top": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8745,
+          0.8824,
+          0.898
+        ],
+        "alpha": 1,
+        "hex": "#dfe1e5"
+      },
+      "$description": "Top edge of a raised pill."
+    },
+    "raised-edge-bottom": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6902,
+          0.7059,
+          0.7333
+        ],
+        "alpha": 1,
+        "hex": "#b0b4bb"
+      },
+      "$description": "Bottom edge of a raised pill."
+    },
+    "neutral-fill-top": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1451,
+          0.1451,
+          0.1451
+        ],
+        "alpha": 1,
+        "hex": "#252525"
+      },
+      "$description": "Top (darker) stop of the neutral button fill."
+    },
+    "neutral-fill-bottom": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2039,
+          0.2039,
+          0.2039
+        ],
+        "alpha": 1,
+        "hex": "#343434"
+      },
+      "$description": "Bottom (lighter) stop of the neutral button fill."
+    },
+    "neutral-edge-top": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2588,
+          0.2588,
+          0.2588
+        ],
+        "alpha": 1,
+        "hex": "#424242"
+      },
+      "$description": "Top (lighter) stop of the neutral button 2px edge."
+    },
+    "neutral-edge-bottom": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1098,
+          0.1098,
+          0.1098
+        ],
+        "alpha": 1,
+        "hex": "#1c1c1c"
+      },
+      "$description": "Bottom (darker) stop of the neutral button 2px edge."
+    },
+    "neutral-on": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "alpha": 1,
+        "hex": "#ffffff"
+      },
+      "$description": "Text and icons on both neutral button fill stops, 4.5:1 or better."
+    },
+    "neutral-state": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "alpha": 1,
+        "hex": "#ffffff"
+      },
+      "$description": "Mixed into the neutral button fill at 6% on hover and 12% on press."
+    },
+    "primary-fill-top": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.102,
+          0.451,
+          0.349
+        ],
+        "alpha": 1,
+        "hex": "#1a7359"
+      },
+      "$description": "Top (darker) stop of the primary fill."
+    },
+    "primary-fill-bottom": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1333,
+          0.5176,
+          0.4157
+        ],
+        "alpha": 1,
+        "hex": "#22846a"
+      },
+      "$description": "Bottom (lighter) stop of the primary fill."
+    },
+    "primary-edge-top": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2392,
+          0.7176,
+          0.5804
+        ],
+        "alpha": 1,
+        "hex": "#3db794"
+      },
+      "$description": "Top (lighter) stop of the primary 2px edge."
+    },
+    "primary-edge-bottom": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0745,
+          0.3451,
+          0.2745
+        ],
+        "alpha": 1,
+        "hex": "#135846"
+      },
+      "$description": "Bottom (darker) stop of the primary 2px edge."
+    },
+    "primary-on": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "alpha": 1,
+        "hex": "#ffffff"
+      },
+      "$description": "Text and icons on both primary fill stops, 4.5:1 or better."
+    },
+    "primary-state": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0,
+          0,
+          0
+        ],
+        "alpha": 1,
+        "hex": "#000000"
+      },
+      "$description": "Mixed into the primary fill at 6% on hover and 12% on press."
+    },
+    "secondary-fill-top": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7765,
+          0.7843,
+          0.8
+        ],
+        "alpha": 1,
+        "hex": "#c6c8cc"
+      },
+      "$description": "Top (darker) stop of the secondary button fill."
+    },
+    "secondary-fill-bottom": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8706,
+          0.8784,
+          0.8902
+        ],
+        "alpha": 1,
+        "hex": "#dee0e3"
+      },
+      "$description": "Bottom (lighter) stop of the secondary button fill."
+    },
+    "secondary-edge-top": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8941,
+          0.902,
+          0.9137
+        ],
+        "alpha": 1,
+        "hex": "#e4e6e9"
+      },
+      "$description": "Top (lighter) stop of the secondary button 2px edge."
+    },
+    "secondary-edge-bottom": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.702,
+          0.7137,
+          0.7373
+        ],
+        "alpha": 1,
+        "hex": "#b3b6bc"
+      },
+      "$description": "Bottom (darker) stop of the secondary button 2px edge."
+    },
+    "secondary-on": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.149,
+          0.149,
+          0.149
+        ],
+        "alpha": 1,
+        "hex": "#262626"
+      },
+      "$description": "Text and icons on both secondary button fill stops, 4.5:1 or better."
+    },
+    "secondary-state": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "alpha": 1,
+        "hex": "#ffffff"
+      },
+      "$description": "Mixed into the secondary button fill at 6% on hover and 12% on press."
+    },
+    "danger-fill-top": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.749,
+          0.1922,
+          0.1922
+        ],
+        "alpha": 1,
+        "hex": "#bf3131"
+      },
+      "$description": "Top (darker) stop of the danger fill."
+    },
+    "danger-fill-bottom": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8314,
+          0.2392,
+          0.2392
+        ],
+        "alpha": 1,
+        "hex": "#d43d3d"
+      },
+      "$description": "Bottom (lighter) stop of the danger fill."
+    },
+    "danger-edge-top": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9686,
+          0.4471,
+          0.4471
+        ],
+        "alpha": 1,
+        "hex": "#f77272"
+      },
+      "$description": "Top (lighter) stop of the danger 2px edge."
+    },
+    "danger-edge-bottom": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.5922,
+          0.1294,
+          0.1294
+        ],
+        "alpha": 1,
+        "hex": "#972121"
+      },
+      "$description": "Bottom (darker) stop of the danger 2px edge."
+    },
+    "danger-on": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "alpha": 1,
+        "hex": "#ffffff"
+      },
+      "$description": "Text and icons on both danger fill stops, 4.5:1 or better."
+    },
+    "danger-state": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0,
+          0,
+          0
+        ],
+        "alpha": 1,
+        "hex": "#000000"
+      },
+      "$description": "Mixed into the danger fill at 6% on hover and 12% on press."
+    },
+    "success-tint": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.5765,
+          0.7922,
+          0.7333
+        ],
+        "alpha": 1,
+        "hex": "#93cabb"
+      },
+      "$description": "Fill of success badges and alerts."
+    },
+    "success-tint-edge-top": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2392,
+          0.7176,
+          0.5804
+        ],
+        "alpha": 1,
+        "hex": "#3db794"
+      },
+      "$description": "Top edge of success badges."
+    },
+    "success-tint-edge-bottom": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1765,
+          0.5882,
+          0.4706
+        ],
+        "alpha": 1,
+        "hex": "#2d9678"
+      },
+      "$description": "Bottom edge of success badges."
+    },
+    "success-tint-text": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0549,
+          0.3294,
+          0.2549
+        ],
+        "alpha": 1,
+        "hex": "#0e5441"
+      },
+      "$description": "Text on success-tint."
+    },
+    "danger-tint": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9765,
+          0.7412,
+          0.7412
+        ],
+        "alpha": 1,
+        "hex": "#f9bdbd"
+      },
+      "$description": "Fill of danger badges and alerts."
+    },
+    "danger-tint-edge-top": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9961,
+          0.498,
+          0.498
+        ],
+        "alpha": 1,
+        "hex": "#fe7f7f"
+      },
+      "$description": "Top edge of danger badges."
+    },
+    "danger-tint-edge-bottom": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.902,
+          0.3294,
+          0.3294
+        ],
+        "alpha": 1,
+        "hex": "#e65454"
+      },
+      "$description": "Bottom edge of danger badges."
+    },
+    "danger-tint-text": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.5608,
+          0.1216,
+          0.1216
+        ],
+        "alpha": 1,
+        "hex": "#8f1f1f"
+      },
+      "$description": "Text on danger-tint."
+    },
+    "info-tint": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7176,
+          0.8431,
+          0.9529
+        ],
+        "alpha": 1,
+        "hex": "#b7d7f3"
+      },
+      "$description": "Fill of info badges and alerts."
+    },
+    "info-tint-edge-top": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.3725,
+          0.6824,
+          0.9216
+        ],
+        "alpha": 1,
+        "hex": "#5faeeb"
+      },
+      "$description": "Top edge of info badges."
+    },
+    "info-tint-edge-bottom": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1255,
+          0.5098,
+          0.8431
+        ],
+        "alpha": 1,
+        "hex": "#2082d7"
+      },
+      "$description": "Bottom edge of info badges."
+    },
+    "info-tint-text": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0588,
+          0.2902,
+          0.4941
+        ],
+        "alpha": 1,
+        "hex": "#0f4a7e"
+      },
+      "$description": "Text on info-tint."
+    },
+    "warning-tint": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          0.8784,
+          0.6
+        ],
+        "alpha": 1,
+        "hex": "#ffe099"
+      },
+      "$description": "Fill of warning badges and alerts."
+    },
+    "warning-tint-edge-top": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          0.7961,
+          0.2706
+        ],
+        "alpha": 1,
+        "hex": "#ffcb45"
+      },
+      "$description": "Top edge of warning badges."
+    },
+    "warning-tint-edge-bottom": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8588,
+          0.6196,
+          0
+        ],
+        "alpha": 1,
+        "hex": "#db9e00"
+      },
+      "$description": "Bottom edge of warning badges."
+    },
+    "warning-tint-text": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.4196,
+          0.2902,
+          0
+        ],
+        "alpha": 1,
+        "hex": "#6b4a00"
+      },
+      "$description": "Text on warning-tint."
+    }
+  }
+}
