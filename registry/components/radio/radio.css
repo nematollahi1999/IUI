@@ -1,0 +1,23 @@
+/* Adapted from the default theme of @ui-sdk/core (Apache-2.0). See NOTICE. */
+@layer iui {
+[data-slot="radio-group"] {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--ui-spacing) * 2);
+  }
+
+[data-slot="radio"] {
+    border-radius: 50%;
+
+    &[data-checked] {
+      border-color: var(--ui-primary);
+    }
+  }
+
+[data-slot="radio-indicator"] {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background: var(--ui-primary);
+  }
+}
