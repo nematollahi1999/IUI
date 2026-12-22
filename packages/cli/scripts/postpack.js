@@ -3,6 +3,6 @@ import { rmSync } from 'node:fs';
 import path from 'node:path';
 
 const pkg = path.resolve(import.meta.dirname, '..');
-for (const name of ['registry', 'NOTICE', 'LICENSE-APACHE-ui-sdk']) {
+for (const name of ['registry', 'LICENSE', 'NOTICE', 'LICENSE-APACHE-ui-sdk']) {
 	rmSync(path.join(pkg, name), { recursive: true, force: true });
 }

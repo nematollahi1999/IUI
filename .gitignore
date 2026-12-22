@@ -37,5 +37,6 @@ Thumbs.db
 
 # Copied into the CLI package by prepack
 packages/cli/registry/
+packages/cli/LICENSE
 packages/cli/NOTICE
 packages/cli/LICENSE-APACHE-ui-sdk

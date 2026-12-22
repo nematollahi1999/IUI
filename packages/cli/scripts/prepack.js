@@ -7,6 +7,6 @@ const repo = path.resolve(pkg, '../..');
 
 rmSync(path.join(pkg, 'registry'), { recursive: true, force: true });
 cpSync(path.join(repo, 'registry'), path.join(pkg, 'registry'), { recursive: true });
-for (const name of ['NOTICE', 'LICENSE-APACHE-ui-sdk']) {
+for (const name of ['LICENSE', 'NOTICE', 'LICENSE-APACHE-ui-sdk']) {
 	cpSync(path.join(repo, name), path.join(pkg, name));
 }
