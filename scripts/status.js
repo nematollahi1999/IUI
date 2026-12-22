@@ -42,6 +42,20 @@ const pascal = (name, separator = '') =>
 		(_, dash, letter) => (dash ? separator : '') + letter.toUpperCase()
 	);
 
+// Every part a component exports has to be rendered by one of its demos.
+let partCount = 0;
+for (const name of ours.filter((n) => upstream.includes(n))) {
+	const types = readFileSync(at(`node_modules/@ui-sdk/svelte/dist/${name}.d.ts`), 'utf8');
+	const files = [name, ...variants(name).map((variant) => `${name}/${variant}`)]
+		.map((file) => at(`apps/docs/src/demos/${file}.svelte`))
+		.filter(existsSync);
+	const source = files.map((file) => readFileSync(file, 'utf8')).join('\n');
+	for (const [, part] of types.matchAll(/default as ([A-Za-z]+)/g)) {
+		partCount++;
+		if (!new RegExp(`<${part}\\b`).test(source)) problems.push(`no demo shows ${part} (${name})`);
+	}
+}
+
 const { uiSdk } = json('registry/registry.json');
 for (const name of ['@ui-sdk/core', '@ui-sdk/svelte']) {
 	if (json('package.json').devDependencies[name] !== uiSdk) {
@@ -113,4 +127,4 @@ for (let [file, content] of outputs) {
 if (problems.length) {
 	console.error(problems.join('\n'));
 	process.exitCode = 1;
-} else console.log(`${ours.length} components, matching UI SDK ${uiSdk}.`);
+} else console.log(`${ours.length} components and ${partCount} parts, matching UI SDK ${uiSdk}.`);
