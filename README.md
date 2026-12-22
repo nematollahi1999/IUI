@@ -69,5 +69,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md), [STATUS.md](STATUS.md) and
 
 ## License
 
-No license has been chosen yet. Demos adapted from UI SDK are Apache-2.0; see
-[NOTICE](NOTICE).
+[MIT](LICENSE). Demos adapted from UI SDK are Apache-2.0; see [NOTICE](NOTICE).
+The fonts are not part of this repository and have their own licenses.
