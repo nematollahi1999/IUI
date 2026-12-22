@@ -1,0 +1,41 @@
+/* Adapted from the default theme of @ui-sdk/core (Apache-2.0). See NOTICE. */
+@layer iui {
+:where([data-slot="menu-content"]) [data-slot="menu-trigger"] {
+    width: 100%;
+    height: auto;
+    justify-content: flex-start;
+    border: 0;
+    background: transparent;
+    font-weight: inherit;
+
+    &[data-open] {
+      background: var(--ui-muted);
+    }
+
+    &:not(:has(> svg))::after {
+      width: 1rem;
+      height: 1rem;
+      margin-inline-start: auto;
+      background: currentColor;
+      color: var(--ui-muted-foreground);
+      content: "";
+      mask: var(--ui-icon-chevron) center / contain no-repeat;
+      rotate: -90deg;
+    }
+
+    &:is([dir="rtl"] *)::after {
+      rotate: 90deg;
+    }
+  }
+
+:is([data-slot="menu-checkbox-item"], [data-slot="menu-radio-item"]) {
+    position: relative;
+    padding-inline-start: calc(var(--ui-spacing) * 4 + 1rem);
+  }
+
+[data-slot="menu-item-indicator"] {
+    position: absolute;
+    inset-inline-start: calc(var(--ui-spacing) * 2);
+    display: flex;
+  }
+}
