@@ -1,0 +1,12 @@
+/* Adapted from the default theme of @ui-sdk/core (Apache-2.0). See NOTICE. */
+@layer iui {
+[data-slot="checkbox"]:is([data-checked], [data-indeterminate]) {
+    border-color: var(--ui-primary);
+    background: var(--ui-primary);
+  }
+
+[data-slot="checkbox-indicator"] {
+    --ui-icon-size: 0.75rem;
+    display: flex;
+  }
+}
