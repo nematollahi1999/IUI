@@ -1,0 +1,24 @@
+@layer iui {
+[data-slot="waterfall"] {
+	display: grid;
+	gap: var(--ui-spacing);
+	font-size: var(--ui-font-size);
+}
+
+[data-slot="waterfall-row"],
+[data-slot="waterfall-header-row"] {
+	display: grid;
+	grid-template-columns: minmax(6rem, 1fr) 3fr;
+	align-items: center;
+	gap: calc(var(--ui-spacing) * 2);
+}
+
+/* The component sets each bar's position and length as variables. */
+[data-slot="waterfall-bar"] {
+	height: calc(var(--ui-spacing) * 3);
+	margin-inline-start: var(--waterfall-start, 0);
+	width: var(--waterfall-size, 100%);
+	min-width: 2px;
+	background: var(--ui-primary);
+}
+}
