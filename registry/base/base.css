@@ -1211,3 +1211,55 @@ kbd[data-slot],
 	font-size: 0;
 }
 }
+
+/* IUI: the default theme draws no popup arrows. The component sets the position along the edge. */
+@layer iui {
+/* :where() keeps this weak, so a component can recolor its arrow. The borders are
+   physical, not logical: the box is turned 45 degrees and must not mirror in RTL. */
+:where([data-slot$="-arrow"]:not([data-slot*="scroll"])) {
+	width: 0.5rem;
+	height: 0.5rem;
+	border: 1px solid var(--ui-border);
+	background: var(--ui-background);
+	rotate: 45deg;
+
+	&[data-side="bottom"] {
+		top: -0.3125rem;
+		border-right: 0;
+		border-bottom: 0;
+	}
+
+	&[data-side="top"] {
+		bottom: -0.3125rem;
+		border-left: 0;
+		border-top: 0;
+	}
+
+	&[data-side="right"] {
+		left: -0.3125rem;
+		border-top: 0;
+		border-right: 0;
+	}
+
+	&[data-side="left"] {
+		right: -0.3125rem;
+		border-bottom: 0;
+		border-left: 0;
+	}
+}
+
+[data-slot="tooltip-arrow"] {
+	border-color: var(--ui-foreground);
+	background: var(--ui-foreground);
+}
+
+/* A scrolling popup would clip its arrow. The list inside scrolls instead. */
+[data-slot$="-content"]:has(> [data-slot$="-arrow"]:not([data-slot*="scroll"])) {
+	overflow: visible;
+
+	& > [data-slot$="-list"] {
+		max-height: var(--available-height);
+		overflow-y: auto;
+	}
+}
+}
