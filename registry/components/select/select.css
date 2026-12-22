@@ -1,0 +1,37 @@
+/* Adapted from the default theme of @ui-sdk/core (Apache-2.0). See NOTICE. */
+@layer iui {
+[data-slot="select-trigger"] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(var(--ui-spacing) * 2);
+    min-width: 12rem;
+    height: calc(var(--ui-spacing) * 8);
+    padding-inline: calc(var(--ui-spacing) * 2.5);
+    border: 1px solid var(--ui-input);
+    border-radius: var(--ui-radius);
+    background: var(--ui-background);
+    color: var(--ui-foreground);
+    font: inherit;
+    font-size: var(--ui-font-size);
+    text-align: start;
+    cursor: pointer;
+
+    &:is(:focus-visible, [data-open]) {
+      border-color: var(--ui-ring-border);
+    }
+
+    &[data-invalid] {
+      border-color: var(--ui-destructive);
+    }
+
+    &[data-disabled] {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+  }
+
+[data-slot="select-value"][data-placeholder] {
+    color: var(--ui-muted-foreground);
+  }
+}
