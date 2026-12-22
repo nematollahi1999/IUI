@@ -1,8 +1,22 @@
 {
 	"uiSdk": "0.1.0-beta.26",
 	"dependencies": {
-		"date-picker": ["calendar"],
+		"accordion": ["icon"],
+		"button": ["icon"],
+		"calendar": ["icon"],
+		"checkbox": ["icon"],
+		"collapsible": ["icon"],
+		"combobox": ["icon"],
+		"date-picker": ["calendar", "icon"],
+		"dialog": ["icon"],
+		"listbox": ["icon"],
+		"menu": ["icon"],
 		"menubar": ["menu"],
-		"time-input": ["date-input"]
+		"number-input": ["icon"],
+		"password-input": ["icon"],
+		"select": ["icon"],
+		"spinner": ["icon"],
+		"time-input": ["date-input"],
+		"toast": ["icon"]
 	}
 }

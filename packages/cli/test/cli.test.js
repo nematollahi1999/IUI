@@ -23,7 +23,7 @@ test('init imports the styles once, before and after Tailwind', () => {
 	const css = read(dir, 'src/app.css');
 	run(dir, 'init');
 	assert.equal(read(dir, 'src/app.css'), css);
-	assert.match(css, /layer\.css[\s\S]*layers\.css[\s\S]*ui\.css/);
+	assert.match(css, /layers\.css[\s\S]*layer\.css[\s\S]*ui\.css/);
 });
 
 test('add --all copies every component and indexes its styles', () => {
@@ -34,14 +34,14 @@ test('add --all copies every component and indexes its styles', () => {
 	const listed = run(dir, 'list').stdout.trim().split('\n');
 	const folders = readdirSync(path.join(dir, 'src/lib/components/ui'));
 	for (const name of listed) assert.ok(folders.includes(name), name);
-	assert.match(read(dir, 'src/lib/components/ui/ui.css'), /select\/select\.css/);
+	assert.match(read(dir, 'src/lib/components/ui/ui.css'), /web\.css[\s\S]*components\.css/);
 });
 
 test('add brings dependencies and keeps local edits', () => {
 	const dir = project();
 	run(dir, 'init');
 	run(dir, 'add', 'date-picker', '--no-install');
-	const file = 'src/lib/components/ui/calendar/calendar.css';
+	const file = 'src/lib/components/ui/calendar/calendar-month.svelte';
 	writeFileSync(path.join(dir, file), 'mine\n');
 	const refused = run(dir, 'add', 'calendar', '--no-install');
 	assert.equal(refused.status, 1);
@@ -61,7 +61,7 @@ test('adding a component keeps an edited dependency', () => {
 	const dir = project();
 	run(dir, 'init');
 	run(dir, 'add', 'calendar', '--no-install');
-	const file = 'src/lib/components/ui/calendar/calendar.css';
+	const file = 'src/lib/components/ui/calendar/calendar-month.svelte';
 	writeFileSync(path.join(dir, file), 'mine\n');
 	const result = run(dir, 'add', 'date-picker', '--overwrite', '--no-install');
 	assert.equal(result.status, 0, result.stderr);
