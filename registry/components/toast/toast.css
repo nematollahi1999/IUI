@@ -111,3 +111,15 @@
     }
   }
 }
+
+/* IUI: a close button with its own label, like "Dismiss", takes the text's width and no icon. */
+@layer iui {
+[data-slot="toast-close"]:not(:empty, :has(svg)) {
+	width: auto;
+	padding-inline: calc(var(--ui-spacing) * 2);
+
+	&::before {
+		content: none;
+	}
+}
+}
