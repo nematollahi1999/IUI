@@ -76,3 +76,44 @@
     }
   }
 }
+
+/* IUI: an indicator slides between tabs, in place of each tab's own underline. */
+@layer iui {
+[data-slot="tabs-list"]:has(> [data-slot="tabs-indicator"]) {
+	position: relative;
+
+	& > [data-slot="tabs-tab"] {
+		border-color: transparent;
+	}
+}
+
+[data-slot="tabs-indicator"] {
+	position: absolute;
+	bottom: -1px;
+	left: var(--active-tab-left);
+	width: var(--active-tab-width);
+	height: 2px;
+	background: var(--ui-foreground);
+	transition: left 0.15s, width 0.15s;
+
+	&[data-orientation="vertical"] {
+		top: var(--active-tab-top);
+		bottom: auto;
+		left: auto;
+		inset-inline-end: -1px;
+		width: 2px;
+		height: var(--active-tab-height);
+		transition: top 0.15s, height 0.15s;
+	}
+
+	&:not([data-visible]) {
+		display: none;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	[data-slot="tabs-indicator"] {
+		transition: none;
+	}
+}
+}
