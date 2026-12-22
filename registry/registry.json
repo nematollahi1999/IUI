@@ -1,0 +1,8 @@
+{
+	"uiSdk": "0.1.0-beta.26",
+	"dependencies": {
+		"date-picker": ["calendar"],
+		"menubar": ["menu"],
+		"time-input": ["date-input"]
+	}
+}
