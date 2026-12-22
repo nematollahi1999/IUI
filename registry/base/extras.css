@@ -1,0 +1,360 @@
+/* Parts the design system does not cover yet. components.css stays a copy of the
+   design, so anything added for the library goes here. */
+@layer iui {
+/* The calendar buttons carry a text glyph. The design puts an icon inside them. */
+:is([data-slot="calendar-previous"], [data-slot="calendar-next"]):not(:has(svg)) {
+	font-size: 0;
+
+	&::before {
+		width: var(--size-icon);
+		height: var(--size-icon);
+		background: currentColor;
+		content: "";
+		mask: var(--ui-icon-chevron) center / contain no-repeat;
+		rotate: 90deg;
+	}
+}
+
+[data-slot="calendar-next"]:not(:has(svg))::before {
+	rotate: -90deg;
+}
+
+/* Popup arrows. :where() keeps this weak, so a component can recolor its arrow. The
+   borders are physical, not logical: the box is turned 45 degrees and must not mirror. */
+:where([data-slot$="-arrow"]:not([data-slot*="scroll"])) {
+	width: 8px;
+	height: 8px;
+	border: var(--border-line) solid var(--color-area-edge-bottom);
+	background: var(--color-area-top);
+	rotate: 45deg;
+
+	&[data-side="bottom"] {
+		top: -5px;
+		border-right: 0;
+		border-bottom: 0;
+	}
+
+	&[data-side="top"] {
+		bottom: -5px;
+		border-top: 0;
+		border-left: 0;
+		background: var(--color-area-bottom);
+	}
+
+	&[data-side="right"] {
+		left: -5px;
+		border-top: 0;
+		border-right: 0;
+	}
+
+	&[data-side="left"] {
+		right: -5px;
+		border-bottom: 0;
+		border-left: 0;
+	}
+}
+
+[data-slot="tooltip-arrow"] {
+	border-color: var(--color-neutral-fill-bottom);
+	background: var(--color-neutral-fill-bottom);
+}
+
+/* A scrolling popup would clip its arrow. The list inside scrolls instead. */
+[data-slot$="-content"]:has(> [data-slot$="-arrow"]:not([data-slot*="scroll"])) {
+	overflow: visible;
+
+	& > [data-slot$="-list"] {
+		max-height: var(--available-height);
+		overflow-y: auto;
+	}
+}
+
+/* Small controls the design has no rule for. */
+:is(
+	[data-slot="select-clear"],
+	[data-slot="combobox-clear"],
+	[data-slot="autocomplete-clear"],
+	[data-slot="autocomplete-trigger"],
+	[data-slot="carousel-play-toggle"],
+	[data-slot="image-cropper-flip"],
+	[data-slot="image-cropper-rotate"],
+	[data-slot="pagination-first"],
+	[data-slot="pagination-last"],
+	[data-slot="scroll-area-scroll-to-end"]
+) {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: var(--size-control-sm);
+	height: var(--size-control-sm);
+	padding-inline: var(--space-2);
+	border: var(--border-line) solid var(--color-edge-control-top);
+	border-radius: var(--radius-row);
+	background: var(--color-bg-surface);
+	color: var(--color-text-default);
+	font: 400 13px/18px var(--font-sans);
+	cursor: pointer;
+
+	&:hover:not([data-disabled], :disabled) {
+		background: var(--color-bg-subtle);
+	}
+
+	&:is([data-disabled], :disabled) {
+		opacity: 0.55;
+		cursor: not-allowed;
+	}
+}
+
+:is([data-slot="calendar-month-select"], [data-slot="calendar-year-select"]) {
+	height: var(--size-control-sm);
+	padding-inline: var(--space-1);
+	border: var(--border-line) solid var(--color-edge-control-top);
+	border-radius: var(--radius-row);
+	background: var(--color-bg-surface);
+	color: var(--color-text-default);
+	font: 400 14px/20px var(--font-sans);
+}
+
+:is(
+	[data-slot="select-status"],
+	[data-slot="combobox-status"],
+	[data-slot="autocomplete-status"],
+	[data-slot="command-status"],
+	[data-slot="trigger-menu-status"],
+	[data-slot="trigger-menu-hint"]
+):not(:empty) {
+	padding: var(--space-1) 10px;
+	color: var(--color-text-muted);
+	font: 400 12px/16px var(--font-sans);
+}
+
+/* Group headings and separators the design gives only to some lists. */
+:is(
+	[data-slot="combobox-group-label"],
+	[data-slot="listbox-group-label"],
+	[data-slot="autocomplete-group-label"],
+	[data-slot="trigger-menu-group-label"]
+) {
+	padding: 8px 10px 4px;
+	color: var(--color-text-muted);
+	font: 400 12px/16px var(--font-sans);
+}
+
+:is(
+	[data-slot="select-separator"],
+	[data-slot="combobox-separator"],
+	[data-slot="listbox-separator"],
+	[data-slot="autocomplete-separator"],
+	[data-slot="trigger-menu-separator"]
+) {
+	height: var(--border-divider);
+	margin: var(--space-1) 0;
+	background: var(--color-edge-surface-bottom);
+}
+
+/* With a list inside, the list scrolls, so the search field and scroll arrows stay put. */
+[data-slot="select-content"]:has(> [data-slot="select-list"]):popover-open {
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+
+	& > [data-slot="select-list"] {
+		min-height: 0;
+		overflow-y: auto;
+	}
+}
+
+:is([data-slot="select-scroll-up-arrow"], [data-slot="select-scroll-down-arrow"]) {
+	display: flex;
+	flex-shrink: 0;
+	align-items: center;
+	justify-content: center;
+	height: var(--space-6);
+	color: var(--color-text-muted);
+	cursor: default;
+}
+
+[data-slot="select-input"] {
+	flex-shrink: 0;
+	width: 100%;
+	height: var(--size-row);
+	margin-block-end: var(--space-1);
+	padding-inline: var(--space-2);
+	border: 0;
+	border-bottom: var(--border-divider) solid var(--color-edge-surface-bottom);
+	background: none;
+	color: var(--color-text-default);
+	font: 400 14px/20px var(--font-sans);
+
+	&:focus-visible {
+		border-color: var(--color-edge-focus-bottom);
+		outline: none;
+	}
+}
+
+[data-slot="scroll-area-scroll-to-end"] {
+	position: absolute;
+	inset-block-end: var(--space-2);
+	inset-inline: 0;
+	width: fit-content;
+	margin-inline: auto;
+
+	&:not([data-visible]) {
+		visibility: hidden;
+	}
+}
+
+[data-slot="drawer-handle"] {
+	display: block;
+	flex-shrink: 0;
+	align-self: center;
+	width: 36px;
+	height: 4px;
+	margin-block-start: -8px;
+	padding: 0;
+	border: 0;
+	border-radius: var(--radius-pill);
+	background: var(--color-edge-control-bottom);
+	cursor: grab;
+}
+
+/* An indicator slides between tabs, in place of each tab's own underline. */
+[data-slot="tabs-list"]:has(> [data-slot="tabs-indicator"]) {
+	position: relative;
+
+	& > [data-slot="tabs-tab"]::after {
+		content: none;
+	}
+}
+
+[data-slot="tabs-indicator"] {
+	position: absolute;
+	bottom: -1px;
+	left: var(--active-tab-left);
+	width: var(--active-tab-width);
+	height: 3px;
+	border-radius: 3px 3px 0 0;
+	background: linear-gradient(var(--color-primary-edge-top), var(--color-primary-fill-bottom));
+	transition: left var(--duration-fast), width var(--duration-fast);
+
+	&[data-orientation="vertical"] {
+		inset-inline-end: -1px;
+		top: var(--active-tab-top);
+		bottom: auto;
+		left: auto;
+		width: 3px;
+		height: var(--active-tab-height);
+		border-radius: 3px;
+		transition: top var(--duration-fast), height var(--duration-fast);
+	}
+
+	&:not([data-visible]) {
+		display: none;
+	}
+}
+
+[data-slot="navigation-menu"]:has(> [data-slot="navigation-menu-indicator"]) {
+	position: relative;
+}
+
+[data-slot="navigation-menu-indicator"] {
+	position: absolute;
+	top: calc(var(--active-item-top) + var(--active-item-height) - 3px);
+	left: var(--active-item-left);
+	width: var(--active-item-width);
+	height: 3px;
+	border-radius: 3px 3px 0 0;
+	background: linear-gradient(var(--color-primary-edge-top), var(--color-primary-fill-bottom));
+	transition: left var(--duration-fast), width var(--duration-fast);
+
+	&:not([data-visible]) {
+		display: none;
+	}
+}
+
+[data-slot="tree-checkbox"] {
+	display: inline-flex;
+	flex-shrink: 0;
+	align-items: center;
+	justify-content: center;
+	width: var(--size-check);
+	height: var(--size-check);
+	border: var(--border-line) solid var(--color-edge-control-bottom);
+	border-radius: var(--radius-sm);
+	background: var(--color-bg-surface);
+	color: var(--color-primary-on);
+
+	&:is([data-checked], [data-indeterminate]) {
+		border-color: var(--color-primary-edge-bottom);
+		background: var(--color-primary-fill-bottom);
+
+		&::before {
+			width: 12px;
+			height: 12px;
+			background: currentColor;
+			content: "";
+			mask: var(--ui-icon-check) center / contain no-repeat;
+		}
+	}
+
+	&[data-indeterminate]::before {
+		mask-image: var(--ui-icon-minus);
+	}
+}
+
+/* web.css draws these with its own shapes. A tree chevron turns from a right arrow. */
+[data-slot="tree-indicator"] {
+	--ui-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7.8 5.5 4.5 4.5-4.5 4.5'/%3E%3C/svg%3E");
+}
+
+[data-slot="file-input-trigger"] {
+	width: fit-content;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	[data-slot="tabs-indicator"],
+	[data-slot="navigation-menu-indicator"] {
+		transition: none;
+	}
+}
+}
+
+@layer iui {
+/* A part that brings its own handle replaces the built-in grip. */
+.iui-grip:has(~ [data-slot="drawer-handle"]) {
+	display: none;
+}
+
+/* A dialog inside its own viewport still has to hold its close button. */
+[data-slot="dialog-content"][data-viewport] {
+	position: relative;
+}
+
+/* The design has no rule for a mark on the waterfall axis. It takes a second header line. */
+[data-slot="waterfall-header-row"]:has([data-slot="waterfall-mark"]) {
+	height: calc(var(--size-row) + var(--space-4));
+
+	& [data-slot="waterfall-tick"] {
+		inset-block-end: var(--space-4);
+	}
+}
+
+[data-slot="waterfall-mark"] {
+	position: absolute;
+	inset-block-end: 0;
+	inset-inline-start: var(--waterfall-mark);
+	color: var(--color-text-default);
+	font: 500 11px/14px var(--font-sans);
+	white-space: nowrap;
+
+	&[data-outside] {
+		display: none;
+	}
+}
+
+[data-slot="number-input-group"] > [data-slot="number-input-scrub-area"] {
+	align-self: center;
+	padding-inline-start: var(--space-2);
+	color: var(--color-text-muted);
+}
+}

@@ -1,2 +1,3 @@
-/* Import before Tailwind so utilities beat component styles, and preflight does not. */
-@layer ui-sdk, theme, base, iui, components, utilities;
+/* The SDK's default sheet goes into ui-defaults, above Tailwind's reset. Left in its own
+   ui-sdk layer it would lose to the reset, because that layer is always declared first. */
+@layer theme, base, ui-defaults, iui, components, utilities;
