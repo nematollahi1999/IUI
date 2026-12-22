@@ -103,3 +103,34 @@
     }
   }
 }
+
+/* IUI: an indicator marks the active item, in place of the current link's own underline. */
+@layer iui {
+[data-slot="navigation-menu"]:has(> [data-slot="navigation-menu-indicator"]) {
+	position: relative;
+
+	& [data-slot="navigation-menu-link"][data-current] {
+		box-shadow: none;
+	}
+}
+
+[data-slot="navigation-menu-indicator"] {
+	position: absolute;
+	top: calc(var(--active-item-top) + var(--active-item-height) - 2px);
+	left: var(--active-item-left);
+	width: var(--active-item-width);
+	height: 2px;
+	background: var(--ui-ring);
+	transition: left 0.15s, width 0.15s;
+
+	&:not([data-visible]) {
+		display: none;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	[data-slot="navigation-menu-indicator"] {
+		transition: none;
+	}
+}
+}
