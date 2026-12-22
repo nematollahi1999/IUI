@@ -36,6 +36,12 @@
 
 	const label = (name: string) => name.charAt(0).toUpperCase() + name.slice(1).replaceAll('-', ' ');
 
+	// Storybook sends links to the parent page, so jump inside this one instead.
+	function jump(event: MouseEvent, id: string) {
+		event.preventDefault();
+		document.getElementById(id)?.scrollIntoView();
+	}
+
 	let { href }: { href?: (name: string) => string } = $props();
 </script>
 
@@ -45,7 +51,12 @@
 		<p>{demos.size} components. Open one to see all of its states.</p>
 		<nav aria-label="Groups">
 			{#each sections as section (section.title)}
-				<a href="#{section.title.toLowerCase()}">{section.title}</a>
+				<a
+					href="#{section.title.toLowerCase()}"
+					onclick={(event) => jump(event, section.title.toLowerCase())}
+				>
+					{section.title}
+				</a>
 			{/each}
 		</nav>
 	</header>

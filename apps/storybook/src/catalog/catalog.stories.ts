@@ -15,7 +15,7 @@ type Story = StoryObj;
 
 export const AllComponents: Story = {
 	args: {
-		href: (name: string) => `?path=/story/components-${name}--basic`
+		href: (name: string) => `./?path=/story/components-${name}--basic`
 	}
 };
 
