@@ -1,6 +1,7 @@
 @import '../../../registry/base/tokens.css';
 @import '../../../registry/base/base.css';
 @import '../../../registry/components/accordion/accordion.css';
+@import '../../../registry/components/autocomplete/autocomplete.css';
 @import '../../../registry/components/avatar/avatar.css';
 @import '../../../registry/components/calendar/calendar.css';
 @import '../../../registry/components/carousel/carousel.css';

@@ -1,0 +1,16 @@
+/* IUI styles. */
+
+/* IUI: group headings and separators, as in Menu and Command. */
+@layer iui {
+[data-slot="autocomplete-group-label"] {
+	padding: calc(var(--ui-spacing) * 1.5) calc(var(--ui-spacing) * 2) var(--ui-spacing);
+	color: var(--ui-muted-foreground);
+	font-size: calc(var(--ui-font-size) - 0.125rem);
+}
+
+[data-slot="autocomplete-separator"] {
+	height: 1px;
+	margin: var(--ui-spacing) calc(var(--ui-spacing) * -1);
+	background: var(--ui-border);
+}
+}

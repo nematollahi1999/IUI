@@ -27,7 +27,7 @@ Plan: [ROADMAP.md](ROADMAP.md).
 | ----------------- | ----------- |
 | accordion         | own file    |
 | alert-dialog      | shared only |
-| autocomplete      | shared only |
+| autocomplete      | own file    |
 | avatar            | own file    |
 | button            | shared only |
 | calendar          | own file    |
