@@ -1,0 +1,25 @@
+{
+	"name": "iui-cli",
+	"version": "0.0.0",
+	"private": true,
+	"description": "Copy IUI components into a Svelte project.",
+	"type": "module",
+	"bin": {
+		"iui": "./src/cli.js"
+	},
+	"files": [
+		"src",
+		"registry",
+		"NOTICE",
+		"LICENSE-APACHE-ui-sdk"
+	],
+	"engines": {
+		"node": ">=22"
+	},
+	"scripts": {
+		"prepack": "node scripts/prepack.js",
+		"check": "node --check src/cli.js",
+		"test:unit": "node --test test/*.test.js",
+		"postpack": "node scripts/postpack.js"
+	}
+}
