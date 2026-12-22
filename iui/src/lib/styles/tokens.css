@@ -1,0 +1,177 @@
+:root, [data-theme="light"] {
+  color-scheme: light;
+  --color-brand: #2BAA89;
+  --color-ink: #131415;
+  --color-ink-raised: #1E1F21;
+  --color-red: #DD4141;
+  --color-blue: #2082D7;
+  --color-amber: #FFB800;
+  --color-bg-canvas: #F7F8FA;
+  --color-bg-surface: #FFFFFF;
+  --color-bg-subtle: #EEF0F3;
+  --color-bg-well-top: #DFE2E7;
+  --color-bg-well-bottom: #EBEDF0;
+  --color-bg-overlay: #13141580;
+  --color-text-default: #131415;
+  --color-text-muted: #5B6068;
+  --color-text-brand: #17705A;
+  --color-text-danger: #B92C2C;
+  --color-text-info: #1667AE;
+  --color-text-warning: #7A5600;
+  --color-edge-surface-bottom: #CDD0D6;
+  --color-area-top: #FFFFFF;
+  --color-area-bottom: #F2F4F7;
+  --color-area-edge-top: #13141517;
+  --color-area-edge-bottom: #13141538;
+  --color-area-inset: #1314150A;
+  --color-edge-control-top: #C6CAD0;
+  --color-edge-control-bottom: #80858C;
+  --color-edge-focus-top: #7B8088;
+  --color-edge-focus-bottom: #4A4E55;
+  --color-ring: #5B6068;
+  --color-raised-top: #F1F2F5;
+  --color-raised-bottom: #FFFFFF;
+  --color-raised-edge-top: #DFE1E5;
+  --color-raised-edge-bottom: #B0B4BB;
+  --color-neutral-fill-top: #252525;
+  --color-neutral-fill-bottom: #343434;
+  --color-neutral-edge-top: #424242;
+  --color-neutral-edge-bottom: #1C1C1C;
+  --color-neutral-on: #FFFFFF;
+  --color-neutral-state: #FFFFFF;
+  --color-primary-fill-top: #1A7359;
+  --color-primary-fill-bottom: #22846A;
+  --color-primary-edge-top: #3DB794;
+  --color-primary-edge-bottom: #135846;
+  --color-primary-on: #FFFFFF;
+  --color-primary-state: #000000;
+  --color-secondary-fill-top: #C6C8CC;
+  --color-secondary-fill-bottom: #DEE0E3;
+  --color-secondary-edge-top: #E4E6E9;
+  --color-secondary-edge-bottom: #B3B6BC;
+  --color-secondary-on: #262626;
+  --color-secondary-state: #FFFFFF;
+  --color-danger-fill-top: #BF3131;
+  --color-danger-fill-bottom: #D43D3D;
+  --color-danger-edge-top: #F77272;
+  --color-danger-edge-bottom: #972121;
+  --color-danger-on: #FFFFFF;
+  --color-danger-state: #000000;
+  --color-success-tint: #93CABB;
+  --color-success-tint-edge-top: #3DB794;
+  --color-success-tint-edge-bottom: #2D9678;
+  --color-success-tint-text: #0E5441;
+  --color-danger-tint: #F9BDBD;
+  --color-danger-tint-edge-top: #FE7F7F;
+  --color-danger-tint-edge-bottom: #E65454;
+  --color-danger-tint-text: #8F1F1F;
+  --color-info-tint: #B7D7F3;
+  --color-info-tint-edge-top: #5FAEEB;
+  --color-info-tint-edge-bottom: #2082D7;
+  --color-info-tint-text: #0F4A7E;
+  --color-warning-tint: #FFE099;
+  --color-warning-tint-edge-top: #FFCB45;
+  --color-warning-tint-edge-bottom: #DB9E00;
+  --color-warning-tint-text: #6B4A00;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg-canvas: #131415;
+  --color-bg-surface: #1E1F21;
+  --color-bg-subtle: #2A2C2F;
+  --color-bg-well-top: #26282B;
+  --color-bg-well-bottom: #303236;
+  --color-bg-overlay: #000000A6;
+  --color-text-default: #F4F5F7;
+  --color-text-muted: #A6ABB3;
+  --color-text-brand: #4FCBA9;
+  --color-text-danger: #FF8A8A;
+  --color-text-info: #6DB5F2;
+  --color-text-warning: #FFC933;
+  --color-edge-surface-bottom: #303236;
+  --color-area-top: #242528;
+  --color-area-bottom: #1A1B1D;
+  --color-area-edge-top: #FFFFFF2E;
+  --color-area-edge-bottom: #FFFFFF12;
+  --color-area-inset: #FFFFFF08;
+  --color-edge-control-top: #7A7F87;
+  --color-edge-control-bottom: #4A4D52;
+  --color-edge-focus-top: #A9AEB6;
+  --color-edge-focus-bottom: #7B8088;
+  --color-ring: #A6ABB3;
+  --color-raised-top: #3A3D42;
+  --color-raised-bottom: #474A50;
+  --color-raised-edge-top: #64686F;
+  --color-raised-edge-bottom: #2B2D30;
+  --color-neutral-fill-top: #D6D8DC;
+  --color-neutral-fill-bottom: #FFFFFF;
+  --color-neutral-edge-top: #FFFFFF;
+  --color-neutral-edge-bottom: #B4B7BD;
+  --color-neutral-on: #131415;
+  --color-neutral-state: #000000;
+  --color-secondary-fill-top: #2A2C2F;
+  --color-secondary-fill-bottom: #383A3E;
+  --color-secondary-edge-top: #4D5056;
+  --color-secondary-edge-bottom: #222426;
+  --color-secondary-on: #F4F5F7;
+  --color-success-tint: #16392F;
+  --color-success-tint-edge-bottom: #1B765B;
+  --color-success-tint-text: #7FDCC0;
+  --color-danger-tint: #4A1D1D;
+  --color-danger-tint-edge-top: #F26060;
+  --color-danger-tint-edge-bottom: #972121;
+  --color-danger-tint-text: #FFA9A9;
+  --color-info-tint: #14324C;
+  --color-info-tint-edge-top: #4AA0E8;
+  --color-info-tint-edge-bottom: #17609F;
+  --color-info-tint-text: #8CC8F8;
+  --color-warning-tint: #443408;
+  --color-warning-tint-edge-top: #FFC61A;
+  --color-warning-tint-edge-bottom: #8F6700;
+  --color-warning-tint-text: #FFD466;
+}
+
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --size-control-sm: 28px;
+  --size-control-md: 32px;
+  --size-field: 36px;
+  --size-control-lg: 36px;
+  --size-icon: 16px;
+  --size-check: 18px;
+  --size-row: 32px;
+  --radius-sm: 5px;
+  --radius-row: 6px;
+  --radius-field: 8px;
+  --radius-control: 10px;
+  --radius-popup: 10px;
+  --radius-surface: 12px;
+  --radius-dialog: 14px;
+  --radius-pill: 999px;
+  --border-edge: 2px;
+  --border-line: 1px;
+  --border-divider: 1px;
+  --duration-fast: 150ms;
+  --duration-popup: 180ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --font-sans: "Switzer", "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+.text-display { font-family: var(--font-sans); font-size: 32px; line-height: 36px; font-weight: 600; letter-spacing: -0.02em; }
+.text-heading { font-family: var(--font-sans); font-size: 22px; line-height: 28px; font-weight: 600; letter-spacing: -0.01em; }
+.text-title { font-family: var(--font-sans); font-size: 16px; line-height: 22px; font-weight: 600; }
+.text-body { font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 400; }
+.text-body-strong { font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 500; }
+.text-label { font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 500; }
+.text-caption { font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 400; }
+.text-persian { font-family: var(--font-sans); font-size: 14px; line-height: 24px; font-weight: 400; }
+.text-code { font-family: var(--font-mono); font-size: 13px; line-height: 20px; font-weight: 400; }

@@ -1,0 +1,25 @@
+/* Tailwind v4: import after "tailwindcss". Gives bg-surface, text-on-muted, rounded-iui-control and so on. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+@theme inline {
+  --color-canvas: var(--color-bg-canvas);
+  --color-surface: var(--color-bg-surface);
+  --color-subtle: var(--color-bg-subtle);
+  --color-well-top: var(--color-bg-well-top);
+  --color-well-bottom: var(--color-bg-well-bottom);
+  --color-overlay: var(--color-bg-overlay);
+  --color-on-default: var(--color-text-default);
+  --color-on-muted: var(--color-text-muted);
+  --color-on-brand: var(--color-text-brand);
+  --color-on-danger: var(--color-text-danger);
+  --color-on-info: var(--color-text-info);
+  --color-on-warning: var(--color-text-warning);
+
+  --radius-iui-row: var(--radius-row);
+  --radius-iui-field: var(--radius-field);
+  --radius-iui-control: var(--radius-control);
+  --radius-iui-popup: var(--radius-popup);
+  --radius-iui-surface: var(--radius-surface);
+  --radius-iui-dialog: var(--radius-dialog);
+  --radius-iui-pill: var(--radius-pill);
+  --font-iui: var(--font-sans);
+}
