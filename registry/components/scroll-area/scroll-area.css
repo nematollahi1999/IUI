@@ -48,3 +48,19 @@
     }
   }
 }
+
+/* IUI: the button that returns to the end floats over the content. */
+@layer iui {
+[data-slot="scroll-area-scroll-to-end"] {
+	position: absolute;
+	inset-block-end: calc(var(--ui-spacing) * 2);
+	inset-inline: 0;
+	width: fit-content;
+	margin-inline: auto;
+	box-shadow: var(--ui-shadow);
+
+	&:not([data-visible]) {
+		visibility: hidden;
+	}
+}
+}
