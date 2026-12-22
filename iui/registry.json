@@ -1,0 +1,1267 @@
+{
+  "$schema": "https://shadcn-svelte.com/schema/registry.json",
+  "name": "iui",
+  "homepage": "https://example.com",
+  "items": [
+    {
+      "name": "iui",
+      "type": "registry:style",
+      "title": "IUI base",
+      "description": "Tokens and component styles.",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/lib/styles/tokens.css",
+          "type": "registry:file",
+          "target": "src/lib/styles/tokens.css"
+        },
+        {
+          "path": "src/lib/styles/components.css",
+          "type": "registry:file",
+          "target": "src/lib/styles/components.css"
+        },
+        {
+          "path": "src/lib/styles/iui.css",
+          "type": "registry:file",
+          "target": "src/lib/styles/iui.css"
+        },
+        {
+          "path": "src/lib/styles/tailwind.css",
+          "type": "registry:file",
+          "target": "src/lib/styles/tailwind.css"
+        },
+        {
+          "path": "src/lib/components/ui/types.ts",
+          "type": "registry:file",
+          "target": "src/lib/components/ui/types.ts"
+        }
+      ]
+    },
+    {
+      "name": "accordion",
+      "type": "registry:ui",
+      "title": "accordion",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui",
+        "local:icon"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/accordion/accordion-trigger.svelte",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/accordion/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "alert-dialog",
+      "type": "registry:ui",
+      "title": "alert-dialog",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/alert-dialog/alert-dialog-content.svelte",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/alert-dialog/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "autocomplete",
+      "type": "registry:ui",
+      "title": "autocomplete",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/autocomplete/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "avatar",
+      "type": "registry:ui",
+      "title": "avatar",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/avatar/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "badge",
+      "type": "registry:ui",
+      "title": "badge",
+      "dependencies": [],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/badge/badge.svelte",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/badge/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "title": "button",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui",
+        "local:icon"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/button/button.svelte",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/button/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "calendar",
+      "type": "registry:ui",
+      "title": "calendar",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui",
+        "local:icon"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/calendar/calendar-month.svelte",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/calendar/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "card",
+      "type": "registry:ui",
+      "title": "card",
+      "dependencies": [],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/card/card.svelte",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/card/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "carousel",
+      "type": "registry:ui",
+      "title": "carousel",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/carousel/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "checkbox",
+      "type": "registry:ui",
+      "title": "checkbox",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui",
+        "local:icon"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/checkbox/checkbox.svelte",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/checkbox/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "collapsible",
+      "type": "registry:ui",
+      "title": "collapsible",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui",
+        "local:icon"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/collapsible/collapsible-trigger.svelte",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/collapsible/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "color-picker",
+      "type": "registry:ui",
+      "title": "color-picker",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/color-picker/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "combobox",
+      "type": "registry:ui",
+      "title": "combobox",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui",
+        "local:icon"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/combobox/combobox-chip.svelte",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/combobox/combobox-item.svelte",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/combobox/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "command",
+      "type": "registry:ui",
+      "title": "command",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/command/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "date-input",
+      "type": "registry:ui",
+      "title": "date-input",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/date-input/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "date-picker",
+      "type": "registry:ui",
+      "title": "date-picker",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui",
+        "local:icon"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/date-picker/calendar-month.svelte",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/date-picker/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dialog",
+      "type": "registry:ui",
+      "title": "dialog",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui",
+        "local:icon"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/dialog/dialog-content.svelte",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/dialog/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "drawer",
+      "type": "registry:ui",
+      "title": "drawer",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/drawer/drawer-content.svelte",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/drawer/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "field",
+      "type": "registry:ui",
+      "title": "field",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/field/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "file-input",
+      "type": "registry:ui",
+      "title": "file-input",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/file-input/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "hover-card",
+      "type": "registry:ui",
+      "title": "hover-card",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/hover-card/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "icon",
+      "type": "registry:ui",
+      "title": "icon",
+      "dependencies": [],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/icon/icon.svelte",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/icon/icons.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/icon/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "image-cropper",
+      "type": "registry:ui",
+      "title": "image-cropper",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/image-cropper/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "input",
+      "type": "registry:ui",
+      "title": "input",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/input/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "label",
+      "type": "registry:ui",
+      "title": "label",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/label/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "listbox",
+      "type": "registry:ui",
+      "title": "listbox",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui",
+        "local:icon"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/listbox/index.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/listbox/listbox-item.svelte",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "menu",
+      "type": "registry:ui",
+      "title": "menu",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui",
+        "local:icon"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/menu/index.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/menu/menu-checkbox-item.svelte",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/menu/menu-radio-item.svelte",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/menu/menu-sub-trigger.svelte",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "menubar",
+      "type": "registry:ui",
+      "title": "menubar",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/menubar/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "meter",
+      "type": "registry:ui",
+      "title": "meter",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/meter/index.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/meter/meter.svelte",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "navigation-menu",
+      "type": "registry:ui",
+      "title": "navigation-menu",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/navigation-menu/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "number-input",
+      "type": "registry:ui",
+      "title": "number-input",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui",
+        "local:icon"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/number-input/index.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/number-input/number-stepper.svelte",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "otp-input",
+      "type": "registry:ui",
+      "title": "otp-input",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/otp-input/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "pagination",
+      "type": "registry:ui",
+      "title": "pagination",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/pagination/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "password-input",
+      "type": "registry:ui",
+      "title": "password-input",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui",
+        "local:icon"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/password-input/index.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/password-input/password-field.svelte",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "popover",
+      "type": "registry:ui",
+      "title": "popover",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/popover/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "preferences",
+      "type": "registry:ui",
+      "title": "preferences",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/preferences/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "progress",
+      "type": "registry:ui",
+      "title": "progress",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/progress/index.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/progress/progress.svelte",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "radio",
+      "type": "registry:ui",
+      "title": "radio",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/radio/index.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/radio/radio.svelte",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "rating",
+      "type": "registry:ui",
+      "title": "rating",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/rating/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "resizable",
+      "type": "registry:ui",
+      "title": "resizable",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/resizable/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "scroll-area",
+      "type": "registry:ui",
+      "title": "scroll-area",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/scroll-area/index.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/scroll-area/scroll-area.svelte",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "segmented-control",
+      "type": "registry:ui",
+      "title": "segmented-control",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/segmented-control/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "select",
+      "type": "registry:ui",
+      "title": "select",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui",
+        "local:icon"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/select/index.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/select/select-item.svelte",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/select/select-trigger.svelte",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "separator",
+      "type": "registry:ui",
+      "title": "separator",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/separator/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "slider",
+      "type": "registry:ui",
+      "title": "slider",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/slider/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "spinner",
+      "type": "registry:ui",
+      "title": "spinner",
+      "dependencies": [],
+      "registryDependencies": [
+        "local:iui",
+        "local:icon"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/spinner/index.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/spinner/spinner.svelte",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "stepper",
+      "type": "registry:ui",
+      "title": "stepper",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/stepper/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "switch",
+      "type": "registry:ui",
+      "title": "switch",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/switch/index.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/switch/switch.svelte",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "table",
+      "type": "registry:ui",
+      "title": "table",
+      "dependencies": [],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/table/index.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/table/table.svelte",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tabs",
+      "type": "registry:ui",
+      "title": "tabs",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/tabs/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "textarea",
+      "type": "registry:ui",
+      "title": "textarea",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/textarea/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "time-input",
+      "type": "registry:ui",
+      "title": "time-input",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/time-input/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "timeline",
+      "type": "registry:ui",
+      "title": "timeline",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/timeline/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "toast",
+      "type": "registry:ui",
+      "title": "toast",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui",
+        "local:icon"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/toast/index.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/lib/components/ui/toast/toaster.svelte",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "toggle",
+      "type": "registry:ui",
+      "title": "toggle",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/toggle/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "token-input",
+      "type": "registry:ui",
+      "title": "token-input",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/token-input/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "toolbar",
+      "type": "registry:ui",
+      "title": "toolbar",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/toolbar/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tooltip",
+      "type": "registry:ui",
+      "title": "tooltip",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/tooltip/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tree",
+      "type": "registry:ui",
+      "title": "tree",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/tree/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "trigger-menu",
+      "type": "registry:ui",
+      "title": "trigger-menu",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/trigger-menu/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "waterfall",
+      "type": "registry:ui",
+      "title": "waterfall",
+      "dependencies": [
+        "@ui-sdk/svelte",
+        "@ui-sdk/core"
+      ],
+      "registryDependencies": [
+        "local:iui"
+      ],
+      "files": [
+        {
+          "path": "src/lib/components/ui/waterfall/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    }
+  ]
+}
