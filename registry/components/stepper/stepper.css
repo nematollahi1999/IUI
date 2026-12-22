@@ -1,0 +1,71 @@
+@layer iui {
+[data-slot="stepper"] {
+	display: grid;
+	gap: calc(var(--ui-spacing) * 4);
+	font-size: var(--ui-font-size);
+}
+
+[data-slot="stepper-list"] {
+	display: flex;
+	flex-wrap: wrap;
+	gap: calc(var(--ui-spacing) * 4);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+[data-slot="stepper-item"] {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: var(--ui-spacing);
+}
+
+[data-slot="stepper-trigger"] {
+	display: inline-flex;
+	align-items: center;
+	gap: calc(var(--ui-spacing) * 2);
+	align-self: start;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+	cursor: pointer;
+}
+
+[data-slot="stepper-indicator"] {
+	display: inline-grid;
+	place-items: center;
+	width: calc(var(--ui-spacing) * 6);
+	height: calc(var(--ui-spacing) * 6);
+	border: 1px solid var(--ui-input);
+	border-radius: 50%;
+}
+
+[data-slot="stepper-indicator"][data-current] {
+	border-color: var(--ui-primary);
+	background: var(--ui-primary);
+	color: var(--ui-primary-foreground);
+}
+
+[data-slot="stepper-description"] {
+	color: var(--ui-muted-foreground);
+}
+
+[data-slot="stepper-separator"] {
+	height: 1px;
+	background: var(--ui-border);
+}
+
+[data-slot="stepper-previous"],
+[data-slot="stepper-next"] {
+	justify-self: start;
+	padding: var(--ui-spacing) calc(var(--ui-spacing) * 3);
+	border: 1px solid var(--ui-input);
+	background: transparent;
+	color: inherit;
+	font: inherit;
+	cursor: pointer;
+}
+}
