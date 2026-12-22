@@ -1,6 +1,6 @@
 <!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import { CheckIcon, ChevronDownIcon } from '@lucide/svelte';
+	import {} from '@lucide/svelte';
 	import { Field, FieldLabel } from '#registry/components/field/index.ts';
 	import {
 		Select,
@@ -10,7 +10,6 @@
 		SelectGroupLabel,
 		SelectInput,
 		SelectItem,
-		SelectItemIndicator,
 		SelectItemText,
 		SelectList,
 		SelectTrigger,
@@ -50,7 +49,6 @@
 	<Select placeholder="Select a country">
 		<SelectTrigger>
 			<SelectValue />
-			<ChevronDownIcon />
 		</SelectTrigger>
 		<SelectContent>
 			<SelectInput aria-label="Search countries" placeholder="Search countries…" />
@@ -74,9 +72,6 @@
 										</span>
 									{/snippet}
 								</SelectItemText>
-								<SelectItemIndicator>
-									<CheckIcon />
-								</SelectItemIndicator>
 							</SelectItem>
 						{/each}
 					</SelectGroup>

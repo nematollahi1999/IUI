@@ -27,7 +27,7 @@
 		</Field>
 		<div data-slot="row">
 			<PopoverClose>Cancel</PopoverClose>
-			<PopoverClose data-variant="solid">Send Invite</PopoverClose>
+			<PopoverClose data-variant="primary">Send Invite</PopoverClose>
 		</div>
 	</PopoverContent>
 </Popover>

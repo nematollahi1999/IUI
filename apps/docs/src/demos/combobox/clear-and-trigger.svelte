@@ -1,6 +1,6 @@
 <!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import { CheckIcon, ChevronDownIcon, XIcon } from '@lucide/svelte';
+	import { ChevronDownIcon, XIcon } from '@lucide/svelte';
 	import {
 		Combobox,
 		ComboboxClear,
@@ -8,7 +8,6 @@
 		ComboboxEmpty,
 		ComboboxInput,
 		ComboboxItem,
-		ComboboxItemIndicator,
 		ComboboxLabel,
 		ComboboxList,
 		ComboboxTrigger
@@ -56,9 +55,6 @@
 			{#each frameworks as framework (framework.value)}
 				<ComboboxItem value={framework.value} label={framework.label}>
 					{framework.label}
-					<ComboboxItemIndicator>
-						<CheckIcon aria-hidden="true" />
-					</ComboboxItemIndicator>
 				</ComboboxItem>
 			{/each}
 		</ComboboxList>

@@ -1,6 +1,6 @@
 <!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import { ChevronRightIcon } from '@lucide/svelte';
+	import {} from '@lucide/svelte';
 	import {
 		Menu,
 		MenuContent,
@@ -23,10 +23,7 @@
 		<MenuItem value="redo" shortcut="mod+shift+z">Redo</MenuItem>
 		<MenuSeparator />
 		<MenuSub>
-			<MenuSubTrigger>
-				Find
-				<ChevronRightIcon aria-hidden="true" />
-			</MenuSubTrigger>
+			<MenuSubTrigger>Find</MenuSubTrigger>
 			<MenuSubContent>
 				<MenuItem value="find" shortcut="mod+f">Find…</MenuItem>
 				<MenuItem value="find-next" shortcut="mod+g">Find next</MenuItem>
@@ -34,16 +31,10 @@
 			</MenuSubContent>
 		</MenuSub>
 		<MenuSub>
-			<MenuSubTrigger>
-				Transform
-				<ChevronRightIcon aria-hidden="true" />
-			</MenuSubTrigger>
+			<MenuSubTrigger>Transform</MenuSubTrigger>
 			<MenuSubContent>
 				<MenuSub>
-					<MenuSubTrigger>
-						Case
-						<ChevronRightIcon aria-hidden="true" />
-					</MenuSubTrigger>
+					<MenuSubTrigger>Case</MenuSubTrigger>
 					<MenuSubContent>
 						<MenuItem value="uppercase">Uppercase</MenuItem>
 						<MenuItem value="lowercase">Lowercase</MenuItem>

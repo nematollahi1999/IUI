@@ -1,6 +1,6 @@
 <!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import { CheckIcon, ChevronDownIcon } from '@lucide/svelte';
+	import {} from '@lucide/svelte';
 	import { useAsyncOptions } from '@ui-sdk/svelte/async-options';
 	import { Field, FieldLabel } from '#registry/components/field/index.ts';
 	import {
@@ -9,7 +9,6 @@
 		SelectEmpty,
 		SelectInput,
 		SelectItem,
-		SelectItemIndicator,
 		SelectList,
 		SelectStatus,
 		SelectTrigger,
@@ -77,7 +76,6 @@
 	>
 		<SelectTrigger>
 			<SelectValue />
-			<ChevronDownIcon />
 		</SelectTrigger>
 		<SelectContent>
 			<SelectInput aria-label="Search countries" placeholder="Search countries…" />
@@ -91,9 +89,6 @@
 					{#each state.items as { value: string; label: string; disabled?: boolean }[] as item (item.value)}
 						<SelectItem value={item.value} label={item.label} disabled={item.disabled}>
 							{item.label}
-							<SelectItemIndicator>
-								<CheckIcon />
-							</SelectItemIndicator>
 						</SelectItem>
 					{/each}
 				{/snippet}

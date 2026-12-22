@@ -1,17 +1,15 @@
 <!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import { CheckIcon, XIcon } from '@lucide/svelte';
+	import {} from '@lucide/svelte';
 	import {
 		Combobox,
 		ComboboxChip,
-		ComboboxChipRemove,
 		ComboboxChips,
 		ComboboxChipsOverflow,
 		ComboboxContent,
 		ComboboxEmpty,
 		ComboboxInput,
 		ComboboxItem,
-		ComboboxItemIndicator,
 		ComboboxLabel,
 		ComboboxList,
 		ComboboxValue
@@ -52,11 +50,8 @@
 			<ComboboxValue>
 				{#snippet children(state)}
 					{#each state.value as string[] as value, index (value)}
-						<ComboboxChip {value}>
+						<ComboboxChip removeLabel={`Remove ${state.labels[index]}`} {value}>
 							{state.labels[index]}
-							<ComboboxChipRemove aria-label={`Remove ${state.labels[index]}`}>
-								<XIcon aria-hidden="true" />
-							</ComboboxChipRemove>
 						</ComboboxChip>
 					{/each}
 				{/snippet}
@@ -80,9 +75,6 @@
 			{#each countries as country (country.value)}
 				<ComboboxItem value={country.value} label={country.label}>
 					{country.label}
-					<ComboboxItemIndicator>
-						<CheckIcon aria-hidden="true" />
-					</ComboboxItemIndicator>
 				</ComboboxItem>
 			{/each}
 		</ComboboxList>

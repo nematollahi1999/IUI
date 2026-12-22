@@ -2,7 +2,6 @@
 <script lang="ts">
 	import {
 		Drawer,
-		DrawerBackdrop,
 		DrawerContent,
 		DrawerDescription,
 		DrawerHandle,
@@ -28,7 +27,6 @@
 
 <Drawer snapPoints={[0.25, 0.5, 1]} defaultSnapPoint={0.5} expandOnScroll>
 	<DrawerTrigger>Find a Place</DrawerTrigger>
-	<DrawerBackdrop />
 	<DrawerContent>
 		<DrawerHandle aria-label="Resize" />
 		<div data-slot="stack">

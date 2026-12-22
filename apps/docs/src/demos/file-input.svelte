@@ -1,6 +1,4 @@
-<!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import { XIcon } from '@lucide/svelte';
 	import {
 		FileInput,
 		FileInputDropzone,
@@ -10,22 +8,21 @@
 		FileInputTrigger,
 		formatFileSize
 	} from '#registry/components/file-input/index.ts';
+	import { Icon } from '#registry/components/icon/index.ts';
 </script>
 
-<FileInput name="attachments" multiple>
+<FileInput multiple>
 	<FileInputDropzone>
-		<p>Drag and drop files here</p>
-		<FileInputTrigger>Browse Files</FileInputTrigger>
+		<Icon name="upload" />
+		<p>Drop files here</p>
+		<p>PNG, SVG or PDF, up to 10 MB each</p>
+		<FileInputTrigger data-variant="outline" data-size="sm">Browse files</FileInputTrigger>
 	</FileInputDropzone>
 	<FileInputList aria-label="Files">
 		<FileInputItem>
-			{#snippet children({ file })}
-				<span>{file.name}</span>
-				<span>{formatFileSize(file.size)}</span>
-				<FileInputItemRemove>
-					<XIcon aria-hidden="true" />
-				</FileInputItemRemove>
-			{/snippet}
+			{#snippet children(state)}<Icon name="file" /><span>{state.file.name}</span><span>
+					{formatFileSize(state.file.size)}
+				</span><FileInputItemRemove><Icon name="x" /></FileInputItemRemove>{/snippet}
 		</FileInputItem>
 	</FileInputList>
 </FileInput>

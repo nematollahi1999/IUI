@@ -1,13 +1,12 @@
 <!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import { CheckIcon, ChevronDownIcon, XIcon } from '@lucide/svelte';
+	import { XIcon } from '@lucide/svelte';
 	import { Field, FieldLabel } from '#registry/components/field/index.ts';
 	import {
 		Select,
 		SelectClear,
 		SelectContent,
 		SelectItem,
-		SelectItemIndicator,
 		SelectTrigger,
 		SelectValue
 	} from '#registry/components/select/index.ts';
@@ -34,7 +33,6 @@
 		<div data-slot="row">
 			<SelectTrigger>
 				<SelectValue />
-				<ChevronDownIcon />
 			</SelectTrigger>
 			<SelectClear aria-label="Clear assignee">
 				<XIcon />
@@ -44,9 +42,6 @@
 			{#each people as person (person.value)}
 				<SelectItem value={person.value}>
 					{person.label}
-					<SelectItemIndicator>
-						<CheckIcon />
-					</SelectItemIndicator>
 				</SelectItem>
 			{/each}
 		</SelectContent>

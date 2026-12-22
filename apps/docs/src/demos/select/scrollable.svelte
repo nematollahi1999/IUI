@@ -1,6 +1,6 @@
 <!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import { CheckIcon, ChevronDownIcon, ChevronUpIcon } from '@lucide/svelte';
+	import { ChevronDownIcon, ChevronUpIcon } from '@lucide/svelte';
 	import { Field, FieldLabel } from '#registry/components/field/index.ts';
 	import {
 		Select,
@@ -8,7 +8,6 @@
 		SelectGroup,
 		SelectGroupLabel,
 		SelectItem,
-		SelectItemIndicator,
 		SelectList,
 		SelectScrollDownArrow,
 		SelectScrollUpArrow,
@@ -68,7 +67,6 @@
 	<Select placeholder="Select a time zone">
 		<SelectTrigger>
 			<SelectValue />
-			<ChevronDownIcon />
 		</SelectTrigger>
 		<SelectContent>
 			<SelectScrollUpArrow>
@@ -81,9 +79,6 @@
 						{#each group.items as item (item.value)}
 							<SelectItem value={item.value}>
 								{item.label}
-								<SelectItemIndicator>
-									<CheckIcon />
-								</SelectItemIndicator>
 							</SelectItem>
 						{/each}
 					</SelectGroup>

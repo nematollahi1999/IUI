@@ -1,13 +1,17 @@
-<!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
 	import { Tabs, TabsList, TabsPanel, TabsTab } from '#registry/components/tabs/index.ts';
 </script>
 
-<Tabs defaultValue="account">
-	<TabsList aria-label="Settings">
-		<TabsTab value="account">Account</TabsTab>
-		<TabsTab value="password">Password</TabsTab>
-	</TabsList>
-	<TabsPanel value="account">Manage your profile.</TabsPanel>
-	<TabsPanel value="password">Choose a new password.</TabsPanel>
+<Tabs defaultValue="overview">
+	<TabsList aria-label="Server">
+		<TabsTab value="overview">Overview</TabsTab><TabsTab value="logs">Logs</TabsTab><TabsTab
+			value="settings"
+		>
+			Settings
+		</TabsTab>
+	</TabsList><TabsPanel value="overview">CPU is at 34% and memory at 61%.</TabsPanel><TabsPanel
+		value="logs"
+	>
+		No errors in the last hour.
+	</TabsPanel><TabsPanel value="settings">Rename or move this server.</TabsPanel>
 </Tabs>

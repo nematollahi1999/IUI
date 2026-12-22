@@ -1,11 +1,14 @@
-<!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
 	import { Toolbar, ToolbarButton, ToolbarSeparator } from '#registry/components/toolbar/index.ts';
+	import { Toggle, ToggleIcon } from '#registry/components/toggle/index.ts';
+	import { Icon } from '#registry/components/icon/index.ts';
 </script>
 
 <Toolbar aria-label="Formatting">
-	<ToolbarButton>Undo</ToolbarButton>
-	<ToolbarButton>Redo</ToolbarButton>
+	<Toggle aria-label="Bold" defaultPressed><ToggleIcon><Icon name="bold" /></ToggleIcon></Toggle>
+	<Toggle aria-label="Italic"><ToggleIcon><Icon name="italic" /></ToggleIcon></Toggle>
+	<Toggle aria-label="Underline"><ToggleIcon><Icon name="underline" /></ToggleIcon></Toggle>
 	<ToolbarSeparator />
-	<ToolbarButton>Insert Link</ToolbarButton>
+	<ToolbarButton aria-label="Insert link"><Icon name="link" /></ToolbarButton>
+	<ToolbarButton>Comment</ToolbarButton>
 </Toolbar>

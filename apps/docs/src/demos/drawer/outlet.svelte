@@ -2,7 +2,6 @@
 <script lang="ts">
 	import {
 		Drawer,
-		DrawerBackdrop,
 		DrawerClose,
 		DrawerContent,
 		DrawerDescription,
@@ -27,7 +26,7 @@
 		<DrawerOutlet keyframes={{ scale: [1, 0.94], borderRadius: ['0px', '24px'] }}>
 			<div data-slot="row">
 				<span>Inbox</span>
-				<DrawerTrigger data-variant="solid">Compose</DrawerTrigger>
+				<DrawerTrigger data-variant="primary">Compose</DrawerTrigger>
 			</div>
 			<ul data-slot="list">
 				{#each messages as message (message.from)}
@@ -39,7 +38,6 @@
 			</ul>
 		</DrawerOutlet>
 	</div>
-	<DrawerBackdrop />
 	<DrawerContent>
 		<div data-slot="grip" aria-hidden="true"></div>
 		<div data-slot="stack">
@@ -55,7 +53,7 @@
 			<Textarea placeholder="What's new?" />
 		</Field>
 		<div data-slot="stack">
-			<DrawerClose data-variant="solid" value="send">Send</DrawerClose>
+			<DrawerClose data-variant="primary" value="send">Send</DrawerClose>
 		</div>
 	</DrawerContent>
 </Drawer>

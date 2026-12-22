@@ -1,19 +1,12 @@
 <!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import {
-		CheckIcon,
-		ChevronDownIcon,
-		TextAlignCenterIcon,
-		TextAlignEndIcon,
-		TextAlignStartIcon
-	} from '@lucide/svelte';
+	import { TextAlignCenterIcon, TextAlignEndIcon, TextAlignStartIcon } from '@lucide/svelte';
 	import { Field, FieldLabel } from '#registry/components/field/index.ts';
 	import {
 		Select,
 		SelectContent,
 		SelectItem,
 		SelectItemIcon,
-		SelectItemIndicator,
 		SelectTrigger,
 		SelectValue,
 		SelectValueIcon
@@ -26,7 +19,6 @@
 		<SelectTrigger>
 			<SelectValueIcon />
 			<SelectValue />
-			<ChevronDownIcon />
 		</SelectTrigger>
 		<SelectContent>
 			<SelectItem value="start">
@@ -34,27 +26,18 @@
 					<TextAlignStartIcon />
 				</SelectItemIcon>
 				Start
-				<SelectItemIndicator>
-					<CheckIcon />
-				</SelectItemIndicator>
 			</SelectItem>
 			<SelectItem value="center">
 				<SelectItemIcon>
 					<TextAlignCenterIcon />
 				</SelectItemIcon>
 				Center
-				<SelectItemIndicator>
-					<CheckIcon />
-				</SelectItemIndicator>
 			</SelectItem>
 			<SelectItem value="end">
 				<SelectItemIcon mirror>
 					<TextAlignEndIcon />
 				</SelectItemIcon>
 				End
-				<SelectItemIndicator>
-					<CheckIcon />
-				</SelectItemIndicator>
 			</SelectItem>
 		</SelectContent>
 	</Select>

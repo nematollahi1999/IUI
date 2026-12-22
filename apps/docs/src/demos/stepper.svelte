@@ -1,4 +1,3 @@
-<!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
 	import {
 		Stepper,
@@ -13,27 +12,32 @@
 		StepperTitle,
 		StepperTrigger
 	} from '#registry/components/stepper/index.ts';
+	import { Icon } from '#registry/components/icon/index.ts';
+
+	const steps = [
+		{ v: 'region', t: 'Region', d: 'Where it runs', p: 'Pick the region closest to your users.' },
+		{ v: 'size', t: 'Size', d: 'CPU and memory', p: 'You can resize at any time.' },
+		{ v: 'review', t: 'Review', d: 'Cost and name', p: 'Check the monthly cost, then create it.' }
+	];
 </script>
 
-<Stepper aria-label="Checkout">
+<Stepper aria-label="New server" defaultValue="size">
 	<StepperList>
-		<StepperItem value="address">
-			<StepperTrigger>
-				<StepperIndicator />
-				<StepperTitle>Address</StepperTitle>
-			</StepperTrigger>
-			<StepperDescription>Where it ships</StepperDescription>
-			<StepperSeparator />
-		</StepperItem>
-		<StepperItem value="payment">
-			<StepperTrigger>
-				<StepperIndicator />
-				<StepperTitle>Payment</StepperTitle>
-			</StepperTrigger>
-		</StepperItem>
-	</StepperList>
-	<StepperPanel value="address">Enter the shipping address.</StepperPanel>
-	<StepperPanel value="payment">Add a card.</StepperPanel>
-	<StepperPrevious>Back</StepperPrevious>
-	<StepperNext>Next</StepperNext>
+		{#each steps as s, i (s.v)}<StepperItem value={s.v}>
+				<StepperTrigger>
+					<StepperIndicator>
+						<span>{i + 1}</span><Icon name="check" />
+					</StepperIndicator>
+				</StepperTrigger><StepperTitle>{s.t}</StepperTitle><StepperDescription>
+					{s.d}
+				</StepperDescription>{#if i < steps.length - 1}<StepperSeparator />{/if}
+			</StepperItem>{/each}
+	</StepperList>{#each steps as s (s.v)}<StepperPanel value={s.v}>{s.p}</StepperPanel>{/each}
+	<div class="d-row">
+		<StepperPrevious data-variant="outline">Back</StepperPrevious><StepperNext
+			data-variant="primary"
+		>
+			Next
+		</StepperNext>
+	</div>
 </Stepper>

@@ -1,22 +1,44 @@
-<!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import { Menu, MenuContent, MenuItem, MenuTrigger } from '#registry/components/menu/index.ts';
 	import { Menubar } from '#registry/components/menubar/index.ts';
+	import {
+		Menu,
+		MenuCheckboxItem,
+		MenuContent,
+		MenuItem,
+		MenuRadioGroup,
+		MenuRadioItem,
+		MenuSeparator,
+		MenuSub,
+		MenuSubContent,
+		MenuSubTrigger,
+		MenuTrigger
+	} from '#registry/components/menu/index.ts';
 </script>
 
-<Menubar aria-label="Application">
+<Menubar>
 	<Menu>
-		<MenuTrigger>File</MenuTrigger>
-		<MenuContent>
-			<MenuItem>New file</MenuItem>
-			<MenuItem>Open file</MenuItem>
+		<MenuTrigger>File</MenuTrigger><MenuContent>
+			<MenuItem value="new">New server</MenuItem><MenuSub>
+				<MenuSubTrigger>Export</MenuSubTrigger><MenuSubContent>
+					<MenuItem value="csv">CSV</MenuItem><MenuItem value="json">JSON</MenuItem>
+				</MenuSubContent>
+			</MenuSub>
 		</MenuContent>
-	</Menu>
-	<Menu>
-		<MenuTrigger>Edit</MenuTrigger>
-		<MenuContent>
-			<MenuItem>Undo</MenuItem>
-			<MenuItem>Redo</MenuItem>
+	</Menu><Menu>
+		<MenuTrigger>View</MenuTrigger><MenuContent>
+			<MenuCheckboxItem value="grid" defaultChecked>Show grid</MenuCheckboxItem><MenuCheckboxItem
+				value="ruler"
+			>
+				Show ruler
+			</MenuCheckboxItem><MenuSeparator /><MenuRadioGroup defaultValue="system">
+				{#each ['light', 'dark', 'system'] as t (t)}<MenuRadioItem value={t}>
+						{t.charAt(0).toUpperCase() + t.slice(1)}
+					</MenuRadioItem>{/each}
+			</MenuRadioGroup>
+		</MenuContent>
+	</Menu><Menu>
+		<MenuTrigger>Help</MenuTrigger><MenuContent>
+			<MenuItem value="docs">Documentation</MenuItem>
 		</MenuContent>
 	</Menu>
 </Menubar>

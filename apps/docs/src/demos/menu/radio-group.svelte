@@ -4,7 +4,6 @@
 		Menu,
 		MenuContent,
 		MenuGroupLabel,
-		MenuItemIndicator,
 		MenuRadioGroup,
 		MenuRadioItem,
 		MenuSeparator,
@@ -26,7 +25,6 @@
 			<MenuGroupLabel>Position</MenuGroupLabel>
 			{#each ['Top', 'Bottom', 'Right'] as option (option)}
 				<MenuRadioItem value={option.toLowerCase()}>
-					<MenuItemIndicator />
 					{option}
 				</MenuRadioItem>
 			{/each}
@@ -36,7 +34,6 @@
 			<MenuGroupLabel>Density</MenuGroupLabel>
 			{#each ['Compact', 'Comfortable'] as option (option)}
 				<MenuRadioItem value={option.toLowerCase()}>
-					<MenuItemIndicator />
 					{option}
 				</MenuRadioItem>
 			{/each}

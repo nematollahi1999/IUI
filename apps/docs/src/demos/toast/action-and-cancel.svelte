@@ -35,7 +35,7 @@
 			{#if item.cancel}
 				<ToastClose action={item.cancel.onCancel}>{item.cancel.label}</ToastClose>
 			{/if}
-			<ToastAction data-variant="solid" />
+			<ToastAction data-variant="primary" />
 		</Toast>
 	{/snippet}
 </ToastRegion>

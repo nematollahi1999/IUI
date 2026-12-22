@@ -1,13 +1,10 @@
-<!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import {
-		PasswordInput,
-		PasswordInputControl,
-		PasswordInputToggle
-	} from '#registry/components/password-input/index.ts';
+	import { PasswordField } from '#registry/components/password-input/index.ts';
+	import { Field, FieldLabel } from '#registry/components/field/index.ts';
 </script>
 
-<PasswordInput name="password">
-	<PasswordInputControl aria-label="Password" />
-	<PasswordInputToggle aria-label="Show password" />
-</PasswordInput>
+<div class="d-w">
+	<Field>
+		<FieldLabel>Password</FieldLabel><PasswordField placeholder="At least 8 characters" />
+	</Field>
+</div>

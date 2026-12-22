@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 test('dialog opens centered and closes with Escape', async ({ page }) => {
 	await page.goto('/components/dialog');
 	await page.waitForLoadState('networkidle');
-	await page.getByRole('button', { name: 'Open' }).click();
+	await page.getByRole('button', { name: 'Add server' }).click();
 	const dialog = page.getByRole('dialog');
 	await expect(dialog).toBeVisible();
 	await page.waitForTimeout(400);
@@ -23,7 +23,7 @@ test('select chooses with the keyboard', async ({ page }) => {
 	await expect(page.getByRole('listbox')).toBeVisible();
 	await page.keyboard.press('ArrowDown');
 	await page.keyboard.press('Enter');
-	await expect(trigger).toContainText('Editor');
+	await expect(trigger).toContainText('Helsinki');
 });
 
 test('dark theme changes component colors', async ({ page }) => {

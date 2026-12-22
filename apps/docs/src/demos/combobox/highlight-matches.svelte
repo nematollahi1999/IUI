@@ -1,13 +1,12 @@
 <!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import { CheckIcon, ChevronDownIcon } from '@lucide/svelte';
+	import { ChevronDownIcon } from '@lucide/svelte';
 	import {
 		Combobox,
 		ComboboxContent,
 		ComboboxEmpty,
 		ComboboxInput,
 		ComboboxItem,
-		ComboboxItemIndicator,
 		ComboboxItemText,
 		ComboboxLabel,
 		ComboboxList,
@@ -67,9 +66,6 @@
 							</span>
 						{/snippet}
 					</ComboboxItemText>
-					<ComboboxItemIndicator>
-						<CheckIcon aria-hidden="true" />
-					</ComboboxItemIndicator>
 				</ComboboxItem>
 			{/each}
 		</ComboboxList>

@@ -1,23 +1,22 @@
-<!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import { Field, FieldLabel } from '#registry/components/field/index.ts';
-	import { Radio, RadioGroup, RadioIndicator } from '#registry/components/radio/index.ts';
+	import { Radio, RadioGroup } from '#registry/components/radio/index.ts';
+
+	const plans = [
+		{ value: 'free', label: 'Free' },
+		{ value: 'std', label: 'Standard' },
+		{ value: 'pro', label: 'Pro' }
+	];
 </script>
 
-<Field>
-	<FieldLabel>Shipping speed</FieldLabel>
-	<RadioGroup defaultValue="standard">
-		<label>
-			<Radio value="standard">
-				<RadioIndicator />
-			</Radio>
-			Standard
-		</label>
-		<label>
-			<Radio value="express">
-				<RadioIndicator />
-			</Radio>
-			Express
+<div class="d-row" style="align-items:flex-start;gap:40px">
+	<RadioGroup defaultValue="std" aria-label="Plan">
+		{#each plans as plan (plan.value)}
+			<label><Radio value={plan.value} />{plan.label}</label>
+		{/each}
+	</RadioGroup>
+	<RadioGroup defaultValue="a" aria-label="Neutral" data-tone="neutral">
+		<label><Radio value="a" />Neutral tone</label><label>
+			<Radio value="b" disabled />Disabled
 		</label>
 	</RadioGroup>
-</Field>
+</div>

@@ -1,4 +1,3 @@
-<!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
 	import {
 		Popover,
@@ -8,13 +7,22 @@
 		PopoverTitle,
 		PopoverTrigger
 	} from '#registry/components/popover/index.ts';
+	import { Field, FieldLabel } from '#registry/components/field/index.ts';
+	import { Input } from '#registry/components/input/index.ts';
 </script>
 
 <Popover>
-	<PopoverTrigger>Share</PopoverTrigger>
-	<PopoverContent>
-		<PopoverTitle>Share this document</PopoverTitle>
-		<PopoverDescription>Anyone with the link can view it.</PopoverDescription>
-		<PopoverClose>Done</PopoverClose>
+	<PopoverTrigger data-variant="outline">Rename</PopoverTrigger><PopoverContent align="start">
+		<PopoverTitle>Rename server</PopoverTitle><PopoverDescription>
+			The hostname stays the same.
+		</PopoverDescription><Field><FieldLabel>Name</FieldLabel><Input defaultValue="web-01" /></Field>
+		<div class="iui-dialog-actions">
+			<PopoverClose data-variant="ghost" data-size="sm">Cancel</PopoverClose><PopoverClose
+				data-variant="primary"
+				data-size="sm"
+			>
+				Save
+			</PopoverClose>
+		</div>
 	</PopoverContent>
 </Popover>

@@ -1,16 +1,14 @@
 <!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import { CheckIcon, LoaderCircleIcon, PlusIcon, XIcon } from '@lucide/svelte';
+	import { LoaderCircleIcon, PlusIcon } from '@lucide/svelte';
 	import {
 		Combobox,
 		ComboboxChip,
-		ComboboxChipRemove,
 		ComboboxChips,
 		ComboboxContent,
 		ComboboxCreate,
 		ComboboxInput,
 		ComboboxItem,
-		ComboboxItemIndicator,
 		ComboboxLabel,
 		ComboboxList,
 		ComboboxValue
@@ -53,11 +51,8 @@
 			<ComboboxValue>
 				{#snippet children({ value: selected })}
 					{#each selected as string[] as label (label)}
-						<ComboboxChip value={label}>
+						<ComboboxChip removeLabel={`Remove ${label}`} value={label}>
 							{label}
-							<ComboboxChipRemove aria-label={`Remove ${label}`}>
-								<XIcon aria-hidden="true" />
-							</ComboboxChipRemove>
 						</ComboboxChip>
 					{/each}
 				{/snippet}
@@ -70,9 +65,6 @@
 			{#each labels as label (label)}
 				<ComboboxItem value={label}>
 					{label}
-					<ComboboxItemIndicator>
-						<CheckIcon aria-hidden="true" />
-					</ComboboxItemIndicator>
 				</ComboboxItem>
 			{/each}
 			<ComboboxCreate minLength={2} onCreate={create}>

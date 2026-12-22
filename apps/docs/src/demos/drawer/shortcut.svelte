@@ -1,7 +1,6 @@
 <script lang="ts">
 	import {
 		Drawer,
-		DrawerBackdrop,
 		DrawerClose,
 		DrawerContent,
 		DrawerShortcut,
@@ -12,7 +11,6 @@
 
 <Drawer>
 	<DrawerTrigger shortcut="mod+j">Filters <DrawerShortcut /></DrawerTrigger>
-	<DrawerBackdrop />
 	<DrawerContent>
 		<DrawerTitle>Filters</DrawerTitle>
 		<DrawerClose>Done</DrawerClose>

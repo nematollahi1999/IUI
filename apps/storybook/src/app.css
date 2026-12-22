@@ -1,11 +1,5 @@
-@import '@ui-sdk/core/layer.css';
 @import '../../../registry/base/layers.css';
+@import '@ui-sdk/core/layer.css';
 @import 'tailwindcss';
 @import '../../docs/src/ui.css';
-@import './demo.css';
-
-body {
-	background: var(--ui-background);
-	color: var(--ui-foreground);
-	font-family: var(--ui-font-sans);
-}
+@import '../../docs/src/demo.css';

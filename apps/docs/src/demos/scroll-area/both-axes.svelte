@@ -1,7 +1,7 @@
 <!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
 	import {
-		ScrollArea,
+		ScrollAreaPrimitive,
 		ScrollAreaContent,
 		ScrollAreaCorner,
 		ScrollAreaScrollbar,
@@ -109,7 +109,7 @@
 	];
 </script>
 
-<ScrollArea type="auto" style="height: 12rem; max-width: 22rem">
+<ScrollAreaPrimitive type="auto" style="height: 12rem; max-width: 22rem">
 	<ScrollAreaViewport role="region" aria-label="Releases">
 		<ScrollAreaContent>
 			<table>
@@ -145,4 +145,4 @@
 		<ScrollAreaThumb />
 	</ScrollAreaScrollbar>
 	<ScrollAreaCorner />
-</ScrollArea>
+</ScrollAreaPrimitive>

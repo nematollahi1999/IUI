@@ -1,11 +1,16 @@
-<!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import { Checkbox, CheckboxIndicator } from '#registry/components/checkbox/index.ts';
+	import { Checkbox, CheckboxGroup } from '#registry/components/checkbox/index.ts';
 </script>
 
-<label>
-	<Checkbox>
-		<CheckboxIndicator aria-hidden="true" />
-	</Checkbox>
-	Accept terms and conditions
-</label>
+<div class="d-row" style="align-items:flex-start;gap:40px">
+	<CheckboxGroup aria-label="Backups" defaultValue={['daily']} allValues={['daily', 'weekly']}>
+		<label><Checkbox parent />All backups</label>
+		<label style="margin-inline-start:26px"><Checkbox value="daily" />Daily</label>
+		<label style="margin-inline-start:26px"><Checkbox value="weekly" />Weekly</label>
+	</CheckboxGroup>
+	<div class="d-stack" style="gap:8px">
+		<label><Checkbox tone="neutral" defaultChecked />Neutral tone</label>
+		<label><Checkbox disabled defaultChecked />Disabled</label>
+		<label><Checkbox disabled />Disabled, off</label>
+	</div>
+</div>

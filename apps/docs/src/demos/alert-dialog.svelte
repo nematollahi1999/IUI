@@ -1,4 +1,3 @@
-<!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
 	import {
 		AlertDialog,
@@ -11,13 +10,19 @@
 </script>
 
 <AlertDialog>
-	<AlertDialogTrigger>Delete Project</AlertDialogTrigger>
-	<AlertDialogContent>
-		<AlertDialogTitle>Delete this project?</AlertDialogTitle>
-		<AlertDialogDescription>
-			The project and its files will be deleted for everyone.
-		</AlertDialogDescription>
-		<AlertDialogClose>Cancel</AlertDialogClose>
-		<AlertDialogClose value="confirm">Delete</AlertDialogClose>
+	<AlertDialogTrigger data-variant="danger">Terminate</AlertDialogTrigger><AlertDialogContent>
+		<div>
+			<AlertDialogTitle>Terminate web-01?</AlertDialogTitle><AlertDialogDescription>
+				The server and its local disk are deleted. Backups stay for 30 days.
+			</AlertDialogDescription>
+		</div>
+		<div class="iui-dialog-actions">
+			<AlertDialogClose data-variant="outline">Keep server</AlertDialogClose><AlertDialogClose
+				data-variant="danger"
+				value="confirm"
+			>
+				Terminate
+			</AlertDialogClose>
+		</div>
 	</AlertDialogContent>
 </AlertDialog>

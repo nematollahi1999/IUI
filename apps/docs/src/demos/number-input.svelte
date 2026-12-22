@@ -1,18 +1,6 @@
-<!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import {
-		NumberInput,
-		NumberInputGroup,
-		NumberInputControl,
-		NumberInputDecrement,
-		NumberInputIncrement
-	} from '#registry/components/number-input/index.ts';
+	import { NumberStepper } from '#registry/components/number-input/index.ts';
+	import { Field, FieldLabel } from '#registry/components/field/index.ts';
 </script>
 
-<NumberInput defaultValue={1} min={0}>
-	<NumberInputGroup>
-		<NumberInputDecrement aria-label="Decrease" />
-		<NumberInputControl aria-label="Quantity" />
-		<NumberInputIncrement aria-label="Increase" />
-	</NumberInputGroup>
-</NumberInput>
+<Field><FieldLabel>Replicas</FieldLabel><NumberStepper defaultValue={3} min={1} max={12} /></Field>

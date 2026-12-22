@@ -1,4 +1,3 @@
-<!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
 	import {
 		Collapsible,
@@ -8,6 +7,8 @@
 </script>
 
 <Collapsible>
-	<CollapsibleTrigger>Order details</CollapsibleTrigger>
-	<CollapsiblePanel>2 × Linen shirt</CollapsiblePanel>
+	<CollapsibleTrigger>Invoice 4189</CollapsibleTrigger><CollapsiblePanel>
+		<div class="d-between"><span>Servers</span><span>$48.00</span></div>
+		<div class="d-between"><span>Storage</span><span>$18.00</span></div>
+	</CollapsiblePanel>
 </Collapsible>

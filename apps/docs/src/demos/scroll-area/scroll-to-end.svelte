@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {
-		ScrollArea,
+		ScrollAreaPrimitive,
 		ScrollAreaContent,
 		ScrollAreaScrollbar,
 		ScrollAreaScrollToEnd,
@@ -10,7 +10,7 @@
 	const lines = Array.from({ length: 40 }, (_, index) => index + 1);
 </script>
 
-<ScrollArea stickToEnd style="height: 12rem">
+<ScrollAreaPrimitive stickToEnd style="height: 12rem">
 	<ScrollAreaViewport role="region" aria-label="Build log" tabindex={0}>
 		<ScrollAreaContent>
 			{#each lines as line (line)}
@@ -22,4 +22,4 @@
 		<ScrollAreaThumb />
 	</ScrollAreaScrollbar>
 	<ScrollAreaScrollToEnd>Jump to latest</ScrollAreaScrollToEnd>
-</ScrollArea>
+</ScrollAreaPrimitive>

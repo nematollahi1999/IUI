@@ -1,22 +1,29 @@
-<!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
 	import {
 		Carousel,
-		CarouselViewport,
 		CarouselContent,
+		CarouselIndicator,
+		CarouselIndicatorGroup,
 		CarouselItem,
+		CarouselNext,
 		CarouselPrevious,
-		CarouselNext
+		CarouselViewport
 	} from '#registry/components/carousel/index.ts';
+	import { Icon } from '#registry/components/icon/index.ts';
 </script>
 
-<Carousel aria-label="Featured">
-	<CarouselViewport>
+<Carousel aria-label="Tips">
+	<CarouselPrevious data-variant="outline" aria-label="Previous">
+		<Icon name="chevron-left" mirror />
+	</CarouselPrevious><CarouselViewport>
 		<CarouselContent>
-			<CarouselItem>First slide</CarouselItem>
-			<CarouselItem>Second slide</CarouselItem>
+			{#each ['Pin a server to keep it on top.', 'Press / to run a command.', 'Drag a panel edge to resize it.'] as t (t)}<CarouselItem>
+					<div class="iui-surface d-tile">{t}</div>
+				</CarouselItem>{/each}
 		</CarouselContent>
-	</CarouselViewport>
-	<CarouselPrevious aria-label="Previous slide" />
-	<CarouselNext aria-label="Next slide" />
+	</CarouselViewport><CarouselNext data-variant="outline" aria-label="Next">
+		<Icon name="chevron-right" mirror />
+	</CarouselNext><CarouselIndicatorGroup aria-label="Slides">
+		{#each [0, 1, 2] as i (i)}<CarouselIndicator index={i} aria-label="Slide {i + 1}" />{/each}
+	</CarouselIndicatorGroup>
 </Carousel>

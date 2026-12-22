@@ -1,18 +1,11 @@
-<!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import {
-		Progress,
-		ProgressIndicator,
-		ProgressLabel,
-		ProgressTrack,
-		ProgressValue
-	} from '#registry/components/progress/index.ts';
+	import { Progress } from '#registry/components/progress/index.ts';
 </script>
 
-<Progress value={40}>
-	<ProgressLabel>Uploading</ProgressLabel>
-	<ProgressValue />
-	<ProgressTrack>
-		<ProgressIndicator />
-	</ProgressTrack>
-</Progress>
+<div class="d-w d-stack" style="gap:16px">
+	<Progress label="Uploading backup" value={62} /><Progress
+		label="Migrating"
+		value={null}
+		tone="neutral"
+	/>
+</div>

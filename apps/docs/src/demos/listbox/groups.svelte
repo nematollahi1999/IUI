@@ -1,12 +1,11 @@
 <!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import { CheckIcon } from '@lucide/svelte';
+	import {} from '@lucide/svelte';
 	import {
 		Listbox,
 		ListboxGroup,
 		ListboxGroupLabel,
 		ListboxItem,
-		ListboxItemIndicator,
 		ListboxSeparator
 	} from '#registry/components/listbox/index.ts';
 
@@ -40,9 +39,6 @@
 			{#each group.items as item (item.value)}
 				<ListboxItem value={item.value}>
 					{item.label}
-					<ListboxItemIndicator>
-						<CheckIcon aria-hidden="true" />
-					</ListboxItemIndicator>
 				</ListboxItem>
 			{/each}
 		</ListboxGroup>

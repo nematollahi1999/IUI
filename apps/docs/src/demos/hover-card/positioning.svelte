@@ -1,6 +1,6 @@
 <!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import { CheckIcon, ChevronDownIcon } from '@lucide/svelte';
+	import {} from '@lucide/svelte';
 	import {
 		HoverCard,
 		HoverCardArrow,
@@ -11,7 +11,6 @@
 		Select,
 		SelectContent,
 		SelectItem,
-		SelectItemIndicator,
 		SelectLabel,
 		SelectTrigger,
 		SelectValue
@@ -41,15 +40,11 @@
 			<SelectLabel>Side</SelectLabel>
 			<SelectTrigger>
 				<SelectValue />
-				<ChevronDownIcon aria-hidden="true" />
 			</SelectTrigger>
 			<SelectContent>
 				{#each sides as option (option.value)}
 					<SelectItem value={option.value}>
 						{option.label}
-						<SelectItemIndicator>
-							<CheckIcon aria-hidden="true" />
-						</SelectItemIndicator>
 					</SelectItem>
 				{/each}
 			</SelectContent>
@@ -58,15 +53,11 @@
 			<SelectLabel>Align</SelectLabel>
 			<SelectTrigger>
 				<SelectValue />
-				<ChevronDownIcon aria-hidden="true" />
 			</SelectTrigger>
 			<SelectContent>
 				{#each aligns as option (option.value)}
 					<SelectItem value={option.value}>
 						{option.label}
-						<SelectItemIndicator>
-							<CheckIcon aria-hidden="true" />
-						</SelectItemIndicator>
 					</SelectItem>
 				{/each}
 			</SelectContent>

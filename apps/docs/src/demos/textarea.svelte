@@ -1,6 +1,10 @@
-<!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
 	import { Textarea } from '#registry/components/textarea/index.ts';
+	import { Field, FieldLabel } from '#registry/components/field/index.ts';
 </script>
 
-<Textarea aria-label="Message" placeholder="Type your message here…" />
+<div class="d-w">
+	<Field>
+		<FieldLabel>Notes</FieldLabel><Textarea placeholder="What changed in this release?" />
+	</Field>
+</div>

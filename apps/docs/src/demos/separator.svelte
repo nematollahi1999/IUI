@@ -1,10 +1,12 @@
-<!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
 	import { Separator } from '#registry/components/separator/index.ts';
 </script>
 
-<section>
-	<h2>Hollis Grant</h2>
-	<Separator />
-	<p>Designs the billing and onboarding flows.</p>
-</section>
+<div class="d-w d-stack">
+	<span>General</span><Separator />
+	<div class="d-row" style="height:20px">
+		<span>Docs</span><Separator orientation="vertical" /><span>API</span><Separator
+			orientation="vertical"
+		/><span>Status</span>
+	</div>
+</div>

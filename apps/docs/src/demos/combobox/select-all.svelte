@@ -1,10 +1,9 @@
 <!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import { CheckIcon, MinusIcon, XIcon } from '@lucide/svelte';
+	import { CheckIcon, MinusIcon } from '@lucide/svelte';
 	import {
 		Combobox,
 		ComboboxChip,
-		ComboboxChipRemove,
 		ComboboxChips,
 		ComboboxContent,
 		ComboboxEmpty,
@@ -12,7 +11,6 @@
 		ComboboxGroupLabel,
 		ComboboxInput,
 		ComboboxItem,
-		ComboboxItemIndicator,
 		ComboboxLabel,
 		ComboboxList,
 		ComboboxSelectAll,
@@ -58,11 +56,8 @@
 			<ComboboxValue>
 				{#snippet children(state)}
 					{#each state.value as string[] as value, index (value)}
-						<ComboboxChip {value}>
+						<ComboboxChip removeLabel={`Remove ${state.labels[index]}`} {value}>
 							{state.labels[index]}
-							<ComboboxChipRemove aria-label={`Remove ${state.labels[index]}`}>
-								<XIcon aria-hidden="true" />
-							</ComboboxChipRemove>
 						</ComboboxChip>
 					{/each}
 				{/snippet}
@@ -74,11 +69,15 @@
 		<ComboboxEmpty>No timezones found.</ComboboxEmpty>
 		<ComboboxList>
 			<ComboboxSelectAll>
-				<span>
-					<CheckIcon aria-hidden="true" />
-					<MinusIcon aria-hidden="true" />
-				</span>
-				Select all
+				{#snippet children(state)}
+					Select all
+					{#if state.checked}
+						<CheckIcon aria-hidden="true" />
+					{/if}
+					{#if state.indeterminate}
+						<MinusIcon aria-hidden="true" />
+					{/if}
+				{/snippet}
 			</ComboboxSelectAll>
 			{#each timezones as group (group.label)}
 				<ComboboxGroup>
@@ -92,11 +91,7 @@
 					</ComboboxSelectAll>
 					{#each group.items as zone (zone.value)}
 						<ComboboxItem value={zone.value} label={zone.label}>
-							<span>
-								<ComboboxItemIndicator>
-									<CheckIcon aria-hidden="true" />
-								</ComboboxItemIndicator>
-							</span>
+							<span> </span>
 							{zone.label}
 						</ComboboxItem>
 					{/each}

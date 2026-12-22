@@ -1,4 +1,3 @@
-<!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
 	import {
 		Timeline,
@@ -6,17 +5,24 @@
 		TimelineDescription,
 		TimelineItem,
 		TimelineMarker,
-		TimelineTime,
 		TimelineTitle
 	} from '#registry/components/timeline/index.ts';
+	import { Icon } from '#registry/components/icon/index.ts';
+
+	const steps = [
+		{ t: 'Build', d: 'Finished in 42 s', s: 'complete' },
+		{ t: 'Test', d: '318 passed', s: 'complete' },
+		{ t: 'Deploy', d: '2 of 3 servers', s: 'current' },
+		{ t: 'Verify', d: 'Runs after deploy', s: 'upcoming' }
+	] as const;
 </script>
 
-<Timeline aria-label="Activity">
-	<TimelineItem>
-		<TimelineMarker />
-		<TimelineConnector />
-		<TimelineTitle>Deployed to production</TimelineTitle>
-		<TimelineTime datetime="2026-11-10T14:32">2:32 PM</TimelineTime>
-		<TimelineDescription>Version 2.4.1 is live.</TimelineDescription>
-	</TimelineItem>
+<Timeline aria-label="Deploy">
+	{#each steps as s (s.t)}<TimelineItem value={s.t} status={s.s}>
+			<TimelineMarker>
+				{#if s.s === 'complete'}<Icon name="check" />{/if}
+			</TimelineMarker><TimelineConnector /><TimelineTitle>
+				{s.t}
+			</TimelineTitle><TimelineDescription>{s.d}</TimelineDescription>
+		</TimelineItem>{/each}
 </Timeline>

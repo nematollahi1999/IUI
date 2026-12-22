@@ -2,7 +2,6 @@
 <script lang="ts">
 	import {
 		Dialog,
-		DialogBackdrop,
 		DialogClose,
 		DialogContent,
 		DialogDescription,
@@ -23,7 +22,6 @@
 
 <Dialog>
 	<DialogTrigger>Read Terms</DialogTrigger>
-	<DialogBackdrop />
 	<DialogViewport>
 		<DialogContent initialFocus="content">
 			<div data-slot="stack">
@@ -37,8 +35,8 @@
 				{/each}
 			</div>
 			<div data-slot="row">
-				<DialogClose>Decline</DialogClose>
-				<DialogClose data-variant="solid" value="accept">Accept</DialogClose>
+				<DialogClose data-variant="outline">Decline</DialogClose>
+				<DialogClose data-variant="primary" value="accept">Accept</DialogClose>
 			</div>
 		</DialogContent>
 	</DialogViewport>

@@ -2,7 +2,6 @@
 <script lang="ts">
 	import {
 		AlertDialog,
-		AlertDialogBackdrop,
 		AlertDialogClose,
 		AlertDialogContent,
 		AlertDialogDescription,
@@ -17,7 +16,6 @@
 		Clear History
 		<AlertDialogShortcut />
 	</AlertDialogTrigger>
-	<AlertDialogBackdrop />
 	<AlertDialogContent>
 		<div data-slot="stack">
 			<AlertDialogTitle>Clear your history?</AlertDialogTitle>
@@ -26,8 +24,8 @@
 			</AlertDialogDescription>
 		</div>
 		<div data-slot="row">
-			<AlertDialogClose>Cancel</AlertDialogClose>
-			<AlertDialogClose data-variant="solid" value="confirm">Clear</AlertDialogClose>
+			<AlertDialogClose data-variant="outline">Cancel</AlertDialogClose>
+			<AlertDialogClose data-variant="primary" value="confirm">Clear</AlertDialogClose>
 		</div>
 	</AlertDialogContent>
 </AlertDialog>

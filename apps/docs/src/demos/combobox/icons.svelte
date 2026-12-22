@@ -2,7 +2,6 @@
 <script lang="ts">
 	import {
 		ArrowRightIcon,
-		CheckIcon,
 		ChevronDownIcon,
 		CircleIcon,
 		CircleCheckIcon,
@@ -15,7 +14,6 @@
 		ComboboxInput,
 		ComboboxItem,
 		ComboboxItemIcon,
-		ComboboxItemIndicator,
 		ComboboxItemText,
 		ComboboxLabel,
 		ComboboxList,
@@ -45,36 +43,24 @@
 					<CircleIcon />
 				</ComboboxItemIcon>
 				<ComboboxItemText />
-				<ComboboxItemIndicator>
-					<CheckIcon aria-hidden="true" />
-				</ComboboxItemIndicator>
 			</ComboboxItem>
 			<ComboboxItem value="in-progress" label="In progress">
 				<ComboboxItemIcon mirror>
 					<ArrowRightIcon />
 				</ComboboxItemIcon>
 				<ComboboxItemText />
-				<ComboboxItemIndicator>
-					<CheckIcon aria-hidden="true" />
-				</ComboboxItemIndicator>
 			</ComboboxItem>
 			<ComboboxItem value="done" label="Done">
 				<ComboboxItemIcon>
 					<CircleCheckIcon />
 				</ComboboxItemIcon>
 				<ComboboxItemText />
-				<ComboboxItemIndicator>
-					<CheckIcon aria-hidden="true" />
-				</ComboboxItemIndicator>
 			</ComboboxItem>
 			<ComboboxItem value="canceled" label="Canceled">
 				<ComboboxItemIcon>
 					<CircleXIcon />
 				</ComboboxItemIcon>
 				<ComboboxItemText />
-				<ComboboxItemIndicator>
-					<CheckIcon aria-hidden="true" />
-				</ComboboxItemIndicator>
 			</ComboboxItem>
 		</ComboboxList>
 	</ComboboxContent>

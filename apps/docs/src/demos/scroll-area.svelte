@@ -1,19 +1,9 @@
-<!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import {
-		ScrollArea,
-		ScrollAreaViewport,
-		ScrollAreaContent,
-		ScrollAreaScrollbar,
-		ScrollAreaThumb
-	} from '#registry/components/scroll-area/index.ts';
+	import { ScrollArea } from '#registry/components/scroll-area/index.ts';
 </script>
 
-<ScrollArea>
-	<ScrollAreaViewport role="region" aria-label="Release notes">
-		<ScrollAreaContent>Content to scroll</ScrollAreaContent>
-	</ScrollAreaViewport>
-	<ScrollAreaScrollbar orientation="vertical">
-		<ScrollAreaThumb />
-	</ScrollAreaScrollbar>
+<ScrollArea label="Releases" style="width:16rem;height:10rem">
+	{#each Array.from({ length: 24 }, (_, i) => `v1.4.${24 - i}`) as v (v)}<div style="height:26px">
+			{v}
+		</div>{/each}
 </ScrollArea>

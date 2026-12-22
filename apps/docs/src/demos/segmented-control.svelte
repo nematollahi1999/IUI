@@ -1,14 +1,21 @@
-<!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
 	import {
 		SegmentedControl,
 		SegmentedControlIndicator,
 		SegmentedControlItem
 	} from '#registry/components/segmented-control/index.ts';
+
+	const ranges = [
+		{ value: 'day', label: 'Day' },
+		{ value: 'week', label: 'Week' },
+		{ value: 'month', label: 'Month' },
+		{ value: 'year', label: 'Year' }
+	];
 </script>
 
-<SegmentedControl aria-label="View" defaultValue="list">
+<SegmentedControl defaultValue="week" aria-label="Range">
 	<SegmentedControlIndicator />
-	<SegmentedControlItem value="list">List</SegmentedControlItem>
-	<SegmentedControlItem value="grid">Grid</SegmentedControlItem>
+	{#each ranges as range (range.value)}
+		<SegmentedControlItem value={range.value}>{range.label}</SegmentedControlItem>
+	{/each}
 </SegmentedControl>

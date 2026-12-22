@@ -1,32 +1,12 @@
-<!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import {
-		Calendar,
-		CalendarDay,
-		CalendarGrid,
-		CalendarHeading,
-		CalendarNext,
-		CalendarPrevious,
-		CalendarWeekday,
-		CalendarWeekdays,
-		CalendarWeeks
-	} from '#registry/components/calendar/index.ts';
+	import { Calendar, CalendarMonth } from '#registry/components/calendar/index.ts';
 </script>
 
-<Calendar defaultValue="2026-10-16">
-	<CalendarPrevious />
-	<CalendarHeading />
-	<CalendarNext />
-	<CalendarGrid>
-		<CalendarWeekdays>
-			{#snippet children(index)}
-				<CalendarWeekday {index} />
-			{/snippet}
-		</CalendarWeekdays>
-		<CalendarWeeks>
-			{#snippet children(cell)}
-				<CalendarDay value={cell.date} />
-			{/snippet}
-		</CalendarWeeks>
-	</CalendarGrid>
-</Calendar>
+<div class="d-row" style="align-items:flex-start;gap:24px">
+	<Calendar defaultValue="2026-12-22"><CalendarMonth /></Calendar><Calendar
+		mode="range"
+		defaultValue={['2026-12-08', '2026-12-17']}
+	>
+		<CalendarMonth />
+	</Calendar>
+</div>

@@ -3,7 +3,6 @@
 	import { PlusIcon } from '@lucide/svelte';
 	import {
 		Dialog,
-		DialogBackdrop,
 		DialogClose,
 		DialogContent,
 		DialogDescription,
@@ -21,7 +20,6 @@
 		New Contact
 		<DialogShortcut />
 	</DialogTrigger>
-	<DialogBackdrop />
 	<DialogContent>
 		<div data-slot="stack">
 			<DialogTitle>New contact</DialogTitle>
@@ -37,8 +35,8 @@
 				<Input name="email" type="email" required placeholder="kofi@example.com" />
 			</Field>
 			<div data-slot="row">
-				<DialogClose>Cancel</DialogClose>
-				<button data-variant="solid" type="submit" value="save">Save Contact</button>
+				<DialogClose data-variant="outline">Cancel</DialogClose>
+				<button data-variant="primary" type="submit" value="save">Save Contact</button>
 			</div>
 		</form>
 	</DialogContent>

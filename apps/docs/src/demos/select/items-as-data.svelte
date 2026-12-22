@@ -1,6 +1,6 @@
 <!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import { CheckIcon, ChevronDownIcon } from '@lucide/svelte';
+	import {} from '@lucide/svelte';
 	import { Field, FieldLabel } from '#registry/components/field/index.ts';
 	import {
 		Select,
@@ -8,7 +8,6 @@
 		SelectGroup,
 		SelectGroupLabel,
 		SelectItem,
-		SelectItemIndicator,
 		SelectSeparator,
 		SelectTrigger,
 		SelectValue,
@@ -38,15 +37,11 @@
 	<Select {items} defaultValue="pro">
 		<SelectTrigger>
 			<SelectValue />
-			<ChevronDownIcon />
 		</SelectTrigger>
 		<SelectContent>
 			{#each plans as plan (plan.value)}
 				<SelectItem value={plan.value}>
 					{plan.label}
-					<SelectItemIndicator>
-						<CheckIcon />
-					</SelectItemIndicator>
 				</SelectItem>
 			{/each}
 			<SelectSeparator />
@@ -55,9 +50,6 @@
 				{#each sales as plan (plan.value)}
 					<SelectItem value={plan.value} disabled={plan.disabled}>
 						{plan.label}
-						<SelectItemIndicator>
-							<CheckIcon />
-						</SelectItemIndicator>
 					</SelectItem>
 				{/each}
 			</SelectGroup>

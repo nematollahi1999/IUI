@@ -1,12 +1,11 @@
 <!-- Adapted from the ui-sdk documentation (Apache-2.0). See NOTICE. -->
 <script lang="ts">
-	import { CheckIcon, ChevronDownIcon, MinusIcon } from '@lucide/svelte';
+	import { CheckIcon, MinusIcon } from '@lucide/svelte';
 	import { Field, FieldLabel } from '#registry/components/field/index.ts';
 	import {
 		Select,
 		SelectContent,
 		SelectItem,
-		SelectItemIndicator,
 		SelectSelectAll,
 		SelectSeparator,
 		SelectTrigger,
@@ -31,7 +30,6 @@
 	>
 		<SelectTrigger>
 			<SelectValue maxLabels={2} getMoreLabel={(count) => `${count} more`} />
-			<ChevronDownIcon />
 		</SelectTrigger>
 		<SelectContent>
 			<SelectSelectAll>
@@ -49,9 +47,6 @@
 			{#each regions as region (region.value)}
 				<SelectItem value={region.value}>
 					{region.label}
-					<SelectItemIndicator>
-						<CheckIcon />
-					</SelectItemIndicator>
 				</SelectItem>
 			{/each}
 		</SelectContent>
