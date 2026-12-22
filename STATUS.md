@@ -17,8 +17,11 @@ demo or wrapper; `pnpm check` fails if one is missing. Not published.
 
 ## Known gaps
 
-- Dark, right-to-left and compact were looked at on the catalog only, not on each
-  component with its popups open.
+- Dark, right-to-left and compact were looked at on the catalog and a few popups,
+  not on every component with its popups open.
+- Many variant demos still use Lucide icons instead of `<Icon>`.
+- On a right-to-left page, date and time segments run right to left, also for a
+  left-to-right locale.
 - `components.css` comes from the design and is one file, so `iui add` installs
   the styles of every component.
 - Switzer's license has to be checked before the font is bundled.
