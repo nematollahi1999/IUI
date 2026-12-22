@@ -2,10 +2,8 @@ IUI includes material adapted from UI SDK (https://github.com/vercel-labs/ui),
 Copyright Vercel, Inc., licensed under the Apache License, Version 2.0
 (see LICENSE-APACHE-ui-sdk).
 
-- registry/base/*.css and registry/components/*/*.css are adapted from the
-  default theme of @ui-sdk/core: split per component, global element selectors
-  scoped to component parts.
-- apps/docs/src/demos/*.svelte are adapted from the examples in the UI SDK
-  documentation: class attributes and style blocks removed, imports rewritten.
+- The demos in apps/docs/src/demos/<name>/ are adapted from the examples in the
+  UI SDK documentation: class attributes and style blocks removed, imports
+  rewritten.
 
-The stepper, timeline and waterfall stylesheets are original to IUI.
+UI SDK's default stylesheet is imported from @ui-sdk/core, not copied.

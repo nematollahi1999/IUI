@@ -4,17 +4,18 @@ A Svelte 5 component library on top of [UI SDK](https://ui-sdk.dev/). UI SDK
 provides the behavior. IUI adds styling that you own: plain CSS files copied
 into your project.
 
-**Status: early, not published.** All 56 UI SDK components are available. The
-current look is a temporary baseline taken from UI SDK's default theme.
+**Status: early, not published.** All 56 UI SDK components, plus Badge, Card,
+Icon, Spinner and Table, in one [design](docs/design.md): light and dark,
+compact density and right to left.
 
 ## How it works
 
 ```text
 registry/
-  base/                  design tokens and shared styles
+  base/                  tokens and component styles, yours to edit
   components/select/
-    index.ts             export * from '@ui-sdk/svelte/select'
-    select.css           yours to edit
+    index.ts             re-exports '@ui-sdk/svelte/select'
+    select-item.svelte   adds the check mark
 ```
 
 Components keep UI SDK's own parts and props, so nothing is lost or renamed.
@@ -42,8 +43,7 @@ pnpm exec iui add dialog select      # or: --all
 		Select,
 		SelectContent,
 		SelectItem,
-		SelectTrigger,
-		SelectValue
+		SelectTrigger
 	} from '#lib/components/ui/select/index.ts';
 </script>
 ```
@@ -59,7 +59,7 @@ Node.js 24+ and pnpm 10.
 
 ```bash
 pnpm install
-pnpm storybook  # every component, on http://localhost:6006
+pnpm storybook  # catalog and every component, on http://localhost:6006
 pnpm dev        # demo site
 pnpm test       # unit and browser tests
 ```
@@ -69,5 +69,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md), [STATUS.md](STATUS.md) and
 
 ## License
 
-No license has been chosen yet. Parts adapted from UI SDK are Apache-2.0; see
+No license has been chosen yet. Demos adapted from UI SDK are Apache-2.0; see
 [NOTICE](NOTICE).

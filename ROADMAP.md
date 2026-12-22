@@ -7,16 +7,15 @@ own design. Current state: [STATUS.md](STATUS.md).
 
 All 56 components, CLI, demos, coverage check, browser tests.
 
-## 2. Design (next)
+## 2. Design (done)
 
-- [ ] Choose the visual direction.
-- [ ] Set tokens in `registry/base/tokens.css`.
-- [ ] Restyle shared styles, then components in groups: forms, overlays,
-      navigation, data, date and time.
-- [ ] Decide on variants and sizes (button first).
-- [ ] Look at every component in light, dark and RTL.
+The IUI design system: tokens, component styles, icons, wrappers, five new
+components and the catalog.
 
-Exit: nothing looks like the baseline theme.
+Still open:
+
+- [ ] Look at every popup in dark, right-to-left and compact.
+- [ ] A logo.
 
 ## 3. Quality
 

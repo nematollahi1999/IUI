@@ -8,15 +8,20 @@ from `docs/decisions/`, the decisions win.
 
 ## Rules
 
-- Components re-export `@ui-sdk/svelte/<name>`. Do not reimplement behavior,
-  markup or props. Add a Svelte component only for something UI SDK cannot do.
+- Read `docs/design.md` before any visual work.
+- `index.ts` re-exports `@ui-sdk/svelte/<name>`. Never rebuild behavior, focus
+  or ARIA. Write a wrapper only to add children a part always needs: keep its
+  name, every prop, binding and `children` state, and export the plain part as
+  `<Name>Primitive`.
 - Styles are plain CSS in `@layer iui`, selected by `data-slot` and state
-  attributes. Use the `--ui-*` tokens and logical properties.
+  attributes. Use the tokens in `tokens.css` and logical properties. Put
+  additions in `extras.css`; keep `components.css` comparable with the design.
+- Icons come from `<Icon name>`.
 - Check APIs against the installed `.d.ts` files. Never guess them.
 - One UI SDK version: `registry/registry.json`, matched by `package.json`.
 - Every component has a folder, and a demo in `apps/docs/src/demos/`. Variants
   go in `apps/docs/src/demos/<name>/`; each becomes a story. Every exported part
-  must appear in one of them.
+  must appear in one of them or in a wrapper.
 - Work in small steps, run the checks, and report real results.
 - Passing tests do not prove a component looks right. Look at it.
 

@@ -2,20 +2,26 @@
 
 Plan: [ROADMAP.md](ROADMAP.md).
 
-56 of 56 UI SDK components (`0.1.0-beta.26`), and all 383 exported parts appear
-in at least one Storybook story. `pnpm check` fails if one is missing. Not
-published.
+56 of 56 UI SDK components (`0.1.0-beta.26`) and 5 of our own, styled with the
+[IUI design](docs/design.md). All 383 exported parts appear in at least one
+demo or wrapper; `pnpm check` fails if one is missing. Not published.
 
 ## What is checked
 
+- Storybook's Catalog shows every basic demo at once.
 - Every demo loads without console errors, has no serious axe violations in its
   first state, and does not overflow a 360 px screen, left-to-right or
   right-to-left.
 - Behavior tests only for dialog, select and the dark theme.
+- Tree and stepper skip axe's `label-content-name-mismatch`, which misfires on them.
 
 ## Known gaps
 
-- The look is UI SDK's default theme, not an IUI design.
+- Dark, right-to-left and compact were looked at on the catalog only, not on each
+  component with its popups open.
+- `components.css` comes from the design and is one file, so `iui add` installs
+  the styles of every component.
+- Switzer's license has to be checked before the font is bundled.
 - A menu, popover or select that has an arrow and no inner list does not scroll
   when its content is taller than the screen.
 - The part check reads the demo source. It does not prove that a part renders or
@@ -32,63 +38,68 @@ published.
 
 <!-- table -->
 
-| Component         | Styles      |
-| ----------------- | ----------- |
-| accordion         | own file    |
-| alert-dialog      | shared only |
-| autocomplete      | own file    |
-| avatar            | own file    |
-| button            | shared only |
-| calendar          | own file    |
-| carousel          | own file    |
-| checkbox          | own file    |
-| collapsible       | own file    |
-| color-picker      | own file    |
-| combobox          | own file    |
-| command           | own file    |
-| date-input        | shared only |
-| date-picker       | own file    |
-| dialog            | own file    |
-| drawer            | own file    |
-| field             | own file    |
-| file-input        | own file    |
-| hover-card        | shared only |
-| image-cropper     | own file    |
-| input             | own file    |
-| label             | shared only |
-| listbox           | own file    |
-| menu              | own file    |
-| menubar           | own file    |
-| meter             | shared only |
-| navigation-menu   | own file    |
-| number-input      | own file    |
-| otp-input         | own file    |
-| pagination        | own file    |
-| password-input    | own file    |
-| popover           | own file    |
-| preferences       | shared only |
-| progress          | own file    |
-| radio             | own file    |
-| rating            | own file    |
-| resizable         | own file    |
-| scroll-area       | own file    |
-| segmented-control | own file    |
-| select            | own file    |
-| separator         | own file    |
-| slider            | own file    |
-| stepper           | own file    |
-| switch            | own file    |
-| tabs              | own file    |
-| textarea          | shared only |
-| time-input        | shared only |
-| timeline          | own file    |
-| toast             | own file    |
-| toggle            | own file    |
-| token-input       | own file    |
-| toolbar           | own file    |
-| tooltip           | own file    |
-| tree              | own file    |
-| trigger-menu      | own file    |
-| waterfall         | own file    |
+| Component         | Behavior from | Files IUI adds                                                                   |
+| ----------------- | ------------- | -------------------------------------------------------------------------------- |
+| accordion         | UI SDK        | `accordion-trigger.svelte`                                                       |
+| alert-dialog      | UI SDK        | `alert-dialog-content.svelte`                                                    |
+| autocomplete      | UI SDK        | -                                                                                |
+| avatar            | UI SDK        | -                                                                                |
+| badge             | IUI           | `badge.svelte`                                                                   |
+| button            | UI SDK        | `button.svelte`                                                                  |
+| calendar          | UI SDK        | `calendar-month.svelte`                                                          |
+| card              | IUI           | `card.svelte`                                                                    |
+| carousel          | UI SDK        | -                                                                                |
+| checkbox          | UI SDK        | `checkbox.svelte`                                                                |
+| collapsible       | UI SDK        | `collapsible-trigger.svelte`                                                     |
+| color-picker      | UI SDK        | -                                                                                |
+| combobox          | UI SDK        | `combobox-chip.svelte`, `combobox-item.svelte`                                   |
+| command           | UI SDK        | -                                                                                |
+| date-input        | UI SDK        | -                                                                                |
+| date-picker       | UI SDK        | `calendar-month.svelte`                                                          |
+| dialog            | UI SDK        | `dialog-content.svelte`                                                          |
+| drawer            | UI SDK        | `drawer-content.svelte`                                                          |
+| field             | UI SDK        | -                                                                                |
+| file-input        | UI SDK        | -                                                                                |
+| hover-card        | UI SDK        | -                                                                                |
+| icon              | IUI           | `icon.svelte`                                                                    |
+| image-cropper     | UI SDK        | -                                                                                |
+| input             | UI SDK        | -                                                                                |
+| label             | UI SDK        | -                                                                                |
+| listbox           | UI SDK        | `listbox-item.svelte`                                                            |
+| menu              | UI SDK        | `menu-checkbox-item.svelte`, `menu-radio-item.svelte`, `menu-sub-trigger.svelte` |
+| menubar           | UI SDK        | -                                                                                |
+| meter             | UI SDK        | `meter.svelte`                                                                   |
+| navigation-menu   | UI SDK        | -                                                                                |
+| number-input      | UI SDK        | `number-stepper.svelte`                                                          |
+| otp-input         | UI SDK        | -                                                                                |
+| pagination        | UI SDK        | -                                                                                |
+| password-input    | UI SDK        | `password-field.svelte`                                                          |
+| popover           | UI SDK        | -                                                                                |
+| preferences       | UI SDK        | -                                                                                |
+| progress          | UI SDK        | `progress.svelte`                                                                |
+| radio             | UI SDK        | `radio.svelte`                                                                   |
+| rating            | UI SDK        | -                                                                                |
+| resizable         | UI SDK        | -                                                                                |
+| scroll-area       | UI SDK        | `scroll-area.svelte`                                                             |
+| segmented-control | UI SDK        | -                                                                                |
+| select            | UI SDK        | `select-item.svelte`, `select-trigger.svelte`                                    |
+| separator         | UI SDK        | -                                                                                |
+| slider            | UI SDK        | -                                                                                |
+| spinner           | IUI           | `spinner.svelte`                                                                 |
+| stepper           | UI SDK        | -                                                                                |
+| switch            | UI SDK        | `switch.svelte`                                                                  |
+| table             | IUI           | `table.svelte`                                                                   |
+| tabs              | UI SDK        | -                                                                                |
+| textarea          | UI SDK        | -                                                                                |
+| time-input        | UI SDK        | -                                                                                |
+| timeline          | UI SDK        | -                                                                                |
+| toast             | UI SDK        | `toaster.svelte`                                                                 |
+| toggle            | UI SDK        | -                                                                                |
+| token-input       | UI SDK        | -                                                                                |
+| toolbar           | UI SDK        | -                                                                                |
+| tooltip           | UI SDK        | -                                                                                |
+| tree              | UI SDK        | -                                                                                |
+| trigger-menu      | UI SDK        | -                                                                                |
+| waterfall         | UI SDK        | -                                                                                |
 
 <!-- /table -->
