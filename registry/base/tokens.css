@@ -99,6 +99,12 @@
   --color-button-outline-hover-top: var(--color-button-neutral-hover-top); --color-button-outline-hover-bottom: var(--color-button-neutral-hover-bottom);
   --color-button-outline-press-top: var(--color-button-neutral-press-top); --color-button-outline-press-bottom: var(--color-button-neutral-press-bottom);
   --color-button-outline-text: #101010; --color-button-outline-disabled-text: #8B8B8B;
+  /* Badges, from Figma. */
+  --color-badge-default-fill: #FFFFFF99; --color-badge-default-top: #DFDFDF; --color-badge-default-bottom: #BDBDBD; --color-badge-default-text: #333333;
+  --color-badge-neutral-fill: #2A2A2A; --color-badge-neutral-top: #333333; --color-badge-neutral-bottom: #1E1E1E; --color-badge-neutral-text: #BDBDBD;
+  --color-badge-success-fill: #28967880; --color-badge-success-top: #3AB996; --color-badge-success-bottom: #289678; --color-badge-success-text: #23A480;
+  --color-badge-danger-fill: #F05C5C66; --color-badge-danger-top: #FF8181; --color-badge-danger-bottom: #F05C5C; --color-badge-danger-text: #D65858;
+  --color-badge-outline-top: #333333; --color-badge-outline-bottom: #1E1E1E; --color-badge-outline-text: #101010;
 }
 
 [data-theme="dark"] {
@@ -160,6 +166,7 @@
   --color-button-outline-hover-top: var(--color-button-secondary-hover-top); --color-button-outline-hover-bottom: var(--color-button-secondary-hover-bottom);
   --color-button-outline-press-top: var(--color-button-secondary-press-top); --color-button-outline-press-bottom: var(--color-button-secondary-press-bottom);
   --color-button-outline-text: #F1F1F1; --color-button-outline-disabled-text: #595959;
+  --color-badge-outline-top: #DFDFDF; --color-badge-outline-bottom: #BDBDBD; --color-badge-outline-text: #BDBDBD;
 }
 
 /* system-dark: written by `pnpm sync` from the dark theme above. Do not edit. */
@@ -223,6 +230,7 @@
   --color-button-outline-hover-top: var(--color-button-secondary-hover-top); --color-button-outline-hover-bottom: var(--color-button-secondary-hover-bottom);
   --color-button-outline-press-top: var(--color-button-secondary-press-top); --color-button-outline-press-bottom: var(--color-button-secondary-press-bottom);
   --color-button-outline-text: #F1F1F1; --color-button-outline-disabled-text: #595959;
+  --color-badge-outline-top: #DFDFDF; --color-badge-outline-bottom: #BDBDBD; --color-badge-outline-text: #BDBDBD;
 	}
 }
 /* /system-dark */

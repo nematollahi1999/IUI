@@ -19,3 +19,9 @@
 	<Badge variant="info">Syncing<Icon name="spinner" /></Badge>
 	<Badge variant="neutral" iconOnly aria-label="Loading"><Icon name="spinner" /></Badge>
 </div>
+<div class="d-row" style="margin-top:12px">
+	<Badge size="sm">Small</Badge>
+	<Badge size="md">Medium</Badge>
+	<Badge size="lg">Large</Badge>
+	<Badge size="xl">Extra large</Badge>
+</div>

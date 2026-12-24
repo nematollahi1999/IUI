@@ -316,18 +316,27 @@
 
 /* === badge === */
 .iui-badge {
-  --iui-f1: var(--color-bg-surface); --iui-f2: var(--color-bg-surface); --iui-b1: var(--color-edge-surface-bottom); --iui-b2: var(--color-edge-control-bottom);
-  box-sizing: border-box; display: inline-flex; align-items: center; gap: 4px; height: 22px; padding: 0 8px;
-  border: var(--border-line) solid transparent; border-radius: var(--radius-pill); color: var(--color-text-default); font: 400 12px/16px var(--font-sans); white-space: nowrap;
-  background: linear-gradient(var(--iui-f1), var(--iui-f2)) padding-box, linear-gradient(var(--iui-b1), var(--iui-b2)) border-box;
-  & > svg { width: 12px; height: 12px; }
-  &[data-variant="outline"] { --iui-b1: var(--color-neutral-edge-top); --iui-b2: var(--color-neutral-edge-bottom); }
-  &[data-variant="neutral"] { --iui-f1: var(--color-neutral-fill-top); --iui-f2: var(--color-neutral-fill-bottom); --iui-b1: var(--color-neutral-edge-top); --iui-b2: var(--color-neutral-edge-bottom); color: var(--color-neutral-on); }
-  &[data-variant="success"] { --iui-f1: var(--color-success-tint); --iui-f2: var(--color-success-tint); --iui-b1: var(--color-success-tint-edge-top); --iui-b2: var(--color-success-tint-edge-bottom); color: var(--color-success-tint-text); }
-  &[data-variant="danger"] { --iui-f1: var(--color-danger-tint); --iui-f2: var(--color-danger-tint); --iui-b1: var(--color-danger-tint-edge-top); --iui-b2: var(--color-danger-tint-edge-bottom); color: var(--color-danger-tint-text); }
+  --size-icon: 16px;
+  --iui-f1: var(--color-badge-default-fill); --iui-f2: var(--color-badge-default-fill);
+  --iui-b1: var(--color-badge-default-top); --iui-b2: var(--color-badge-default-bottom);
+  box-sizing: border-box; display: inline-flex; align-items: center; gap: 4px; height: 22px; padding: 0 4px;
+  border: var(--border-line) solid transparent; border-radius: var(--radius-pill); color: var(--color-badge-default-text); font: 400 12px/16px var(--font-button); white-space: nowrap;
+  background: linear-gradient(var(--iui-f1), var(--iui-f2)) border-box;
+  & > svg { width: var(--size-icon); height: var(--size-icon); }
+  &[data-variant="outline"] { --iui-f1: transparent; --iui-f2: transparent; --iui-b1: var(--color-badge-outline-top); --iui-b2: var(--color-badge-outline-bottom); color: var(--color-badge-outline-text); }
+  &[data-variant="neutral"] { --iui-f1: var(--color-badge-neutral-fill); --iui-f2: var(--color-badge-neutral-fill); --iui-b1: var(--color-badge-neutral-top); --iui-b2: var(--color-badge-neutral-bottom); color: var(--color-badge-neutral-text); }
+  &[data-variant="success"] { --iui-f1: var(--color-badge-success-fill); --iui-f2: var(--color-badge-success-fill); --iui-b1: var(--color-badge-success-top); --iui-b2: var(--color-badge-success-bottom); color: var(--color-badge-success-text); }
+  &[data-variant="danger"] { --iui-f1: var(--color-badge-danger-fill); --iui-f2: var(--color-badge-danger-fill); --iui-b1: var(--color-badge-danger-top); --iui-b2: var(--color-badge-danger-bottom); color: var(--color-badge-danger-text); }
+  /* Info and warning are not in Figma; they keep the earlier tints. */
   &[data-variant="info"] { --iui-f1: var(--color-info-tint); --iui-f2: var(--color-info-tint); --iui-b1: var(--color-info-tint-edge-top); --iui-b2: var(--color-info-tint-edge-bottom); color: var(--color-info-tint-text); }
   &[data-variant="warning"] { --iui-f1: var(--color-warning-tint); --iui-f2: var(--color-warning-tint); --iui-b1: var(--color-warning-tint-edge-top); --iui-b2: var(--color-warning-tint-edge-bottom); color: var(--color-warning-tint-text); }
+  &[data-size="md"] { --size-icon: 18px; height: 24px; font-size: 14px; line-height: 18px; }
+  &[data-size="lg"] { --size-icon: 20px; height: 26px; font-size: 16px; line-height: 20px; }
+  &[data-size="xl"] { --size-icon: 22px; height: 28px; font-size: 18px; line-height: 22px; }
   &[data-icon-only] { width: 22px; padding: 0; justify-content: center; }
+  &[data-icon-only][data-size="md"] { width: 24px; }
+  &[data-icon-only][data-size="lg"] { width: 26px; }
+  &[data-icon-only][data-size="xl"] { width: 28px; }
 }
 
 /* === card === */

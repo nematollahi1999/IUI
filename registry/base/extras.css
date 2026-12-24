@@ -484,6 +484,7 @@
 /* Without an icon of their own they keep an opaque fill instead. */
 :is([data-slot^="carousel-"]:not(:has(svg)), [data-slot="color-picker-eye-dropper"]:not(:has(svg)))[data-variant="outline"] { --iui-f1: var(--color-bg-surface); --iui-f2: var(--color-bg-surface); }
 
+:where(.iui-badge) { position: relative; }
 :where(.iui-button, [data-slot="button"], [data-slot="tooltip-trigger"], [data-slot="date-picker-preset"]:not([data-selected]),
 	[data-slot="dialog-trigger"], [data-slot="dialog-close"], [data-slot="alert-dialog-trigger"], [data-slot="alert-dialog-close"],
 	[data-slot="drawer-trigger"], [data-slot="drawer-close"], [data-slot="popover-trigger"], [data-slot="popover-close"],
@@ -492,12 +493,13 @@
 	[data-slot="color-picker-eye-dropper"])[data-variant="outline"]:where(
 		:not([data-slot^="carousel-"]:not(:has(svg)), [data-slot="color-picker-eye-dropper"]:not(:has(svg)))
 	) { position: relative; }
-:is(.iui-button, [data-slot="button"], [data-slot="tooltip-trigger"], [data-slot="date-picker-preset"]:not([data-selected]),
+.iui-badge { --v-edge: var(--border-line); }
+:is(.iui-badge, :is(.iui-button, [data-slot="button"], [data-slot="tooltip-trigger"], [data-slot="date-picker-preset"]:not([data-selected]),
 	[data-slot="dialog-trigger"], [data-slot="dialog-close"], [data-slot="alert-dialog-trigger"], [data-slot="alert-dialog-close"],
 	[data-slot="drawer-trigger"], [data-slot="drawer-close"], [data-slot="popover-trigger"], [data-slot="popover-close"],
 	[data-slot="menu-trigger"]:not([data-slot="menu-content"] *, [data-slot="menubar"] *), [data-slot="file-input-trigger"], [data-slot="toast-action"],
 	[data-slot="stepper-next"], [data-slot="stepper-previous"], [data-slot="carousel-previous"], [data-slot="carousel-next"],
-	[data-slot="color-picker-eye-dropper"])[data-variant="outline"]:not([data-slot^="carousel-"]:not(:has(svg)), [data-slot="color-picker-eye-dropper"]:not(:has(svg)))::before {
+	[data-slot="color-picker-eye-dropper"])[data-variant="outline"]:not([data-slot^="carousel-"]:not(:has(svg)), [data-slot="color-picker-eye-dropper"]:not(:has(svg))))::before {
 	--iui-b1: inherit; --iui-b2: inherit;
 	content: ""; position: absolute; inset: calc(-1 * var(--v-edge, var(--border-edge))); padding: var(--v-edge, var(--border-edge));
 	border-radius: inherit; pointer-events: none;
