@@ -20,6 +20,9 @@ demo or wrapper; `pnpm check` fails if one is missing. Not published.
 - Dark, right-to-left and compact were looked at on the catalog and a few popups,
   not on every component with its popups open.
 - Many variant demos still use Lucide icons instead of `<Icon>`.
+- Green and red buttons and badges have text contrast below 4.5:1, as the Figma
+  design has them (values in `docs/design.md`). The browser tests cannot measure
+  text on gradients, so they do not flag it.
 - On a right-to-left page, date and time segments run right to left, also for a
   left-to-right locale.
 - `components.css` comes from the design and is one file, so `iui add` installs

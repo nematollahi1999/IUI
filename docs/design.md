@@ -20,6 +20,26 @@ Everything has an **edge that runs light to dark**. Controls also have a **fill 
 - Keyboard focus: a 2px ring in the button's own color, 2px away. Clicking never shows it. Fields and Select keep their gray and move to a stronger tone: `color-edge-focus-*`, with a soft halo.
 - No shadows.
 
+## Buttons and badges
+
+These follow the Figma file "UI SDK", page "Components". Where they differ from
+the rest of this page, they win. Values are the `--color-button-*` and
+`--color-badge-*` tokens.
+
+- The fill runs top to bottom and the edge is the same pair reversed. Hover, press
+  and disabled each have their own pair; nothing is mixed.
+- `neutral` is the dark button in both themes, `primary` is green, then
+  `secondary` and `danger`. Only `outline` changes with the theme.
+- Outline buttons and badges draw the edge as a ring, so the page shows through.
+- Button heights are 28, 30, 32 and 34px (`sm` to `xl`), text 12 to 18px, icons
+  16 to 22px, padding 8px (4px when compact), radius 8.
+- Badge heights are 22, 24, 26 and 28px, padding 4px, fully round.
+- Both use Manrope (`--font-button`).
+- `info` and `warning` badges and `ghost` buttons are not in Figma.
+- Low contrast, as designed: white on the green button is 2.5 to 3.7:1 and on the
+  red one 2.4 to 3.3:1; green and red badge text is 1.7 to 2.5:1. Do not rely on
+  color or small text alone there.
+
 ## Big areas
 
 Dialogs, dropdowns, drawers, toasts, cards and tables are lit at a slant (155deg).
@@ -44,8 +64,8 @@ New components pick one recipe and set four variables: `--iui-f1`, `--iui-f2`, `
 
 ## Color
 
-- Brand green `color-brand` is `#2BAA89`. White text on it is only 2.9:1, so filled controls use `color-primary-fill-*`, the deeper green from the checkbox sketch, with the brand green in the edge.
-- One `primary` action per view. `neutral` is the everyday button: ink in light, white in dark.
+- Brand green `color-brand` is `#2BAA89`. White text on it is only 2.9:1, so checked controls use `color-primary-fill-*`, the deeper green from the checkbox sketch, with the brand green in the edge. Buttons have their own greens, above.
+- One `primary` action per view. `neutral` is the everyday button.
 - Red, amber and blue mean danger, warning and info. Always add a word or an icon.
 - Put `color-text-muted` on hints, `color-text-default` on everything else.
 - Set `data-theme="dark"` on any element to theme what is inside it.
@@ -60,9 +80,9 @@ New components pick one recipe and set four variables: `--iui-f1`, `--iui-f2`, `
 ## Space, size and shape
 
 - 4px base. `space-2` between controls, `space-4` between cards, `space-5` inside them, `space-6` inside dialogs.
-- Buttons are 28, 32 or 36px tall. Fields are 36px. Put a field and a button side by side in `iui-field-row` and the button matches the field.
-- `data-density="compact"` moves buttons to 28px and fields to 30px.
-- Corners step down as they nest: `radius-dialog` 14, `radius-surface` 12, `radius-popup` 10, `radius-field` 8, `radius-row` 6, `radius-sm` 5. Buttons stay rounder at `radius-control` 10.
+- Fields are 36px. Put a field and a button side by side in `iui-field-row` and the button matches the field.
+- `data-density="compact"` moves `md` buttons to 28px and fields to 30px.
+- Corners step down as they nest: `radius-dialog` 14, `radius-surface` 12, `radius-popup` 10, `radius-field` 8, `radius-row` 6, `radius-sm` 5. Buttons use `radius-button` 8; other controls stay at `radius-control` 10.
 
 ## Motion
 
@@ -85,7 +105,7 @@ Use the custom SVG set only: 20px grid, 1.75 round stroke, 16px inside controls.
 
 ## Accessibility
 
-- WCAG 2.2 AA. Text is 4.5:1 or better on the grounds each token names, in both themes.
+- Aim for WCAG 2.2 AA: text 4.5:1 or better on the grounds each token names. Buttons and badges are the exception, above.
 - The edge of a field carries the 3:1 boundary: its bottom stop in light, its top stop in dark.
 - Every icon-only button has `aria-label` and a Tooltip.
 
