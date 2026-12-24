@@ -224,6 +224,7 @@
   --duration-popup: 180ms;
   --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
   --font-sans: "Switzer", "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+  --font-button: "Manrope", var(--font-sans);
   --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 }
 

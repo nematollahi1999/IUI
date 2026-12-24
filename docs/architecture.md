@@ -41,7 +41,8 @@ Themes: colors follow the system preference, and `data-theme="light"` or
 from the dark theme. `data-density="compact"` tightens sizes. Right to left
 works through `dir="rtl"`.
 
-The fonts, Switzer and Vazirmatn, are not shipped. Link them in your app, as
+The fonts, Switzer, Vazirmatn and Manrope (buttons and badges), are not shipped.
+Link them in your app, as
 `apps/docs/src/app.html` does; without them the system font is used.
 
 Tailwind CSS is optional for the component styles.
