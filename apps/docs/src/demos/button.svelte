@@ -25,6 +25,7 @@
 	<Button size="sm" variant="primary">Small</Button>
 	<Button variant="primary">Medium</Button>
 	<Button size="lg" variant="primary">Large</Button>
+	<Button size="xl" variant="primary">Extra large</Button>
 	<Button aria-label="Add"><Icon name="plus" /></Button>
 	<Button variant="secondary" aria-label="Edit"><Icon name="edit" /></Button>
 	<Button variant="danger" aria-label="Delete"><Icon name="trash" /></Button>

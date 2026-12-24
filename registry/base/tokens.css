@@ -73,6 +73,32 @@
   --color-warning-tint-edge-top: #FFCB45;
   --color-warning-tint-edge-bottom: #DB9E00;
   --color-warning-tint-text: #6B4A00;
+  /* Buttons, from Figma. Fill runs top to bottom; the edge is the same pair reversed. */
+  --color-button-neutral-top: #1E1E1E; --color-button-neutral-bottom: #333333;
+  --color-button-neutral-hover-top: #161616; --color-button-neutral-hover-bottom: #282828;
+  --color-button-neutral-press-top: #000000; --color-button-neutral-press-bottom: #171717;
+  --color-button-neutral-disabled-top: #2F2F2F; --color-button-neutral-disabled-bottom: #4B4B4B;
+  --color-button-neutral-text: #FFFFFF; --color-button-neutral-disabled-text: #7F7F7F;
+  --color-button-primary-top: #289678; --color-button-primary-bottom: #3AB996;
+  --color-button-primary-hover-top: #168A6A; --color-button-primary-hover-bottom: #259D7C;
+  --color-button-primary-press-top: #106F55; --color-button-primary-press-bottom: #249877;
+  --color-button-primary-disabled-top: #529985; --color-button-primary-disabled-bottom: #7BCAB4;
+  --color-button-primary-text: #FFFFFF; --color-button-primary-disabled-text: #55897A;
+  --color-button-secondary-top: #BDBDBD; --color-button-secondary-bottom: #DFDFDF;
+  --color-button-secondary-hover-top: #A3A3A3; --color-button-secondary-hover-bottom: #C5C5C5;
+  --color-button-secondary-press-top: #7C7C7C; --color-button-secondary-press-bottom: #A8A8A8;
+  --color-button-secondary-disabled-top: #B0B0B0; --color-button-secondary-disabled-bottom: #CDCDCD;
+  --color-button-secondary-text: #333333; --color-button-secondary-disabled-text: #9A9A9A;
+  --color-button-danger-top: #F05C5C; --color-button-danger-bottom: #FF8181;
+  --color-button-danger-hover-top: #CF4040; --color-button-danger-hover-bottom: #F26A6A;
+  --color-button-danger-press-top: #B72F2F; --color-button-danger-press-bottom: #DF5353;
+  --color-button-danger-disabled-top: #CA7979; --color-button-danger-disabled-bottom: #DA9A9A;
+  --color-button-danger-text: #FFFFFF; --color-button-danger-disabled-text: #C46E6E;
+  --color-button-outline-disabled-top: #606060; --color-button-outline-disabled-bottom: #8A8A8A;
+  --color-button-outline-top: var(--color-button-neutral-top); --color-button-outline-bottom: var(--color-button-neutral-bottom);
+  --color-button-outline-hover-top: var(--color-button-neutral-hover-top); --color-button-outline-hover-bottom: var(--color-button-neutral-hover-bottom);
+  --color-button-outline-press-top: var(--color-button-neutral-press-top); --color-button-outline-press-bottom: var(--color-button-neutral-press-bottom);
+  --color-button-outline-text: #101010; --color-button-outline-disabled-text: #8B8B8B;
 }
 
 [data-theme="dark"] {
@@ -130,6 +156,10 @@
   --color-warning-tint-edge-top: #FFC61A;
   --color-warning-tint-edge-bottom: #8F6700;
   --color-warning-tint-text: #FFD466;
+  --color-button-outline-top: var(--color-button-secondary-top); --color-button-outline-bottom: var(--color-button-secondary-bottom);
+  --color-button-outline-hover-top: var(--color-button-secondary-hover-top); --color-button-outline-hover-bottom: var(--color-button-secondary-hover-bottom);
+  --color-button-outline-press-top: var(--color-button-secondary-press-top); --color-button-outline-press-bottom: var(--color-button-secondary-press-bottom);
+  --color-button-outline-text: #F1F1F1; --color-button-outline-disabled-text: #595959;
 }
 
 /* system-dark: written by `pnpm sync` from the dark theme above. Do not edit. */
@@ -189,6 +219,10 @@
   --color-warning-tint-edge-top: #FFC61A;
   --color-warning-tint-edge-bottom: #8F6700;
   --color-warning-tint-text: #FFD466;
+  --color-button-outline-top: var(--color-button-secondary-top); --color-button-outline-bottom: var(--color-button-secondary-bottom);
+  --color-button-outline-hover-top: var(--color-button-secondary-hover-top); --color-button-outline-hover-bottom: var(--color-button-secondary-hover-bottom);
+  --color-button-outline-press-top: var(--color-button-secondary-press-top); --color-button-outline-press-bottom: var(--color-button-secondary-press-bottom);
+  --color-button-outline-text: #F1F1F1; --color-button-outline-disabled-text: #595959;
 	}
 }
 /* /system-dark */
@@ -206,6 +240,10 @@
   --size-control-md: 32px;
   --size-field: 36px;
   --size-control-lg: 36px;
+  --size-button-sm: 28px;
+  --size-button-md: 30px;
+  --size-button-lg: 32px;
+  --size-button-xl: 34px;
   --size-icon: 16px;
   --size-check: 18px;
   --size-row: 32px;
@@ -213,6 +251,7 @@
   --radius-row: 6px;
   --radius-field: 8px;
   --radius-control: 10px;
+  --radius-button: 8px;
   --radius-popup: 10px;
   --radius-surface: 12px;
   --radius-dialog: 14px;
@@ -242,6 +281,7 @@
    sizes above when data-density is set on <html>. */
 [data-density="compact"] {
   --size-control-md: 28px;
+  --size-button-md: 28px;
   --size-field: 30px;
   --size-row: 28px;
   --size-check: 16px;

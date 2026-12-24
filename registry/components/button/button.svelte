@@ -5,7 +5,7 @@
 
 	type Props = ComponentProps<typeof Base> & {
 		variant?: 'neutral' | 'primary' | 'secondary' | 'outline' | 'ghost' | 'danger';
-		size?: 'sm' | 'md' | 'lg';
+		size?: 'sm' | 'md' | 'lg' | 'xl';
 		/** Shows the spinner and blocks presses. A promise returned from onclick does this by itself. */
 		loading?: boolean;
 	};
