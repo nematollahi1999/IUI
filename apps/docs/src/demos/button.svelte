@@ -2,10 +2,18 @@
 	import { Button } from '#registry/components/button/index.ts';
 	import { Icon } from '#registry/components/icon/index.ts';
 
-	const variants = ['neutral', 'primary', 'secondary', 'danger', 'outline', 'ghost'] as const;
+	const variants = [
+		'neutral',
+		'primary',
+		'secondary',
+		'raised',
+		'danger',
+		'outline',
+		'ghost'
+	] as const;
 </script>
 
-<div class="d-grid6">
+<div class="d-grid7">
 	{#each variants as v (v)}
 		<Button variant={v}>{v.charAt(0).toUpperCase() + v.slice(1)}</Button>
 	{/each}

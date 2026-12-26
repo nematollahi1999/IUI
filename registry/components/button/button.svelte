@@ -4,7 +4,7 @@
 	import Icon from '../icon/icon.svelte';
 
 	type Props = ComponentProps<typeof Base> & {
-		variant?: 'neutral' | 'primary' | 'secondary' | 'outline' | 'ghost' | 'danger';
+		variant?: 'neutral' | 'primary' | 'secondary' | 'raised' | 'outline' | 'ghost' | 'danger';
 		size?: 'sm' | 'md' | 'lg' | 'xl';
 		/** Shows the spinner and blocks presses. A promise returned from onclick does this by itself. */
 		loading?: boolean;

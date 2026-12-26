@@ -29,17 +29,19 @@
 		grid-template-columns: repeat(2, minmax(0, 20rem));
 		gap: 16px 24px;
 	}
-	.d-grid6 {
+	.d-grid7 {
 		display: grid;
-		grid-template-columns: repeat(6, max-content);
+		grid-template-columns: repeat(7, max-content);
 		gap: 12px 16px;
 		justify-items: start;
 	}
-	@media (max-width: 40rem) {
-		.d-grid6 {
+	/* Seven columns need the page's full width. */
+	@media (max-width: 48rem) {
+		.d-grid7 {
 			grid-template-columns: repeat(3, max-content);
 		}
-
+	}
+	@media (max-width: 40rem) {
 		.d-grid2 {
 			grid-template-columns: minmax(0, 1fr);
 		}
