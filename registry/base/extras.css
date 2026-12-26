@@ -578,4 +578,15 @@
 	--v-b1: var(--color-edge-control-top); --v-b2: var(--color-edge-control-bottom);
 	--v-on: var(--color-text-default); --v-mix: var(--color-text-muted); --v-ring: var(--color-text-muted);
 }
+
+/* === pressed and open === */
+/* A submenu trigger sits inside the menubar too, so it is left out. */
+:is([data-slot="toggle"][data-pressed], [data-slot="menubar"] [data-slot="menu-trigger"][data-open]:not([data-slot="menu-content"] *)) {
+	--iui-f1: var(--color-pressed-top); --iui-f2: var(--color-pressed-bottom);
+	--iui-b1: var(--color-pressed-edge-top); --iui-b2: var(--color-pressed-edge-bottom);
+	color: var(--color-pressed-text); background-origin: border-box;
+	& svg { color: var(--color-pressed-icon); }
+	&:hover:not([data-disabled], :disabled) { --iui-f1: var(--color-pressed-hover-top); --iui-f2: var(--color-pressed-hover-bottom); background-origin: border-box; }
+	&:active:not([data-disabled], :disabled) { --iui-f1: var(--color-pressed-active-top); --iui-f2: var(--color-pressed-active-bottom); }
+}
 }
