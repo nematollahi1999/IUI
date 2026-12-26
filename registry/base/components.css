@@ -443,7 +443,7 @@
 [data-slot="select-trigger"] { min-width: 10rem; & > svg { color: var(--color-text-muted); transition: rotate var(--duration-fast); } &[data-open] > svg { rotate: 180deg; } }
 
 /* === listbox === */
-[data-slot="listbox"] { gap: 1px; }
+:is([data-slot="listbox"], [data-slot="listbox-group"]) { display: flex; flex-direction: column; gap: 4px; }
 [data-slot="listbox-item"][data-selected] { background: var(--color-bg-subtle); }
 
 /* === command === */
