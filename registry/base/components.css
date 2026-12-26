@@ -276,7 +276,7 @@
 :is(
   [data-slot="checkbox"]:is([data-checked], [data-indeterminate]), [data-slot="radio"][data-checked], [data-slot="switch"][data-checked],
   [data-slot="stepper-indicator"]:is([data-complete], [data-current]), [data-slot="timeline-marker"]:is([data-complete], [data-current]),
-  [data-slot="calendar-day"]:is([data-selected]:not([data-range-middle]), [data-range-start], [data-range-end]), [data-slot="carousel-indicator"][data-selected]
+  [data-slot="carousel-indicator"][data-selected]
 ) {
   --iui-f1: var(--color-primary-fill-top); --iui-f2: var(--color-primary-fill-bottom);
   --iui-b1: var(--color-primary-edge-top); --iui-b2: var(--color-primary-edge-bottom);
@@ -419,7 +419,7 @@
 [data-slot="otp-input-separator"] { color: var(--color-text-muted); }
 
 /* === date-input === */
-:is([data-slot="date-input-segment"], [data-slot="time-input-segment"]):not([data-type="literal"]) { height: 20px; border-radius: 5px; font: inherit; &:focus { background: var(--color-primary-fill-bottom); color: var(--color-primary-on); } }
+:is([data-slot="date-input-segment"], [data-slot="time-input-segment"]):not([data-type="literal"]) { height: 20px; border-radius: 5px; font: inherit; &:focus { background: var(--color-selected); color: var(--color-text-default); outline: none; &::placeholder, &::selection { color: var(--color-text-default); } } }
 
 /* === textarea === */
 [data-slot="textarea"] { resize: vertical; }
@@ -634,8 +634,9 @@
 [data-slot="calendar-day"] {
   box-sizing: border-box; border-radius: var(--radius-row);
   &:not([data-selected], [data-range-start], [data-range-end], [data-range-middle]):hover:not([data-outside], [data-disabled]) { --iui-f1: var(--color-bg-subtle); --iui-f2: var(--color-bg-subtle); --iui-b1: var(--color-bg-subtle); --iui-b2: var(--color-bg-subtle); background: linear-gradient(var(--iui-f1), var(--iui-f2)) padding-box, linear-gradient(var(--iui-b1), var(--iui-b2)) border-box; }
-  &[data-range-middle] { border-radius: 0; box-shadow: none; background: color-mix(in oklab, var(--color-success-tint) 50%, var(--color-bg-surface)); background-clip: border-box; color: var(--color-text-default); }
-  &:is([data-selected]:not([data-range-middle]), [data-range-start], [data-range-end]) { font-weight: 500; background: linear-gradient(var(--iui-f1), var(--iui-f2)) padding-box, linear-gradient(var(--iui-b1), var(--iui-b2)) border-box; }
+  &[data-range-middle] { border-radius: 0; box-shadow: none; background: var(--color-selected-faint); color: var(--color-text-default); }
+  /* A picked day is a flat tint, not a button. */
+  &:is([data-selected]:not([data-range-middle]), [data-range-start], [data-range-end]) { background: var(--color-selected); color: var(--color-success-tint-text); font-weight: 600; }
 }
 
 /* === date-picker === */
