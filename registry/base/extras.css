@@ -555,5 +555,17 @@
 /* A number input in a bar is as tall as its neighbors; its steps stay 26px. */
 [data-slot="toolbar"] [data-slot="number-input-group"] { height: var(--size-control-md); padding: calc((var(--size-control-md) - 28px) / 2) 2px; }
 
+/* === panel motion === */
+/* The space above and below is made of boxes, not padding: a padded panel cannot
+   close to zero height, and UI SDK animates to the height it measures. */
+[data-slot="accordion-panel"] { height: var(--accordion-panel-height); padding: 0 var(--space-5); &::before { height: 10px; } &::after { height: var(--space-5); } }
+[data-slot="collapsible-panel"] { height: var(--collapsible-panel-height); padding: 0 12px; &::before { height: 8px; } &::after { height: 10px; } }
+:is([data-slot="accordion-panel"], [data-slot="collapsible-panel"]) {
+  box-sizing: border-box; overflow: hidden;
+  transition: height var(--duration-popup) var(--ease-out), opacity var(--duration-popup) var(--ease-out);
+  &::before, &::after { content: ""; display: block; }
+  &:is([data-starting-style], [data-ending-style]) { height: 0; opacity: 0; }
+}
+
 [data-slot="toast-close"] > svg { width: 18px; height: 18px; }
 }

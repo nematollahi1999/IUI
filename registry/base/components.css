@@ -377,7 +377,6 @@
   & > svg { color: var(--color-text-muted); transition: rotate var(--duration-fast); }
   &[data-open] > svg { rotate: 180deg; }
 }
-[data-slot="accordion-panel"]:not([hidden]) { padding: 0 var(--space-5) var(--space-5); }
 [data-slot="accordion-panel"] p { margin: 0; }
 
 /* === collapsible === */
@@ -388,7 +387,6 @@
   & > svg { color: var(--color-text-muted); transition: rotate var(--duration-fast); }
   &[data-open] > svg { rotate: 180deg; }
 }
-[data-slot="collapsible-panel"]:not([hidden]) { padding: 8px 12px 10px; }
 
 /* === field === */
 [data-slot="field"] { gap: 6px; }
