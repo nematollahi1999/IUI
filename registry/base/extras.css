@@ -528,6 +528,26 @@
 }
 [data-slot="number-input-group"]:hover:not([data-disabled], :has(:focus-visible), [data-invalid], :has(> [aria-invalid="true"])) { --iui-b1: var(--color-quiet-edge-bottom); --iui-b2: var(--color-quiet-edge-top); }
 
+/* === dropdowns === */
+/* Dropdowns are less round than other popups, and sit a little away from what
+   opened them. UI SDK sets their margins itself, so they move with translate,
+   which it leaves out when it measures. */
+:is([data-slot="menu-content"], [data-slot="select-content"], [data-slot="combobox-content"], [data-slot="autocomplete-content"], [data-slot="trigger-menu-content"]) {
+  border-radius: var(--radius-field);
+  &:not([data-presentation="sheet"]) {
+    &[data-side="bottom"] { translate: 0 4px; }
+    &[data-side="top"] { translate: 0 -4px; }
+    &[data-side="right"] { translate: 4px 0; }
+    &[data-side="left"] { translate: -4px 0; }
+  }
+}
+/* A submenu also clears its parent's padding and edge. */
+[data-slot="menu-content"] [data-slot="menu-content"]:not([data-presentation="sheet"]) {
+  &[data-side="right"] { translate: 11px 0; }
+  &[data-side="left"] { translate: -11px 0; }
+}
+:is([data-slot="menu-item"], [data-slot="menu-checkbox-item"], [data-slot="menu-radio-item"], [data-slot="select-item"], [data-slot="combobox-item"], [data-slot="autocomplete-item"], [data-slot="trigger-menu-item"], [data-slot="menu-content"] [data-slot="menu-trigger"]) { border-radius: var(--radius-sm); }
+
 /* === toolbar sizes === */
 /* The bar's corners step out around items of that size. */
 [data-slot="toolbar"] { border-radius: calc(var(--radius-control) + 4px); }
