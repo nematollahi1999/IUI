@@ -508,3 +508,23 @@
 	mask-composite: exclude;
 }
 }
+
+@layer iui {
+/* === see-through bars === */
+/* Bars and steppers hold other controls, so they stay see-through. The edge is a
+   ring: a border-box layer would show through the translucent fill. */
+:is([data-slot="menubar"], [data-slot="toolbar"], [data-slot="number-input-group"]) {
+  --iui-f1: var(--color-quiet-fill); --iui-f2: var(--color-quiet-fill);
+  --iui-b1: var(--color-quiet-edge-top); --iui-b2: var(--color-quiet-edge-bottom);
+}
+:is([data-slot="menubar"], [data-slot="toolbar"], [data-slot="number-input-group"]) {
+  position: relative; background: linear-gradient(var(--iui-f1), var(--iui-f2)) border-box;
+  &::before {
+    --iui-b1: inherit; --iui-b2: inherit;
+    content: ""; position: absolute; inset: calc(-1 * var(--border-line)); padding: var(--border-line); border-radius: inherit; pointer-events: none;
+    background: linear-gradient(var(--iui-b1), var(--iui-b2));
+    mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); mask-composite: exclude;
+  }
+}
+[data-slot="number-input-group"]:hover:not([data-disabled], :has(:focus-visible), [data-invalid], :has(> [aria-invalid="true"])) { --iui-b1: var(--color-quiet-edge-bottom); --iui-b2: var(--color-quiet-edge-top); }
+}

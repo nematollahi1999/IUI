@@ -73,6 +73,8 @@
   --color-warning-tint-edge-top: #FFCB45;
   --color-warning-tint-edge-bottom: #DB9E00;
   --color-warning-tint-text: #6B4A00;
+  /* See-through bars, and the flat tint on a picked day or date segment. */
+  --color-quiet-fill: #13141503; --color-quiet-edge-top: #1314150D; --color-quiet-edge-bottom: #1314151F;
   /* Buttons, from Figma. Fill runs top to bottom; the edge is the same pair reversed. */
   --color-button-neutral-top: #1E1E1E; --color-button-neutral-bottom: #333333;
   --color-button-neutral-hover-top: #161616; --color-button-neutral-hover-bottom: #282828;
@@ -167,6 +169,7 @@
   --color-button-outline-press-top: var(--color-button-secondary-press-top); --color-button-outline-press-bottom: var(--color-button-secondary-press-bottom);
   --color-button-outline-text: #F1F1F1; --color-button-outline-disabled-text: #595959;
   --color-badge-outline-top: #DFDFDF; --color-badge-outline-bottom: #BDBDBD; --color-badge-outline-text: #BDBDBD;
+  --color-quiet-fill: #FFFFFF05; --color-quiet-edge-top: #FFFFFF17; --color-quiet-edge-bottom: #FFFFFF0A;
 }
 
 /* system-dark: written by `pnpm sync` from the dark theme above. Do not edit. */
@@ -231,6 +234,7 @@
   --color-button-outline-press-top: var(--color-button-secondary-press-top); --color-button-outline-press-bottom: var(--color-button-secondary-press-bottom);
   --color-button-outline-text: #F1F1F1; --color-button-outline-disabled-text: #595959;
   --color-badge-outline-top: #DFDFDF; --color-badge-outline-bottom: #BDBDBD; --color-badge-outline-text: #BDBDBD;
+  --color-quiet-fill: #FFFFFF05; --color-quiet-edge-top: #FFFFFF17; --color-quiet-edge-bottom: #FFFFFF0A;
 	}
 }
 /* /system-dark */
