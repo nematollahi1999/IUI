@@ -554,4 +554,6 @@
 [data-slot="toolbar"] [data-slot="toolbar-input"] { height: var(--size-control-md); }
 /* A number input in a bar is as tall as its neighbors; its steps stay 26px. */
 [data-slot="toolbar"] [data-slot="number-input-group"] { height: var(--size-control-md); padding: calc((var(--size-control-md) - 28px) / 2) 2px; }
+
+[data-slot="toast-close"] > svg { width: 18px; height: 18px; }
 }

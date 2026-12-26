@@ -621,9 +621,9 @@
 .iui-grip { align-self: center; width: 36px; height: 4px; margin-top: -8px; border-radius: 4px; background: var(--color-edge-control-bottom); }
 
 /* === toast === */
-[data-slot="toast"] { gap: 4px 10px; padding: 16px 18px; & > svg { color: var(--color-text-muted); } &[data-type="success"] > svg { color: var(--color-text-brand); } &[data-type="error"] > svg { color: var(--color-text-danger); } &[data-type="info"] > svg { color: var(--color-text-info); } &[data-type="warning"] > svg { color: var(--color-text-warning); } & > svg[data-show] { display: none; } &[data-type="success"] > [data-show="success"], &[data-type="error"] > [data-show="error"], &[data-type="info"] > [data-show="info"], &[data-type="warning"] > [data-show="warning"], &[data-type="loading"] > [data-show="loading"] { display: block; } }
+[data-slot="toast"] { gap: 2px 10px; padding: 10px 12px; & > svg { width: 20px; height: 20px; color: var(--color-text-muted); } &[data-type="success"] > svg { color: var(--color-text-brand); } &[data-type="error"] > svg { color: var(--color-text-danger); } &[data-type="info"] > svg { color: var(--color-text-info); } &[data-type="warning"] > svg { color: var(--color-text-warning); } & > svg[data-show] { display: none; } &[data-type="success"] > [data-show="success"], &[data-type="error"] > [data-show="error"], &[data-type="info"] > [data-show="info"], &[data-type="warning"] > [data-show="warning"], &[data-type="loading"] > [data-show="loading"] { display: block; } }
 [data-slot="toast-title"] { flex: 1 1 40%; font: 500 14px/20px var(--font-sans); }
-[data-slot="toast"] > svg ~ [data-slot="toast-description"] { padding-inline-start: 26px; }
+[data-slot="toast"] > svg ~ [data-slot="toast-description"] { padding-inline-start: 30px; }
 [data-slot="toast-action"] { height: var(--size-control-sm); font-size: 13px; }
 
 /* === calendar === */
