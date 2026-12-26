@@ -572,7 +572,7 @@
 }
 [data-slot="stepper-title"] { grid-row: 2; grid-column: 1 / -1; margin-top: 8px; font: 500 14px/20px var(--font-sans); &[data-orientation="vertical"] { grid-row: 1; grid-column: 2; margin: 0; } }
 [data-slot="stepper-description"] { grid-row: 3; grid-column: 1 / -1; color: var(--color-text-muted); font: 400 12px/16px var(--font-sans); &[data-orientation="vertical"] { grid-row: 2; grid-column: 2; } @container (width < 28rem) { &[data-orientation="horizontal"] { display: none; } } }
-[data-slot="stepper-separator"] { grid-row: 1; grid-column: 2; height: 4px; margin-inline-end: 8px; border-radius: 4px; background: linear-gradient(var(--color-bg-well-top), var(--color-bg-well-bottom)); &[data-complete] { background: linear-gradient(var(--color-primary-edge-top), var(--color-primary-fill-bottom)); } &[data-orientation="vertical"] { grid-row: 2 / span 2; grid-column: 1; justify-self: center; align-self: stretch; width: 4px; height: auto; margin: 4px 0; } }
+[data-slot="stepper-separator"] { grid-row: 1; grid-column: 2; height: 1px; margin-inline-end: 8px; background: color-mix(in oklab, var(--color-edge-control-top) 60%, transparent); &[data-complete] { background: color-mix(in oklab, var(--color-brand) 70%, transparent); } &[data-orientation="vertical"] { grid-row: 2 / span 2; grid-column: 1; justify-self: center; align-self: stretch; width: 1px; height: auto; margin: 4px 0; } }
 [data-slot="stepper-panel"] { color: var(--color-text-muted); }
 
 /* === timeline === */
@@ -584,7 +584,7 @@
   &[data-current] { outline: 3px solid color-mix(in oklab, var(--color-brand) 30%, transparent); &::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; } }
   & > svg { width: 11px; height: 11px; stroke-width: 2.800; }
 }
-[data-slot="timeline-connector"] { position: absolute; grid-column: auto; top: 24px; bottom: 4px; inset-inline-start: 8px; width: 4px; border-radius: 4px; background: linear-gradient(var(--color-bg-well-top), var(--color-bg-well-bottom)); &[data-complete] { background: linear-gradient(var(--color-primary-edge-top), var(--color-primary-fill-bottom)); } :is(:last-child, [data-last]) > & { display: none; } }
+[data-slot="timeline-connector"] { position: absolute; grid-column: auto; top: 24px; bottom: 4px; inset-inline-start: calc(10px - .5px); width: 1px; background: color-mix(in oklab, var(--color-edge-control-top) 60%, transparent); &[data-complete] { background: color-mix(in oklab, var(--color-brand) 70%, transparent); } :is(:last-child, [data-last]) > & { display: none; } }
 [data-slot="timeline-title"] { grid-row: 1; font: 500 14px/20px var(--font-sans); }
 :is([data-slot="timeline-time"], [data-slot="timeline-description"]) { color: var(--color-text-muted); font: 400 12px/16px var(--font-sans); }
 
