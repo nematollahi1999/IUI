@@ -458,9 +458,9 @@
 
 /* === toolbar === */
 [data-slot="toolbar"] :is([data-slot="toolbar-button"], [data-slot="toolbar-link"], [data-slot="toggle"]) {
-  min-width: 26px; height: 26px; padding: 0 8px; border-radius: var(--radius-row);
+  min-width: var(--size-control-md); height: var(--size-control-md); padding: 0 var(--space-3); border-radius: var(--radius-control);
   &:not([data-pressed]) { --v-f1: transparent; --v-f2: transparent; --v-b1: transparent; --v-b2: transparent; --v-on: var(--color-text-default); --v-mix: var(--color-text-muted); }
-  &[aria-label]:has(> svg:only-child, > [data-slot$="-icon"]:only-child) { width: 28px; padding: 0; }
+  &[aria-label]:has(> svg:only-child, > [data-slot$="-icon"]:only-child) { width: var(--size-control-md); padding: 0; }
 }
 [data-slot="toolbar-separator"] { margin: 4px; background: var(--color-edge-surface-bottom); }
 
