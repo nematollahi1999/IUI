@@ -187,7 +187,12 @@
   color: var(--color-text-default);
   font: 400 14px/20px var(--font-sans);
 
-  &:hover:not([data-disabled], :disabled) { --iui-b1: var(--color-edge-control-bottom); }
+  &:hover:not([data-disabled], :disabled, :focus-visible, :has(:focus-visible), [data-open], [data-active], [data-invalid], [aria-invalid="true"], :has(> [aria-invalid="true"])) { --iui-b1: var(--color-edge-control-bottom); }
+  /* Hovering a focused field keeps its edge and only deepens the halo. */
+  &:hover:is(:focus-visible, :has(:focus-visible), [data-open], [data-active]):not([data-disabled], :disabled) {
+    outline-color: color-mix(in oklab, var(--color-edge-focus-top) 44%, transparent);
+    &:is([data-invalid], [aria-invalid="true"], :has(> [aria-invalid="true"])) { outline-color: color-mix(in oklab, var(--color-red) 46%, transparent); }
+  }
   &:is(:focus-visible, [data-open], [data-active]), &:has(:focus-visible):not([data-slot="number-input-group"]:has(button:focus-visible)) {
     --iui-b1: var(--color-edge-focus-top); --iui-b2: var(--color-edge-focus-bottom);
     border-color: transparent;
